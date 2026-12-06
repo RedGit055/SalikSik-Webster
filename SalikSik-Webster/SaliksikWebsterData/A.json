@@ -1,0 +1,410 @@
+{
+  "letter": "A",
+  "words": [
+  {
+    "word": "Abala",
+    "pronunciation": "a-BA-la",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Sagabal o bagay na nakagagambala sa isang gawain.",
+    "synonyms": ["Sagabal", "Hadlang"],
+    "antonyms": ["Kaginhawahan"],
+    "example": "Naging abala sa kaniyang pag-aaral ang ingay sa paligid."
+  },
+  {
+    "word": "Abot",
+    "pronunciation": "a-BOT",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Pagdating o pag-ugnay sa isang bagay na nais maabot.",
+    "synonyms": ["Marating", "Maabot"],
+    "antonyms": ["Hindi marating"],
+    "example": "Inabot niya ang aklat sa ibabaw ng mesa."
+  },
+  {
+    "word": "Abay",
+    "pronunciation": "A-bay",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Taong kasama o umaalalay sa isang mahalagang seremonya.",
+    "synonyms": ["Kasama", "Alalay"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Naging abay siya sa kasal ng kaniyang kapatid."
+  },
+  {
+    "word": "Adhika",
+    "pronunciation": "ad-HI-ka",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Matinding hangarin o nais na makamit.",
+    "synonyms": ["Hangad", "Mithi", "Layon"],
+    "antonyms": ["Kawalan ng layunin"],
+    "example": "Ang adhika niyang makatulong sa pamilya ang nagtulak sa kaniya na magsikap."
+  },
+  {
+    "word": "Adhikain",
+    "pronunciation": "ad-hi-KA-in",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Layunin o mithiin na pinagsisikapang matupad.",
+    "synonyms": ["Mithiin", "Pangarap", "Hangarin"],
+    "antonyms": ["Kawalan ng mithiin"],
+    "example": "Pangarap niyang maisakatuparan ang kaniyang adhikain."
+  },
+  {
+    "word": "Agam-agam",
+    "pronunciation": "a-GAM-a-gam",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Pag-aalinlangan o pangambang dulot ng kawalan ng katiyakan.",
+    "synonyms": ["Duda", "Alinlangan", "Pangamba"],
+    "antonyms": ["Katiyakan", "Kapanatagan"],
+    "example": "May agam-agam siya sa naging pasiya ng pangkat."
+  },
+  {
+    "word": "Agap",
+    "pronunciation": "A-gap",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Maagang pagkilos upang maiwasan ang isang suliranin.",
+    "synonyms": ["Pagkamaagap", "Paghahanda"],
+    "antonyms": ["Pagkaantala", "Pagpapabaya"],
+    "example": "Dahil sa kaniyang agap, naiwasan ang malaking problema."
+  },
+  {
+    "word": "Agapay",
+    "pronunciation": "a-ga-PAY",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Pagsuporta o pagtulong sa isang tao.",
+    "synonyms": ["Alalay", "Suporta", "Tulong"],
+    "antonyms": ["Pagpapabaya"],
+    "example": "Naging agapay niya ang kaniyang pamilya sa panahon ng pagsubok."
+  },
+  {
+    "word": "Agaw",
+    "pronunciation": "A-gaw",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Pagkuha ng isang bagay nang biglaan o sapilitan.",
+    "synonyms": ["Bawiin", "Samsamin"],
+    "antonyms": ["Ibigay", "Isauli"],
+    "example": "Huwag agawin ang bagay na hindi sa iyo."
+  },
+  {
+    "word": "Agila",
+    "pronunciation": "a-GI-la",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Malaking ibong mandaragit na kilala sa matalas na paningin.",
+    "synonyms": ["Lawin", "Uri ng ibong mandaragit"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Mataas na lumipad ang agila sa himpapawid."
+  },
+  {
+    "word": "Agwat",
+    "pronunciation": "AG-wat",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Pagitan o layo ng dalawang bagay o pangyayari.",
+    "synonyms": ["Pagitan", "Distansiya"],
+    "antonyms": ["Pagkadikit", "Pagkakalapit"],
+    "example": "Malaki ang agwat ng kanilang mga marka."
+  },
+  {
+    "word": "Agham",
+    "pronunciation": "AG-ham",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Sistematikong pag-aaral ng kalikasan at mga pangyayari sa pamamagitan ng pagsusuri.",
+    "synonyms": ["Siyensiya"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Malaki ang naitutulong ng agham sa pag-unlad ng lipunan."
+  },
+  {
+    "word": "Akda",
+    "pronunciation": "AK-da",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Likha o sulating bunga ng pag-iisip at pagkamalikhain.",
+    "synonyms": ["Katha", "Likha", "Sulat"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Ang kaniyang akda ay naglalaman ng mahahalagang aral."
+  },
+  {
+    "word": "Akbay",
+    "pronunciation": "AK-bay",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Paglalagay ng braso sa balikat ng isang tao bilang tanda ng pagdamay o pakikisama.",
+    "synonyms": ["Alalay sa balikat", "Pagyakap sa balikat"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Nagbigay siya ng akbay sa kaibigang nalulungkot."
+  },
+  {
+    "word": "Aklat",
+    "pronunciation": "AK-lat",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Kalipunan ng mga pahinang naglalaman ng impormasyon o kuwento.",
+    "synonyms": ["Libro", "Limbag"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Binasa niya ang aklat bago matulog."
+  },
+  {
+    "word": "Akma",
+    "pronunciation": "AK-ma",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Nababagay o angkop sa isang bagay o sitwasyon.",
+    "synonyms": ["Angkop", "Nararapat", "Bagay"],
+    "antonyms": ["Di-angkop", "Di-nararapat"],
+    "example": "Akma ang kaniyang kasuotan sa okasyon."
+  },
+  {
+    "word": "Alaala",
+    "pronunciation": "a-la-A-la",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Bagay o pangyayaring nananatili sa isipan mula sa nakaraan.",
+    "synonyms": ["Gunita", "Paggunita", "Memorya"],
+    "antonyms": ["Pagkalimot"],
+    "example": "Mananatili sa aking alaala ang masasayang sandali."
+  },
+  {
+    "word": "Alab",
+    "pronunciation": "A-lab",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Matinding ningas ng apoy o matinding damdamin.",
+    "synonyms": ["Ningas", "Siklab", "Sigla"],
+    "antonyms": ["Paghupa", "Paglamlam"],
+    "example": "May alab ng pag-asa sa kaniyang puso."
+  },
+  {
+    "word": "Alapaap",
+    "pronunciation": "a-la-PA-ap",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Mataas na bahagi ng ulap sa kalangitan.",
+    "synonyms": ["Panganorin", "Mataas na ulap"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Napakaganda ng mga alapaap sa dapithapon."
+  },
+  {
+    "word": "Alibugha",
+    "pronunciation": "a-li-BUG-ha",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Tumutukoy sa taong waldas o hindi marunong mag-ingat sa kaniyang yaman.",
+    "synonyms": ["Waldas", "Gastador", "Mapaglustay"],
+    "antonyms": ["Matipid", "Matipid sa yaman"],
+    "example": "Nagsisi ang alibughang anak matapos lustayin ang kaniyang mana."
+  },
+  {
+    "word": "Alimuom",
+    "pronunciation": "a-li-MU-om",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Amoy na nagmumula sa lupang nabasa, lalo na pagkatapos ng ulan.",
+    "synonyms": ["Amoy ng basang lupa"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Naamoy namin ang alimuom matapos ang malakas na ulan."
+  },
+  {
+    "word": "Alindog",
+    "pronunciation": "a-lin-DOG",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Kaakit-akit na anyo o katangiang pumupukaw ng paghanga.",
+    "synonyms": ["Halina", "Pang-akit", "Ganda"],
+    "antonyms": ["Kapangitan"],
+    "example": "Ang alindog ng tanawin ay hinangaan ng lahat."
+  },
+  {
+    "word": "Alingawngaw",
+    "pronunciation": "a-ling-aw-NGAW",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Tunog na bumabalik matapos tumama sa isang bagay o lugar.",
+    "synonyms": ["Ugong", "Balik-tunog", "Alunignig"],
+    "antonyms": ["Katahimikan"],
+    "example": "Narinig ang alingawngaw ng kaniyang tinig sa kuweba."
+  },
+  {
+    "word": "Alipin",
+    "pronunciation": "a-li-PIN",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Taong pinagkaitan ng kalayaan at sapilitang pinaglilingkod.",
+    "synonyms": ["Busabos", "Bihag"],
+    "antonyms": ["Malaya", "Malayang tao"],
+    "example": "Ninais niyang wakasan ang buhay bilang alipin."
+  },
+  {
+    "word": "Alipusta",
+    "pronunciation": "a-li-PUS-ta",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Salitang o kilos na nagpapahiya at nanghahamak sa kapwa.",
+    "synonyms": ["Insulto", "Panghahamak", "Paglapastangan"],
+    "antonyms": ["Papuri", "Paggalang"],
+    "example": "Hindi dapat gamitin ang salita upang mang-alipusta ng kapwa."
+  },
+  {
+    "word": "Alitaptap",
+    "pronunciation": "a-li-tap-TAP",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Maliit na insektong naglalabas ng liwanag sa katawan.",
+    "synonyms": ["Aninipot"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Maraming alitaptap ang nakita namin sa bukid."
+  },
+  {
+    "word": "Alituntunin",
+    "pronunciation": "a-li-tun-TU-nin",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Mga patakaran o gabay na dapat sundin.",
+    "synonyms": ["Panuntunan", "Patakaran", "Batas"],
+    "antonyms": ["Paglabag", "Pagsuway"],
+    "example": "Dapat sundin ng bawat mag-aaral ang alituntunin ng paaralan."
+  },
+  {
+    "word": "Alpas",
+    "pronunciation": "AL-pas",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Pagkawala sa pagkakagapos o pagkakakulong.",
+    "synonyms": ["Kumawala", "Makawala", "Makawala sa gapos"],
+    "antonyms": ["Mabihag", "Mabilanggo"],
+    "example": "Nais niyang alpasin ang sarili mula sa mga limitasyong pumipigil sa kaniya."
+  },
+  {
+    "word": "Alalay",
+    "pronunciation": "a-la-LAY",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Taong nagbibigay ng tulong o suporta sa iba.",
+    "synonyms": ["Katulong", "Agapay", "Katulong"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Naging alalay siya ng kaniyang lolo sa paglalakad."
+  },
+  {
+    "word": "Alanganin",
+    "pronunciation": "a-la-NGA-nin",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Hindi tiyak, hindi sapat, o nasa alanganing kalagayan.",
+    "synonyms": ["Alangan", "Di-tiyak", "Alinlangan"],
+    "antonyms": ["Tiyak", "Sigurado"],
+    "example": "Alanganin ang kaniyang pasiya dahil kulang ang impormasyon."
+  },
+  {
+    "word": "Alinsangan",
+    "pronunciation": "a-lin-SA-ngan",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Mainit at maalinsangang pakiramdam na dulot ng mahalumigmig na hangin.",
+    "synonyms": ["Maalinsangang init", "Lagkit ng panahon"],
+    "antonyms": ["Lamig", "Preskong panahon"],
+    "example": "Ramdam ang alinsangan kahit hindi sumisikat ang araw."
+  },
+  {
+    "word": "Alon",
+    "pronunciation": "A-lon",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Pag-angat at pagbaba ng tubig sa dagat o ibang anyong-tubig.",
+    "synonyms": ["Daluyong", "Dapyo ng tubig"],
+    "antonyms": ["Katiwasayan ng tubig"],
+    "example": "Malalaking alon ang humampas sa dalampasigan."
+  },
+  {
+    "word": "Ambag",
+    "pronunciation": "AM-bag",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Bahagi o tulong na ibinibigay para sa isang layunin.",
+    "synonyms": ["Kontribusyon", "Bahagi", "Tulong"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Malaki ang kaniyang ambag sa proyekto ng klase."
+  },
+  {
+    "word": "Amihan",
+    "pronunciation": "a-MI-han",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Malamig na hanging nagmumula sa hilagang-silangan.",
+    "synonyms": ["Hanging hilagang-silangan"],
+    "antonyms": ["Habagat"],
+    "example": "Malamig ang simoy ng amihan tuwing Disyembre."
+  },
+  {
+    "word": "Aninag",
+    "pronunciation": "a-NI-nag",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Malabong tanaw o bahagyang pagkakita sa isang bagay.",
+    "synonyms": ["Anino", "Bahagyang tanaw"],
+    "antonyms": ["Kadiliman", "Hindi makita"],
+    "example": "May aninag ng liwanag mula sa bintana."
+  },
+  {
+    "word": "Anino",
+    "pronunciation": "a-NI-no",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Madilim na hugis na nalilikha kapag nahaharangan ang liwanag.",
+    "synonyms": ["Lilim", "Aninag"],
+    "antonyms": ["Liwanag"],
+    "example": "Nakita niya ang sariling anino sa dingding."
+  },
+  {
+    "word": "Antala",
+    "pronunciation": "an-TA-la",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Pagkabalam o pagkaantala sa isang gawain o pangyayari.",
+    "synonyms": ["Pagkabalam", "Pagpapaliban", "Pagkaantala"],
+    "antonyms": ["Pagpapatuloy", "Pagmamadali"],
+    "example": "Nagkaroon ng antala sa pagsisimula ng programa."
+  },
+  {
+    "word": "Atubili",
+    "pronunciation": "a-tu-BI-li",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Nag-aalinlangan o nag-aatubiling gumawa ng isang bagay.",
+    "synonyms": ["Nag-aalinlangan", "Nag-aatubili", "Nag-aatubang"],
+    "antonyms": ["Desidido", "Panatag"],
+    "example": "Atubili siyang sumagot dahil hindi siya sigurado."
+  },
+  {
+    "word": "Apuhap",
+    "pronunciation": "a-PU-hap",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Paghahanap o pagkilala sa isang bagay sa pamamagitan ng paghipo.",
+    "synonyms": ["Kapain", "Haplusin"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Inapuhap niya ang susi sa loob ng bag."
+  },
+  {
+    "word": "Apula",
+    "pronunciation": "a-PU-la",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Pigilin o tuluyang ihinto ang isang bagay, gaya ng apoy.",
+    "synonyms": ["Pawiin", "Patayin", "Supilin"],
+    "antonyms": ["Sindihan", "Pasiklabin"],
+    "example": "Agad na inapula ng mga bumbero ang apoy."
+  },
+  {
+    "word": "Apaw",
+    "pronunciation": "A-paw",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Sobra sa laman o dami hanggang lumampas sa hangganan.",
+    "synonyms": ["Umaapaw", "Labis", "Sobra"],
+    "antonyms": ["Kulang", "Salat"],
+    "example": "Apaw ang tubig sa timba dahil sa malakas na ulan."
+  },
+  {
+    "word": "Aruga",
+    "pronunciation": "a-RU-ga",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Pag-aalaga at pagmamalasakit sa isang tao.",
+    "synonyms": ["Kalinga", "Pag-aaruga", "Pag-aalaga"],
+    "antonyms": ["Pagpapabaya", "Pagpapasakit"],
+    "example": "Lumaki ang bata sa ilalim ng aruga ng kaniyang mga magulang."
+  },
+  {
+    "word": "Anyo",
+    "pronunciation": "AN-yo",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Hugis, anyo, o panlabas na katangian ng isang bagay.",
+    "synonyms": ["Hugis", "Kaanyuan", "Porma"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Nagbago ang anyo ng lumang gusali matapos itong ayusin."
+  },
+  {
+    "word": "Araw",
+    "pronunciation": "A-raw",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Panahong tumatagal nang humigit-kumulang dalawampu't apat na oras; maaari ring tumukoy sa bituing nagbibigay-liwanag sa daigdig.",
+    "synonyms": ["Maghapon", "Sikat ng araw"],
+    "antonyms": ["Gabi"],
+    "example": "Masayang sinalubong ng pamilya ang bagong araw."
+  },
+  {
+    "word": "Awit",
+    "pronunciation": "A-wit",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Tulang inaawit o pinagsamang mga salita at himig.",
+    "synonyms": ["Kanta", "Himig"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Ang awit na iyon ay nagpapaalala sa kaniya ng kabataan."
+  }
+]
+}

@@ -1,0 +1,384 @@
+{
+  "letter": "K",
+  "words": [
+    {
+      "word": "Kaba",
+      "pronunciation": "ka-ba",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pakiramdam ng takot, pag-aalala, o pagkabalisa.",
+      "synonyms": ["Pangamba", "Takot", "Pag-aalala"],
+      "antonyms": ["Kapanatagan", "Katiwasayan"],
+      "example": "Nakaramdam siya ng kaba bago magsimula ang paligsahan."
+    },
+    {
+      "word": "Kabanata",
+      "pronunciation": "ka-ba-na-ta",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Bahagi o seksiyon ng isang aklat o mahabang salaysay.",
+      "synonyms": ["Bahagi", "Yugto"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Natapos na niya ang unang kabanata ng nobela."
+    },
+    {
+      "word": "Kabanalan",
+      "pronunciation": "ka-ba-na-lan",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kalagayan ng pagiging banal, dalisay, o marangal.",
+      "synonyms": ["Kabanal-banalan", "Kadalisayan"],
+      "antonyms": ["Kasamaan", "Kalapastanganan"],
+      "example": "Itinuturo ng matatanda ang kahalagahan ng kabanalan."
+    },
+    {
+      "word": "Kabihasnan",
+      "pronunciation": "ka-bi-has-nan",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kalagayan o antas ng pag-unlad ng isang lipunan sa kultura, kaalaman, at pamumuhay.",
+      "synonyms": ["Sibilisasyon", "Kultura"],
+      "antonyms": ["Kawalan ng kaunlaran"],
+      "example": "Maraming naiambag ang sinaunang kabihasnan sa kasaysayan."
+    },
+    {
+      "word": "Kabiyak",
+      "pronunciation": "ka-bi-yak",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Isang bahagi ng bagay na hinati sa dalawa; maaari ring tumukoy sa asawa o minamahal.",
+      "synonyms": ["Katuwang", "Asawa", "Kalahati"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Itinuturing niya ang kaniyang asawa bilang kabiyak ng buhay."
+    },
+    {
+      "word": "Kabundukan",
+      "pronunciation": "ka-bun-du-kan",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Malawak na pook na binubuo ng magkakaugnay na mga bundok.",
+      "synonyms": ["Kabundukan ng mga bundok", "Bulubundukin"],
+      "antonyms": ["Kapatagan"],
+      "example": "Makikita sa kabundukan ang malawak na kagubatan."
+    },
+    {
+      "word": "Kabutihan",
+      "pronunciation": "ka-bu-ti-han",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Katangian ng pagiging mabuti, maayos, at makatarungan.",
+      "synonyms": ["Kagandahang-asal", "Kabaitan"],
+      "antonyms": ["Kasamaan", "Kalupitan"],
+      "example": "Ang kabutihan ay nagsisimula sa maliliit na gawa."
+    },
+    {
+      "word": "Kadakilaan",
+      "pronunciation": "ka-da-ki-la-an",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kalagayan ng pagiging dakila, marangal, o kahanga-hanga.",
+      "synonyms": ["Kadakilaan ng diwa", "Kadakilaan ng pagkatao"],
+      "antonyms": ["Kawalang-halaga", "Kababaan"],
+      "example": "Ipinakita niya ang kadakilaan sa pamamagitan ng paglilingkod."
+    },
+    {
+      "word": "Kadiliman",
+      "pronunciation": "ka-di-li-man",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kalagayan ng kawalan ng liwanag; maaari ring sumagisag sa kasamaan o kawalan ng pag-asa.",
+      "synonyms": ["Kadiliman ng gabi", "Kawalan ng liwanag"],
+      "antonyms": ["Liwanag", "Tanglaw"],
+      "example": "Unti-unting nilamon ng kadiliman ang buong paligid."
+    },
+    {
+      "word": "Kagandahan",
+      "pronunciation": "ka-gan-da-han",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Katangian ng isang bagay o pangyayaring kaaya-aya at kahanga-hanga.",
+      "synonyms": ["Ganda", "Kariktan", "Alindog"],
+      "antonyms": ["Kapangitan"],
+      "example": "Hindi lamang sa anyo matatagpuan ang kagandahan."
+    },
+    {
+      "word": "Kagubatan",
+      "pronunciation": "ka-gu-ba-tan",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Malawak na pook na maraming puno, halaman, at iba pang buhay-ilang.",
+      "synonyms": ["Gubat", "Kakahuyan"],
+      "antonyms": ["Kapatagan", "Disyerto"],
+      "example": "Maraming uri ng hayop ang naninirahan sa kagubatan."
+    },
+    {
+      "word": "Kahapunan",
+      "pronunciation": "ka-ha-pu-nan",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Panahon sa pagitan ng tanghali at paglubog ng araw.",
+      "synonyms": ["Hapon", "Takipsilim"],
+      "antonyms": ["Umaga"],
+      "example": "Sa kahapunan sila nagpasiyang mamasyal."
+    },
+    {
+      "word": "Kaharian",
+      "pronunciation": "ka-ha-ri-an",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Teritoryo o estadong pinamumunuan ng isang hari o reyna.",
+      "synonyms": ["Reyno", "Nasasakupan ng monarkiya"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Namuhay nang payapa ang mga tao sa kaharian."
+    },
+    {
+      "word": "Kahulugan",
+      "pronunciation": "ka-hu-lu-gan",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Diwa o kaisipang ipinahahayag ng isang salita, kilos, o pangyayari.",
+      "synonyms": ["Diwa", "Pakahulugan", "Kaisipan"],
+      "antonyms": ["Kawalan ng saysay"],
+      "example": "Ipinaliwanag ng guro ang kahulugan ng salita."
+    },
+    {
+      "word": "Kahungkagan",
+      "pronunciation": "ka-hung-ka-gan",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kalagayan ng pagiging walang laman o walang kabuluhan.",
+      "synonyms": ["Kawalan", "Kawalang-laman"],
+      "antonyms": ["Kapuspusan", "Kasapatan"],
+      "example": "Naramdaman niya ang kahungkagan matapos mawala ang kaniyang layunin."
+    },
+    {
+      "word": "Kahoy",
+      "pronunciation": "ka-hoy",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Matigas na bahagi ng puno na ginagamit sa paggawa ng iba't ibang kagamitan.",
+      "synonyms": ["Tabla", "Tabla ng kahoy"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Gumawa siya ng maliit na upuan mula sa kahoy."
+    },
+    {
+      "word": "Kaibigan",
+      "pronunciation": "ka-i-bi-gan",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Taong may mabuting ugnayan at pagtitiwala sa ibang tao.",
+      "synonyms": ["Kasama", "Kakilala", "Katuwang"],
+      "antonyms": ["Kaaway", "Kalaban"],
+      "example": "Ang tunay na kaibigan ay handang makinig."
+    },
+    {
+      "word": "Kailanman",
+      "pronunciation": "ka-i-lan-man",
+      "part_of_speech": "Pang-abay",
+      "meaning": "Sa anumang panahon o pagkakataon; maaari ring mangahulugang kahit kailan.",
+      "synonyms": ["Anumang oras", "Kahit kailan"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Hindi ko kailanman malilimutan ang araw na iyon."
+    },
+    {
+      "word": "Kakambal",
+      "pronunciation": "ka-kam-bal",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Isa sa dalawang sanggol na isinilang mula sa iisang pagbubuntis; maaari ring tumukoy sa dalawang bagay na magkaugnay.",
+      "synonyms": ["Kambal", "Kapareha"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Magkahawig ang dalawang magkakakambal."
+    },
+    {
+      "word": "Kakayahan",
+      "pronunciation": "ka-ka-ya-han",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Lakas, husay, o kapasidad ng isang tao upang magawa ang isang bagay.",
+      "synonyms": ["Kasanayan", "Kahusayan", "Talento"],
+      "antonyms": ["Kawalan ng kakayahan"],
+      "example": "Patuloy niyang pinauunlad ang kaniyang kakayahan."
+    },
+    {
+      "word": "Kalayaan",
+      "pronunciation": "ka-la-ya-an",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kalagayan ng pagiging malaya at hindi napipigilan ng hindi makatarungang kapangyarihan.",
+      "synonyms": ["Kasarinlan", "Kalagayang malaya"],
+      "antonyms": ["Pagkaalipin", "Pagkakagapos"],
+      "example": "Mahalaga sa bawat mamamayan ang kalayaan."
+    },
+    {
+      "word": "Kalawakan",
+      "pronunciation": "ka-la-wa-kan",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Malawak na espasyo o lawak ng isang lugar; maaari ring tumukoy sa sansinukob.",
+      "synonyms": ["Kalawakan ng sansinukob", "Lawak"],
+      "antonyms": ["Kakitiran", "Kaliitan"],
+      "example": "Maraming bituin ang makikita sa kalawakan."
+    },
+    {
+      "word": "Kalikasan",
+      "pronunciation": "ka-li-ka-san",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kabuuan ng mga likas na bagay at prosesong matatagpuan sa mundo.",
+      "synonyms": ["Kapaligiran", "Daigdig na likas"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Dapat pangalagaan ang kalikasan."
+    },
+    {
+      "word": "Kalinisan",
+      "pronunciation": "ka-li-ni-san",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kalagayan ng pagiging malinis at walang dumi.",
+      "synonyms": ["Kalinaw", "Kadalisayan"],
+      "antonyms": ["Karumihan", "Dumihan"],
+      "example": "Pinananatili nila ang kalinisan ng paaralan."
+    },
+    {
+      "word": "Kalinga",
+      "pronunciation": "ka-ling-a",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pag-aalaga, pag-aaruga, at pagbibigay-proteksiyon sa isang tao.",
+      "synonyms": ["Aruga", "Pagkalinga", "Pag-aaruga"],
+      "antonyms": ["Pagpapabaya", "Pagpapahirap"],
+      "example": "Kailangan ng bawat bata ang kalinga ng pamilya."
+    },
+    {
+      "word": "Kalungkutan",
+      "pronunciation": "ka-lung-ku-tan",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pakiramdam ng lungkot o kawalan ng saya.",
+      "synonyms": ["Pangungulila", "Dalamhati", "Pighati"],
+      "antonyms": ["Kasiyahan", "Kagalakan"],
+      "example": "Napawi ang kaniyang kalungkutan nang dumating ang mga kaibigan."
+    },
+    {
+      "word": "Kamalayan",
+      "pronunciation": "ka-ma-la-yan",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagkaunawa o pagkabatid sa sarili, kapaligiran, at mga pangyayari.",
+      "synonyms": ["Pagkabatid", "Pagkaunawa", "Kaalaman"],
+      "antonyms": ["Kawalang-malay", "Kawalan ng kamalayan"],
+      "example": "Mahalaga ang kamalayan sa mga suliranin ng lipunan."
+    },
+    {
+      "word": "Kanlungan",
+      "pronunciation": "kan-lu-ngan",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Lugar o taong nagbibigay ng proteksiyon, ginhawa, at kaligtasan.",
+      "synonyms": ["Silungan", "Kupkop", "Pangangalaga"],
+      "antonyms": ["Panganib", "Pagkakalantad"],
+      "example": "Naging kanlungan niya ang tahanan ng kaniyang lola."
+    },
+    {
+      "word": "Kapalaran",
+      "pronunciation": "ka-pa-la-ran",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kalagayan o mga pangyayaring nagaganap sa buhay ng isang tao.",
+      "synonyms": ["Tadhana", "Palad", "Suwerteng nakalaan"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Naniniwala siyang may kakayahan siyang hubugin ang sariling kapalaran."
+    },
+    {
+      "word": "Kapayapaan",
+      "pronunciation": "ka-pa-ya-pa-an",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kalagayan ng katahimikan at kawalan ng alitan o karahasan.",
+      "synonyms": ["Katiwasayan", "Kapanatagan", "Katahimikan"],
+      "antonyms": ["Kaguluhan", "Alitan", "Digmaan"],
+      "example": "Nagsisikap ang lahat na mapanatili ang kapayapaan."
+    },
+    {
+      "word": "Kariktan",
+      "pronunciation": "ka-rik-tan",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kagandahan o kaaya-ayang anyo na nakaaakit ng paghanga.",
+      "synonyms": ["Alindog", "Ganda", "Kagandahan"],
+      "antonyms": ["Kapangitan"],
+      "example": "Hinangaan niya ang kariktan ng tanawing bundok."
+    },
+    {
+      "word": "Kasarinlan",
+      "pronunciation": "ka-sa-rin-lan",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kalagayan ng pagiging malaya at may sariling kapangyarihang mamahala.",
+      "synonyms": ["Kalayaan", "Pagsasarili", "Kasarinlan ng bansa"],
+      "antonyms": ["Pananakop", "Pagkaalipin"],
+      "example": "Ipinaglaban ng mga bayani ang kasarinlan ng bayan."
+    },
+    {
+      "word": "Kasaysayan",
+      "pronunciation": "ka-say-sa-yan",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Salaysay ng mga naganap na pangyayari sa nakaraan.",
+      "synonyms": ["Nakaraan", "Salaysay ng nakaraan"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Maraming aral ang maaaring makuha sa kasaysayan."
+    },
+    {
+      "word": "Katapangan",
+      "pronunciation": "ka-ta-pa-ngan",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kakayahang harapin ang panganib, takot, o pagsubok nang may lakas ng loob.",
+      "synonyms": ["Lakas ng loob", "Tapang", "Kagitingan"],
+      "antonyms": ["Kaduwagan", "Karuwagan"],
+      "example": "Ipinakita niya ang katapangan sa gitna ng pagsubok."
+    },
+    {
+      "word": "Katwiran",
+      "pronunciation": "kat-wi-ran",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Dahilan o paliwanag na ginagamit upang bigyang-katwiran ang isang paniniwala o kilos.",
+      "synonyms": ["Dahilan", "Pangangatwiran", "Rason"],
+      "antonyms": ["Kawalang-katwiran"],
+      "example": "Ipinaliwanag niya ang kaniyang katwiran nang mahinahon."
+    },
+    {
+      "word": "Kawangis",
+      "pronunciation": "ka-wa-ngis",
+      "part_of_speech": "Pang-uri / Pangngalan",
+      "meaning": "May pagkakahawig o pagkakatulad sa anyo o katangian.",
+      "synonyms": ["Kamukha", "Kahawig", "Kaparis"],
+      "antonyms": ["Kabaligtaran", "Kaiba"],
+      "example": "Ang kaniyang larawan ay kawangis ng kaniyang ama."
+    },
+    {
+      "word": "Kayumanggi",
+      "pronunciation": "ka-yu-mang-gi",
+      "part_of_speech": "Pang-uri / Pangngalan",
+      "meaning": "Kulay na nasa pagitan ng kayumanggi at mapusyaw na tsokolate; ginagamit din upang ilarawan ang kulay ng balat.",
+      "synonyms": ["Kulay-tsokolate", "Brown"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Kayumanggi ang kulay ng kaniyang balat."
+    },
+    {
+      "word": "Kidlat",
+      "pronunciation": "kid-lat",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Maliwanag na kislap ng kuryente sa himpapawid na karaniwang nagaganap kasabay ng kulog.",
+      "synonyms": ["Lintik"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Mabilis na gumuhit ang kidlat sa kalangitan."
+    },
+    {
+      "word": "Kislap",
+      "pronunciation": "kis-lap",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Maikli at biglaang liwanag o ningning.",
+      "synonyms": ["Kintab", "Kislap-liwanag", "Silahis"],
+      "antonyms": ["Kadiliman", "Kawalan ng ningning"],
+      "example": "May kislap ng tuwa sa kaniyang mga mata."
+    },
+    {
+      "word": "Kipot",
+      "pronunciation": "ki-pot",
+      "part_of_speech": "Pangngalan / Pang-uri",
+      "meaning": "Makitid na daanan ng tubig sa pagitan ng dalawang lupain; maaari ring mangahulugang hindi malawak.",
+      "synonyms": ["Makipot na daanan", "Makipot na lagusan"],
+      "antonyms": ["Malawak", "Maluwang"],
+      "example": "Dumaan ang bangka sa makitid na kipot."
+    },
+    {
+      "word": "Kumunoy",
+      "pronunciation": "ku-mu-noy",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Lupang malambot at maputik na maaaring lumubog ang isang bagay kapag naapakan; maaari ring sumagisag sa mahirap na kalagayan.",
+      "synonyms": ["Lusak", "Lunakan"],
+      "antonyms": ["Matigas na lupa"],
+      "example": "Nahirapan silang makatawid sa kumunoy."
+    },
+    {
+      "word": "Kutob",
+      "pronunciation": "ku-tob",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pakiramdam o hinalang nabubuo kahit walang sapat na patunay.",
+      "synonyms": ["Pahiwatig", "Hinala", "Intuwisyon"],
+      "antonyms": ["Katiyakan", "Kawalan ng hinala"],
+      "example": "May kutob siyang may mahalagang mangyayari."
+    }
+  ]
+}
+

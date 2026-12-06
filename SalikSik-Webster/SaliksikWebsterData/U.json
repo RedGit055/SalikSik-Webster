@@ -1,0 +1,375 @@
+{
+  "letter": "U",
+  "words": [
+  {
+    "word": "Uhaw",
+    "pronunciation": "U-haw",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Nakadarama ng matinding pangangailangan na uminom.",
+    "synonyms": ["Nauuhaw", "Tuyo ang lalamunan"],
+    "antonyms": ["Nabusog sa tubig", "Nakapag-inom"],
+    "example": "Uhaw siya matapos tumakbo."
+  },
+  {
+    "word": "Ugat",
+    "pronunciation": "U-gat",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Bahagi ng halaman na sumisipsip ng tubig at sustansiya mula sa lupa.",
+    "synonyms": ["Punlaang-ugat"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Malalim ang ugat ng punong mangga."
+  },
+  {
+    "word": "Ugnay",
+    "pronunciation": "UG-nay",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Kaugnayan o koneksiyon ng dalawang bagay o ideya.",
+    "synonyms": ["Kaugnayan", "Koneksiyon", "Relasyon"],
+    "antonyms": ["Pagkakahiwalay", "Pagkakawalay"],
+    "example": "May ugnay ang edukasyon sa pag-unlad."
+  },
+  {
+    "word": "Ugnayan",
+    "pronunciation": "ug-NA-yan",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Pagkakaroon ng koneksiyon o relasyon sa pagitan ng mga tao o bagay.",
+    "synonyms": ["Relasyon", "Kaugnayan", "Pakikipag-ugnayan"],
+    "antonyms": ["Pagkakahiwalay", "Pagkakawatak"],
+    "example": "Mahalaga ang mabuting ugnayan sa pamilya."
+  },
+  {
+    "word": "Ugali",
+    "pronunciation": "u-GA-li",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Karaniwang asal o paraan ng pagkilos ng isang tao.",
+    "synonyms": ["Asal", "Gawi", "Kaugalian"],
+    "antonyms": ["Walang tiyak na kasalungat"],
+    "example": "Maganda ang ugali ng bagong mag-aaral."
+  },
+  {
+    "word": "Ukit",
+    "pronunciation": "U-kit",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Disenyong nililok o nililimbag sa ibabaw ng isang bagay.",
+    "synonyms": ["Lilim", "Lilok", "Disenyo"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Kahanga-hanga ang ukit sa kahoy."
+  },
+  {
+    "word": "Ukitin",
+    "pronunciation": "u-KI-tin",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Gumawa ng disenyo sa pamamagitan ng pag-aalis o pag-ukit ng bahagi ng materyal.",
+    "synonyms": ["Likhain sa pamamagitan ng paglilok", "Lihukin"],
+    "antonyms": ["Pakinisin", "Patagin"],
+    "example": "Ukitin niya ang pangalan sa kahoy."
+  },
+  {
+    "word": "Ulan",
+    "pronunciation": "U-lan",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Tubig na bumabagsak mula sa mga ulap.",
+    "synonyms": ["Buhos ng tubig", "Pag-ulan"],
+    "antonyms": ["Tagtuyot"],
+    "example": "Malakas ang ulan kagabi."
+  },
+  {
+    "word": "Ulila",
+    "pronunciation": "u-LI-la",
+    "part_of_speech": "Pang-uri / Pangngalan",
+    "meaning": "Taong nawalan ng magulang o walang magulang na nag-aaruga.",
+    "synonyms": ["Walang magulang", "Naulila"],
+    "antonyms": ["May magulang"],
+    "example": "Tinulungan ng komunidad ang ulilang bata."
+  },
+  {
+    "word": "Ulo",
+    "pronunciation": "U-lo",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Bahagi ng katawan na kinalalagyan ng utak, mata, ilong, at bibig.",
+    "synonyms": ["Pangulo (sa ibang gamit)", "Punong bahagi"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Masakit ang kaniyang ulo."
+  },
+  {
+    "word": "Umalalay",
+    "pronunciation": "u-ma-LA-lay",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Tumulong o sumuporta sa isang taong nangangailangan.",
+    "synonyms": ["Tumulong", "Sumuporta", "Gumabay"],
+    "antonyms": ["Pabayaan", "Talikuran"],
+    "example": "Umalalay siya sa matandang tumatawid."
+  },
+  {
+    "word": "Umahon",
+    "pronunciation": "u-ma-HON",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Umakyat mula sa mababang lugar o umahon mula sa tubig.",
+    "synonyms": ["Umakyat", "Umakyat mula sa tubig"],
+    "antonyms": ["Bumaba", "Sumisid"],
+    "example": "Umahon ang bata mula sa ilog."
+  },
+  {
+    "word": "Umaalinsangan",
+    "pronunciation": "u-ma-a-lin-SA-ngan",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Nagiging mainit at maalinsangan ang paligid.",
+    "synonyms": ["Umiinit", "Nagiging maalinsangan"],
+    "antonyms": ["Lumalamig"],
+    "example": "Umaalinsangan ang panahon bago umulan."
+  },
+  {
+    "word": "Umalpas",
+    "pronunciation": "u-mal-PAS",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Makalaya mula sa pagkakagapos o pagkakakulong.",
+    "synonyms": ["Kumawala", "Makawala", "Makawala sa gapos"],
+    "antonyms": ["Magapos", "Mabihag"],
+    "example": "Umalpas ang ibon mula sa hawla."
+  },
+  {
+    "word": "Umalpas",
+    "pronunciation": "u-mal-PAS",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Makawala sa isang mahirap o mapang-aping kalagayan.",
+    "synonyms": ["Makawala", "Makalaya", "Makabangon"],
+    "antonyms": ["Magapos", "Magpaalipin"],
+    "example": "Umalpas siya sa kahirapang kaniyang naranasan."
+  },
+  {
+    "word": "Umalpasin",
+    "pronunciation": "u-mal-pa-SIN",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Alisin ang pagkakagapos o pagkakabigkis.",
+    "synonyms": ["Kalagin", "Tanggalin ang gapos"],
+    "antonyms": ["Gapusin", "Talian"],
+    "example": "Umalpasin mo ang tali sa kaniyang kamay."
+  },
+  {
+    "word": "Umid",
+    "pronunciation": "U-mid",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Hindi makapagsalita dahil sa matinding damdamin o pagkabigla.",
+    "synonyms": ["Hindi makapagsalita", "Natahimik"],
+    "antonyms": ["Madaldal", "Palasalita"],
+    "example": "Umid siya nang marinig ang balita."
+  },
+  {
+    "word": "Umiral",
+    "pronunciation": "u-mi-RAL",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Magkaroon ng bisa, kapangyarihan, o pag-iral.",
+    "synonyms": ["Manaig", "Magbisa", "Maging umiiral"],
+    "antonyms": ["Mawala", "Mabigo"],
+    "example": "Dapat umiral ang katarungan sa lipunan."
+  },
+  {
+    "word": "Umuusbong",
+    "pronunciation": "u-mu-USBONG",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Unti-unting lumilitaw o nagsisimulang lumago.",
+    "synonyms": ["Sumisibol", "Lumalago", "Namumukadkad"],
+    "antonyms": ["Nalalanta", "Nawawala"],
+    "example": "Umuusbong ang bagong dahon sa halaman."
+  },
+  {
+    "word": "Usbong",
+    "pronunciation": "USBONG",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Bagong sibol na bahagi ng halaman.",
+    "synonyms": ["Sibol", "Supling"],
+    "antonyms": ["Lanta"],
+    "example": "May usbong na ang itinanim niyang buto."
+  },
+  {
+    "word": "Usisa",
+    "pronunciation": "u-SI-sa",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Pagtatanong o pagsisiyasat upang malaman ang isang bagay.",
+    "synonyms": ["Pagtatanong", "Pagsisiyasat", "Pagsasaliksik"],
+    "antonyms": ["Pagwawalang-bahala"],
+    "example": "Nagsagawa siya ng usisa tungkol sa pangyayari."
+  },
+  {
+    "word": "Usisain",
+    "pronunciation": "u-si-SA-in",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Siyasatin o tanungin nang mabuti upang malaman ang katotohanan.",
+    "synonyms": ["Siyasatin", "Imbestigahan", "Saliksikin"],
+    "antonyms": ["Balewalain", "Ipagsawalang-bahala"],
+    "example": "Usisain muna ang impormasyon bago maniwala."
+  },
+  {
+    "word": "Usog",
+    "pronunciation": "U-sog",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Paniniwalang may masamang epekto ang di-karaniwang paghanga sa isang bata.",
+    "synonyms": ["Masamang mata"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Pinaniniwalaan ng ilan ang usog sa kanilang pamayanan."
+  },
+  {
+    "word": "Usli",
+    "pronunciation": "US-li",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Bahaging nakausli o lumalampas sa karaniwang hugis o hangganan.",
+    "synonyms": ["Umbok", "Nakausling bahagi"],
+    "antonyms": ["Lubog", "Lukong"],
+    "example": "May usli ang kahoy sa gilid ng mesa."
+  },
+  {
+    "word": "Utak",
+    "pronunciation": "U-tak",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Bahagi ng katawan na namamahala sa pag-iisip, pag-alala, at pagkilos.",
+    "synonyms": ["Isip", "Diwa"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Gamitin ang utak sa paglutas ng suliranin."
+  },
+  {
+    "word": "Unawa",
+    "pronunciation": "u-NA-wa",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Kakayahang maintindihan ang isang bagay o pangyayari.",
+    "synonyms": ["Pag-intindi", "Pagkaunawa", "Pagkabatid"],
+    "antonyms": ["Kalituhan", "Di-pagkakaunawa"],
+    "example": "Kailangan ang unawa sa pagbabasa ng akda."
+  },
+  {
+    "word": "Unawain",
+    "pronunciation": "u-na-WA-in",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Intindihin o alamin ang kahulugan ng isang bagay.",
+    "synonyms": ["Intindihin", "Unawain", "Unawain nang mabuti"],
+    "antonyms": ["Balewalain", "Ipagwalang-bahala"],
+    "example": "Unawain muna ang tanong bago sumagot."
+  },
+  {
+    "word": "Unti-unti",
+    "pronunciation": "un-ti-UN-ti",
+    "part_of_speech": "Pang-abay",
+    "meaning": "Dahan-dahan o paunti-unting nagaganap.",
+    "synonyms": ["Dahan-dahan", "Paunti-unti", "Paisa-isa"],
+    "antonyms": ["Biglaan", "Agad-agad"],
+    "example": "Unti-unti siyang natutong magbasa."
+  },
+  {
+    "word": "Urong",
+    "pronunciation": "U-rong",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Paggalaw palayo o paatras mula sa kinaroroonan.",
+    "synonyms": ["Pag-atras", "Paglayo"],
+    "antonyms": ["Abante", "Pagsulong"],
+    "example": "Isang urong ang ginawa niya upang makaiwas."
+  },
+  {
+    "word": "Urong-sulong",
+    "pronunciation": "u-rong-SU-long",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Hindi tiyak ang pasya o pabago-bago ang kilos.",
+    "synonyms": ["Alinlangan", "Nag-aalinlangan"],
+    "antonyms": ["Matatag", "Tiyak"],
+    "example": "Urong-sulong siya sa kaniyang desisyon."
+  },
+  {
+    "word": "Usisa",
+    "pronunciation": "u-SI-sa",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Pag-uusisa o paghahanap ng karagdagang impormasyon.",
+    "synonyms": ["Pagsisiyasat", "Pagtatanong"],
+    "antonyms": ["Kawalang-interes"],
+    "example": "Naging daan ang kaniyang usisa sa bagong tuklas."
+  },
+  {
+    "word": "Uhawin",
+    "pronunciation": "u-HA-win",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Maging sanhi upang makaramdam ng pagkauhaw.",
+    "synonyms": ["Pauhawin"],
+    "antonyms": ["Pawiin ang uhaw"],
+    "example": "Huwag uhawin ang katawan sa matinding init."
+  },
+  {
+    "word": "Ukol",
+    "pronunciation": "U-kol",
+    "part_of_speech": "Pang-ukol",
+    "meaning": "Ginagamit upang tukuyin ang paksa o bagay na pinag-uusapan.",
+    "synonyms": ["Tungkol", "Patungkol"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Ang talakayan ay ukol sa kalikasan."
+  },
+  {
+    "word": "Ukolin",
+    "pronunciation": "u-ko-LIN",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Italaga o iukol ang isang bagay sa isang layunin.",
+    "synonyms": ["Italaga", "Ilaan", "Ihandog"],
+    "antonyms": ["Bawiin", "Ilayo"],
+    "example": "Ukolin niya ang kaniyang oras sa pag-aaral."
+  },
+  {
+    "word": "Ulat",
+    "pronunciation": "U-lat",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Pagsasalaysay o paglalahad ng impormasyon tungkol sa isang paksa o pangyayari.",
+    "synonyms": ["Balita", "Salaysay", "Pahayag"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Inilahad niya ang ulat sa harap ng klase."
+  },
+  {
+    "word": "Ulatin",
+    "pronunciation": "u-LA-tin",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Iulat o ipahayag ang impormasyon tungkol sa isang pangyayari.",
+    "synonyms": ["Ihayag", "Ibalita", "Isalaysay"],
+    "antonyms": ["Itago", "Ilihim"],
+    "example": "Ulatin agad ang anumang problemang napansin."
+  },
+  {
+    "word": "Umiwas",
+    "pronunciation": "u-mi-WAS",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Lumayo o hindi sumali sa isang bagay upang maiwasan ang panganib o gulo.",
+    "synonyms": ["Lumayo", "Dumistansiya", "Maglayo"],
+    "antonyms": ["Lumapit", "Harapin"],
+    "example": "Umiwas siya sa gulo."
+  },
+  {
+    "word": "Umasa",
+    "pronunciation": "u-ma-SA",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Magkaroon ng paniniwalang maaaring mangyari ang isang mabuting bagay.",
+    "synonyms": ["Umasa", "Magtiwala", "Manalig"],
+    "antonyms": [" mawalan ng pag-asa", "Panghinaan ng loob"],
+    "example": "Umasa siyang magiging maayos ang lahat."
+  },
+  {
+    "word": "Ugat-lahi",
+    "pronunciation": "u-gat-LA-hi",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Pinagmulan o pinagsasaluhang pinagmulan ng isang angkan o lahi.",
+    "synonyms": ["Pinagmulan", "Angkan", "Lahi"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Ipinagmamalaki niya ang kaniyang ugat-lahi."
+  },
+  {
+    "word": "Ulirat",
+    "pronunciation": "u-LI-rat",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Malay o kamalayan ng isang tao sa kaniyang paligid.",
+    "synonyms": ["Malay", "Kamalayan", "Diwa"],
+    "antonyms": ["Pagkawala ng malay", "Pagkahimatay"],
+    "example": "Nabalik ang kaniyang ulirat matapos mahimatay."
+  },
+  {
+    "word": "Udyok",
+    "pronunciation": "UD-yok",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Paghihikayat o puwersang nagtutulak sa isang tao upang kumilos.",
+    "synonyms": ["Himok", "Ganyak", "Panghihikayat"],
+    "antonyms": ["Pigil", "Panghihina ng loob"],
+    "example": "Ang pagmamahal sa pamilya ang udyok niya upang magsikap."
+  }
+]
+}
+

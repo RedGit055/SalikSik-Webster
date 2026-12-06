@@ -1,0 +1,23 @@
+{
+  "letter": "Ñ",
+  "words": [
+  {
+    "word": "Ñandú",
+    "pronunciation": "nyaN-DU",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Isang malaking ibong hindi nakalilipad na matatagpuan sa Timog Amerika.",
+    "synonyms": ["Rhea"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Ang ñandú ay isang uri ng ibong tumatakbo sa halip na lumipad."
+  },
+  {
+    "word": "Ñora",
+    "pronunciation": "NYO-ra",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Tawag sa isang ginang o nakatatandang babae sa ilang gamit sa wikang Espanyol.",
+    "synonyms": ["Señora"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Ginamit niya ang salitang ñora bilang magalang na pagtawag sa ginang."
+  }
+]
+}

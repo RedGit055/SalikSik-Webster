@@ -1,0 +1,96 @@
+{
+  "letter": "NG",
+  "words": [
+  {
+    "word": "Nganga",
+    "pronunciation": "nga-nga",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Pagnguya ng bunga ng ikmo na karaniwang may kasamang apog at dahon ng ikmo.",
+    "synonyms": ["Pag-nga-nganga"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Bahagi ng tradisyon sa ilang pamayanan ang pagnganga."
+  },
+  {
+    "word": "Ngawit",
+    "pronunciation": "nga-wit",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Nakakaramdam ng pananakit o pagkapagod dahil sa matagal na pagkakabuka o pagkakabigat ng isang bahagi ng katawan.",
+    "synonyms": ["Pagod", "Nanakit"],
+    "antonyms": ["Komportable"],
+    "example": "Nangawit ang kaniyang panga sa matagal na pagsasalita."
+  },
+  {
+    "word": "Ngilo",
+    "pronunciation": "ngi-lo",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Matalim na pakiramdam sa ngipin na maaaring maranasan kapag kumakain ng malamig o maasim.",
+    "synonyms": ["Pangingilo"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Nakaramdam siya ng ngilo matapos uminom ng malamig na tubig."
+  },
+  {
+    "word": "Nginig",
+    "pronunciation": "ngi-nig",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Hindi sinasadyang pangingatal o pagyanig ng katawan.",
+    "synonyms": ["Pangingatal", "Panginginig"],
+    "antonyms": ["Katatagan"],
+    "example": "Hindi niya mapigilan ang nginig dahil sa lamig."
+  },
+  {
+    "word": "Ngitngit",
+    "pronunciation": "ngit-ngit",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Matinding galit o sama ng loob.",
+    "synonyms": ["Poot", "Matinding galit"],
+    "antonyms": ["Pagpapatawad", "Pagmamahal"],
+    "example": "Naramdaman niya ang ngitngit dahil sa kawalang-katarungan."
+  },
+  {
+    "word": "Ngisi",
+    "pronunciation": "ngi-si",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Ngiting may bahid ng pangungutya, panlilibak, o pagkailang.",
+    "synonyms": ["Ngiting pilit", "Ngiting mapanukso"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Isang ngisi lamang ang isinagot niya sa panunukso."
+  },
+  {
+    "word": "Ngiyaw",
+    "pronunciation": "ngi-yaw",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Tunog na karaniwang inilalabas ng pusa.",
+    "synonyms": ["Miyaw"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Narinig namin ang ngiyaw ng pusang nasa labas."
+  },
+  {
+    "word": "Nguso",
+    "pronunciation": "ngu-so",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Nakausling bahagi ng bibig o ng mukha ng ilang hayop.",
+    "synonyms": ["Bibig", "Suso ng mukha"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Mahaba ang nguso ng baboy-ramo."
+  },
+  {
+    "word": "Nguyngoy",
+    "pronunciation": "nguy-ngoy",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Mahina at tuluy-tuloy na pag-iyak o pag-ungol.",
+    "synonyms": ["Ungol", "Paghikbi"],
+    "antonyms": ["Tawa"],
+    "example": "Narinig ang nguyngoy ng batang ayaw pang umuwi."
+  },
+  {
+    "word": "Ngatal",
+    "pronunciation": "nga-tal",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Panginginig ng katawan dahil sa takot, lamig, o matinding damdamin.",
+    "synonyms": ["Pangingatal", "Nginig"],
+    "antonyms": ["Kapanatagan"],
+    "example": "May ngatal sa kaniyang tinig habang nagsasalita."
+  }
+]
+}
+

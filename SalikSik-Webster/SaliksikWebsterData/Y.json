@@ -1,0 +1,366 @@
+{
+  "letter": "Y",
+  "words": [
+    {
+      "word": "Yabag",
+      "pronunciation": "YA-bag",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Tunog o bakas ng mga hakbang ng paa.",
+      "synonyms": ["Hakbang", "Yapak"],
+      "antonyms": ["Walang malapit na kasalungat"],
+      "example": "Narinig ko ang yabag niya sa pasilyo."
+    },
+    {
+      "word": "Yabang",
+      "pronunciation": "YA-bang",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagpapakita ng labis na pagmamataas o pagyayabang.",
+      "synonyms": ["Pagmamataas", "Pagmamalaki"],
+      "antonyms": ["Pagpapakumbaba", "Kababaang-loob"],
+      "example": "Hindi nagugustuhan ng marami ang kaniyang yabang."
+    },
+    {
+      "word": "Yabo",
+      "pronunciation": "YA-bo",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagkaluwag o pagiging buhaghag ng lupa o lamang-ugat.",
+      "synonyms": ["Pagkaluwag", "Pagkabuhaghag"],
+      "antonyms": ["Pagkakakompak", "Pagkasiksik"],
+      "example": "Napansin ng magsasaka ang yabo ng lupa."
+    },
+    {
+      "word": "Yabong",
+      "pronunciation": "YA-bong",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Masagana at luntiang paglago ng mga dahon o halaman.",
+      "synonyms": ["Paglago", "Luntiang kasaganaan"],
+      "antonyms": ["Pagkalanta", "Pagkatuyo"],
+      "example": "Kahanga-hanga ang yabong ng mga halaman sa hardin."
+    },
+    {
+      "word": "Yagang",
+      "pronunciation": "YA-gang",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Sukdulang pagkanipis ng isang bagay na patag.",
+      "synonyms": ["Pagkanipis"],
+      "antonyms": ["Pagkapal"],
+      "example": "Kapansin-pansin ang yagang ng lumang tela."
+    },
+    {
+      "word": "Yagong",
+      "pronunciation": "YA-gong",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Sukdulang pagkanipis ng isang mahaba at makitid na bagay.",
+      "synonyms": ["Pagkanipis"],
+      "antonyms": ["Pagkapal"],
+      "example": "Makikita ang yagong ng manipis na sanga."
+    },
+    {
+      "word": "Yagyag",
+      "pronunciation": "YAG-yag",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Uri ng pagtakbo o paglakad na may maliliit at mabilis na hakbang.",
+      "synonyms": ["Pagkakaripas", "Mabilis na paghakbang"],
+      "antonyms": ["Mabagal na paglakad"],
+      "example": "Sa yagyag ng kabayo, mabilis silang nakalayo."
+    },
+    {
+      "word": "Yakag",
+      "pronunciation": "YA-kag",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Panghihikayat o paanyayang sumama o makibahagi.",
+      "synonyms": ["Paanyaya", "Panghihikayat"],
+      "antonyms": ["Pagtanggi", "Pagtutol"],
+      "example": "Tinanggap niya ang yakag ng kaniyang kaibigan."
+    },
+    {
+      "word": "Yakal",
+      "pronunciation": "YA-kal",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Isang uri ng punongkahoy na nagbibigay ng matibay na kahoy.",
+      "synonyms": ["Walang malapit na kasingkahulugan"],
+      "antonyms": ["Walang malapit na kasalungat"],
+      "example": "Ginamit ang kahoy ng yakal sa paggawa ng bahay."
+    },
+    {
+      "word": "Yakap",
+      "pronunciation": "YA-kap",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagdikit at pagpalibot ng mga bisig sa isang tao bilang pagpapakita ng pagmamahal o pagdamay.",
+      "synonyms": ["Yapos", "Pagyakap"],
+      "antonyms": ["Paglayo", "Pag-iwas"],
+      "example": "Nagbigay siya ng yakap sa kaibigang malungkot."
+    },
+    {
+      "word": "Yakyak",
+      "pronunciation": "YAK-yak",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Nadurog o nayurakan dahil sa paulit-ulit na pagdaan ng mga tao.",
+      "synonyms": ["Durog", "Yurak"],
+      "antonyms": ["Buô", "Hindi nagalaw"],
+      "example": "Yakyak na ang mga halamang nasa daanan."
+    },
+    {
+      "word": "Yamot",
+      "pronunciation": "YA-mot",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Matinding pagkainis o pagkayamot sa isang bagay o pangyayari.",
+      "synonyms": ["Inis", "Poot"],
+      "antonyms": ["Tuwa", "Kasiyahan"],
+      "example": "Hindi niya maitago ang yamot sa paulit-ulit na ingay."
+    },
+    {
+      "word": "Yaman",
+      "pronunciation": "YA-man",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Mga ari-arian, kayamanan, o anumang bagay na may malaking halaga.",
+      "synonyms": ["Kayamanan", "Kasaganaan"],
+      "antonyms": ["Kahirapan", "Kakulangan"],
+      "example": "Hindi lamang salapi ang tunay na yaman ng tao."
+    },
+    {
+      "word": "Yantok",
+      "pronunciation": "YAN-tok",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Isang uri ng baging na ginagamit sa paggawa ng muwebles at mga kasangkapan.",
+      "synonyms": ["Uway"],
+      "antonyms": ["Walang malapit na kasalungat"],
+      "example": "Gawa sa yantok ang upuang nasa sala."
+    },
+    {
+      "word": "Yari",
+      "pronunciation": "YA-ri",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Nagawa o natapos na; maaari ring tumukoy sa materyales na pinagmulan ng isang bagay.",
+      "synonyms": ["Tapos", "Nabuo"],
+      "antonyms": ["Hindi tapos", "Hindi pa nagagawa"],
+      "example": "Yari na sa kahoy ang bagong mesa."
+    },
+    {
+      "word": "Yaring",
+      "pronunciation": "YA-ring",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Ginawa o nabuo mula sa isang partikular na materyal; ginagamit din sa lumang pananalita bilang pantukoy na nangangahulugang ito o itong.",
+      "synonyms": ["Ginawa", "Nabuo"],
+      "antonyms": ["Hindi yari", "Hindi natapos"],
+      "example": "Matibay ang yaring kasangkapan mula sa kahoy."
+    },
+    {
+      "word": "Yaya",
+      "pronunciation": "YA-ya",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Taong inaatasang mag-alaga ng bata o tumulong sa pangangalaga ng isang tao.",
+      "synonyms": ["Tagapag-alaga", "Tagapag-aruga"],
+      "antonyms": ["Walang malapit na kasalungat"],
+      "example": "Maingat na inalagaan ng yaya ang sanggol."
+    },
+    {
+      "word": "Yaon",
+      "pronunciation": "YA-on",
+      "part_of_speech": "Panghalip pamatlig",
+      "meaning": "Pagtukoy sa isang bagay o taong malayo sa nagsasalita at kausap.",
+      "synonyms": ["Iyon", "Yaong"],
+      "antonyms": ["Ito"],
+      "example": "Yaon ang bahay na hinahanap natin."
+    },
+    {
+      "word": "Yaong",
+      "pronunciation": "YA-ong",
+      "part_of_speech": "Panghalip pamatlig",
+      "meaning": "Tumutukoy sa isang bagay o taong nabanggit o matatagpuan sa malayo.",
+      "synonyms": ["Iyon", "Yaon"],
+      "antonyms": ["Itong"],
+      "example": "Yaong aklat ang nais kong basahin."
+    },
+    {
+      "word": "Yapay",
+      "pronunciation": "YA-pay",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Walang malapit na mapagkakatiwalaang kahulugan sa karaniwang Tagalog na maaaring ilahad.",
+      "synonyms": ["Walang malapit na kasingkahulugan"],
+      "antonyms": ["Walang malapit na kasalungat"],
+      "example": "Walang halimbawang pangungusap na ilalagay upang maiwasan ang maling paggamit."
+    },
+    {
+      "word": "Yapak",
+      "pronunciation": "YA-pak",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Bakas o pagtapak ng paa sa isang lugar.",
+      "synonyms": ["Yabag", "Hakbang"],
+      "antonyms": ["Walang malapit na kasalungat"],
+      "example": "Naiwan ang kaniyang yapak sa basang lupa."
+    },
+    {
+      "word": "Yapos",
+      "pronunciation": "YA-pos",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagyakap o pagpalibot ng mga bisig sa isang tao.",
+      "synonyms": ["Yakap", "Pagyakap"],
+      "antonyms": ["Paglayo", "Pag-iwas"],
+      "example": "Ang kaniyang yapos ay nagbigay ng kapanatagan."
+    },
+    {
+      "word": "Yugto",
+      "pronunciation": "YUG-to",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Isang bahagi o antas ng proseso, panahon, o pangyayari.",
+      "synonyms": ["Bahagi", "Antas", "Lebel"],
+      "antonyms": ["Walang tiyak na kasalungat"],
+      "example": "Mahalaga ang bawat yugto ng kaniyang pag-unlad."
+    },
+    {
+      "word": "Yungib",
+      "pronunciation": "YUNG-ib",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Malalim na butas o malaking puwang sa loob ng bundok o batuhan.",
+      "synonyms": ["Kuweba", "Kulungang-bato"],
+      "antonyms": ["Walang malapit na kasalungat"],
+      "example": "Pumasok ang mga mananaliksik sa yungib."
+    },
+    {
+      "word": "Yuko",
+      "pronunciation": "YU-ko",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagbaba o pagyuko ng ulo o katawan.",
+      "synonyms": ["Pagyuko", "Pagdungaw"],
+      "antonyms": ["Pagtindig", "Pag-angat ng ulo"],
+      "example": "Ang kaniyang yuko ay tanda ng paggalang."
+    },
+    {
+      "word": "Yukod",
+      "pronunciation": "YU-kod",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagyuko bilang pagbibigay-galang o pagpupugay.",
+      "synonyms": ["Pagyuko", "Pagpupugay"],
+      "antonyms": ["Pagtindig", "Pagmamataas"],
+      "example": "Nagbigay siya ng yukod sa nakatatanda."
+    },
+    {
+      "word": "Yukayok",
+      "pronunciation": "YU-ka-yok",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Nakatungo, nakayuko, o bagsak ang ulo dahil sa panghihina o pagkadismaya.",
+      "synonyms": ["Nakayuko", "Nakalugmok"],
+      "antonyms": ["Tuwid ang tindig", "Masigla"],
+      "example": "Yukayok siyang umuwi matapos mabigo."
+    },
+    {
+      "word": "Yukdo",
+      "pronunciation": "YUK-do",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagbaluktot o pagbaba ng tuhod.",
+      "synonyms": ["Pagluhod", "Pagbaluktot ng tuhod"],
+      "antonyms": ["Pagtayo"],
+      "example": "Ang yukdo ng kaniyang tuhod ay kapansin-pansin."
+    },
+    {
+      "word": "Yukos",
+      "pronunciation": "YU-kos",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Nakabaluktot pababa, gaya ng sanga na napapabigat sa bunga.",
+      "synonyms": ["Nakayuko", "Nakabaluktot"],
+      "antonyms": ["Tuwid", "Nakatindig"],
+      "example": "Yukos ang sanga dahil sa dami ng bunga."
+    },
+    {
+      "word": "Yukot",
+      "pronunciation": "YU-kot",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Lukot o gusot ang anyo ng isang bagay, lalo na ng tela.",
+      "synonyms": ["Lukot", "Gusot"],
+      "antonyms": ["Makinis", "Plantsado"],
+      "example": "Yukot ang kaniyang uniporme matapos bumiyahe."
+    },
+    {
+      "word": "Yukyok",
+      "pronunciation": "YUK-yok",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagkakakuba o pag-upo nang mababa at nakayuko, karaniwang dahil sa takot.",
+      "synonyms": ["Pagkukuba", "Pagyukyok"],
+      "antonyms": ["Pagtindig", "Pag-uunat"],
+      "example": "Nananatili siyang yukyok sa sulok."
+    },
+    {
+      "word": "Yumabang",
+      "pronunciation": "yu-MA-bang",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Maging mapagmataas o labis na magmalaki.",
+      "synonyms": ["Magmalaki", "Magmataas"],
+      "antonyms": ["Magpakumbaba"],
+      "example": "Hindi siya yumabang kahit nagtagumpay."
+    },
+    {
+      "word": "Yumabong",
+      "pronunciation": "yu-MA-bong",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Lumago nang masagana o umunlad nang mabuti.",
+      "synonyms": ["Lumago", "Umunlad"],
+      "antonyms": ["Nalanta", "Humina"],
+      "example": "Yumabong ang halaman dahil sa wastong pag-aalaga."
+    },
+    {
+      "word": "Yumagyag",
+      "pronunciation": "yu-MAG-yag",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Kumilos o tumakbo sa paraang may maliliit at mabilis na hakbang.",
+      "synonyms": ["Tumakbong mabilis", "Magkaripas"],
+      "antonyms": ["Maglakad nang mabagal"],
+      "example": "Yumagyag ang kabayo sa malawak na bukirin."
+    },
+    {
+      "word": "Yumahod",
+      "pronunciation": "yu-MA-hod",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Kuskusin o diinan ang isang bagay sa pamamagitan ng paggalaw.",
+      "synonyms": ["Kuskusin", "Dikdikin"],
+      "antonyms": ["Huwag galawin"],
+      "example": "Yumahod siya sa tela upang maalis ang mantsa."
+    },
+    {
+      "word": "Yumakag",
+      "pronunciation": "yu-MA-kag",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Mag-anyaya o manghikayat sa iba na sumama o makibahagi.",
+      "synonyms": ["Mag-anyaya", "Manghikayat"],
+      "antonyms": ["Tumanggi", "Magtaboy"],
+      "example": "Yumakag siya sa mga kaibigan na sumama sa gawain."
+    },
+    {
+      "word": "Yumakap",
+      "pronunciation": "yu-MA-kap",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Palibutan ng mga bisig ang isang tao o bagay; maaari ring mangahulugang tanggapin ang isang paniniwala.",
+      "synonyms": ["Yumapos", "Dumaup"],
+      "antonyms": ["Lumayo", "Umiwas"],
+      "example": "Yumakap siya sa kaniyang ina pagkauwi."
+    },
+    {
+      "word": "Yumaman",
+      "pronunciation": "yu-MA-man",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Magkaroon ng higit na kayamanan o kasaganaan.",
+      "synonyms": ["Magsagana", "Magkaroon ng kayamanan"],
+      "antonyms": ["Maghirap", "Magdalita"],
+      "example": "Yumaman siya dahil sa sipag at tiyaga."
+    },
+    {
+      "word": "Yugyog",
+      "pronunciation": "YUG-yog",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pag-uga o paulit-ulit na paggalaw ng isang bagay.",
+      "synonyms": ["Pag-uga", "Pag-alog"],
+      "antonyms": ["Katahimikan", "Kawalang-galaw"],
+      "example": "Naramdaman namin ang yugyog ng lupa."
+    },
+    {
+      "word": "Yugyugin",
+      "pronunciation": "yug-YU-gin",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Alugin o ugain nang paulit-ulit ang isang bagay.",
+      "synonyms": ["Alugin", "Ugain"],
+      "antonyms": ["Patigilin", "Panatilihing hindi gumagalaw"],
+      "example": "Huwag yugyugin ang batang natutulog."
+    }
+  ]
+}
+

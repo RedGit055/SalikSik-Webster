@@ -1,0 +1,299 @@
+{
+  "letter": "V",
+  "words": [
+    {
+      "word": "Varsity",
+      "pronunciation": "var-si-ti",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pangkat ng mga piling mag-aaral na kumakatawan sa kanilang paaralan sa palakasan.",
+      "synonyms": [],
+      "antonyms": [],
+      "example": "Napili siyang maging miyembro ng varsity team."
+    },
+    {
+      "word": "Vegan",
+      "pronunciation": "vi-gan",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Taong umiiwas sa pagkain at paggamit ng mga produktong nagmula sa hayop.",
+      "synonyms": [],
+      "antonyms": [],
+      "example": "Pinili niyang maging vegan dahil sa kaniyang paninindigan."
+    },
+    {
+      "word": "Veganismo",
+      "pronunciation": "ve-ga-nis-mo",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pamumuhay na umiiwas sa paggamit at pagkonsumo ng mga produktong nagmula sa hayop.",
+      "synonyms": [],
+      "antonyms": [],
+      "example": "Itinataguyod ng veganismo ang pag-iwas sa pagsasamantala sa mga hayop."
+    },
+    {
+      "word": "Vegetarian",
+      "pronunciation": "ve-je-te-ri-yan",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Taong hindi kumakain ng karne at karaniwang pumipili ng pagkaing mula sa halaman.",
+      "synonyms": [],
+      "antonyms": [],
+      "example": "Naghanda sila ng pagkaing angkop para sa vegetarian."
+    },
+    {
+      "word": "Veranda",
+      "pronunciation": "ve-ran-da",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Bahagi ng bahay na may bubong at karaniwang nasa harapan o gilid nito.",
+      "synonyms": [
+        "Beranda",
+        "Balkonahe"
+      ],
+      "antonyms": [],
+      "example": "Nagkape ang mag-anak sa veranda."
+    },
+    {
+      "word": "Verbal",
+      "pronunciation": "ver-bal",
+      "part_of_speech": "Pang-uri",
+      "meaning": "May kaugnayan sa mga salita o sa paggamit ng pananalita.",
+      "synonyms": [
+        "Pasalita",
+        "Pangwika"
+      ],
+      "antonyms": [
+        "Di-berbal"
+      ],
+      "example": "Pasalita ang naging kasunduan nila."
+    },
+    {
+      "word": "Veripikasyon",
+      "pronunciation": "ve-ri-pi-kas-yon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Proseso ng pagsusuri upang matiyak na tama, tunay, o wasto ang isang impormasyon.",
+      "synonyms": [
+        "Pagpapatunay",
+        "Pagtiyak"
+      ],
+      "antonyms": [
+        "Pagpapabulaan"
+      ],
+      "example": "Kailangan muna ng veripikasyon bago ilathala ang balita."
+    },
+    {
+      "word": "Versiyon",
+      "pronunciation": "ver-syon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Anyo o pagkakabuo ng isang bagay na maaaring naiiba sa ibang bersiyon nito.",
+      "synonyms": [
+        "Bersiyon",
+        "Edisyon"
+      ],
+      "antonyms": [],
+      "example": "Mas mabilis ang bagong versiyon ng aplikasyon."
+    },
+    {
+      "word": "Veto",
+      "pronunciation": "ve-to",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kapangyarihang tumanggi o humarang sa pagpapatibay ng isang pasiya o panukala.",
+      "synonyms": [
+        "Pagtutol",
+        "Pagharang"
+      ],
+      "antonyms": [
+        "Pagsang-ayon",
+        "Pag-apruba"
+      ],
+      "example": "Ginamit ng pangulo ang kaniyang veto laban sa panukala."
+    },
+    {
+      "word": "Video",
+      "pronunciation": "vi-di-yo",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Rekording na nagpapakita ng gumagalaw na larawan, karaniwang may tunog.",
+      "synonyms": [
+        "Bidyo",
+        "Rekording"
+      ],
+      "antonyms": [],
+      "example": "Pinanood namin ang video ng pagtatanghal."
+    },
+    {
+      "word": "Videoke",
+      "pronunciation": "vi-di-yo-ke",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Libangang pagkanta kasabay ng tugtugin at mga salitang ipinapakita sa screen.",
+      "synonyms": [
+        "Karaoke"
+      ],
+      "antonyms": [],
+      "example": "Naging masaya ang handaan dahil sa videoke."
+    },
+    {
+      "word": "Vinta",
+      "pronunciation": "vin-ta",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Makulay at tradisyonal na bangkang may layag na ginagamit sa ilang bahagi ng Mindanao.",
+      "synonyms": [
+        "Bangka",
+        "Sasakyang-dagat"
+      ],
+      "antonyms": [],
+      "example": "Namangha kami sa makukulay na vinta sa dagat ng Zamboanga."
+    },
+    {
+      "word": "Vintage",
+      "pronunciation": "vin-tij",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Tumutukoy sa mga bagay na mula sa nakaraang panahon at pinahahalagahan dahil sa kanilang estilo o kalidad.",
+      "synonyms": [
+        "Klasiko"
+      ],
+      "antonyms": [
+        "Makabago",
+        "Kontemporaryo"
+      ],
+      "example": "Mahilig siyang mangolekta ng mga vintage na kagamitan."
+    },
+    {
+      "word": "Viral",
+      "pronunciation": "vay-ral",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Mabilis na kumakalat o nagiging tanyag, lalo na sa internet at social media.",
+      "synonyms": [
+        "Laganap",
+        "Sikat"
+      ],
+      "antonyms": [
+        "Hindi kilala"
+      ],
+      "example": "Naging viral ang kaniyang nakatutuwang bidyo."
+    },
+    {
+      "word": "Virtual",
+      "pronunciation": "vir-chu-wal",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Isinasagawa o umiiral sa pamamagitan ng teknolohiya sa halip na sa pisikal na lugar.",
+      "synonyms": [
+        "Birtuwal"
+      ],
+      "antonyms": [
+        "Pisikal",
+        "Aktuwal"
+      ],
+      "example": "Nagsagawa sila ng virtual na pagpupulong."
+    },
+    {
+      "word": "Virus",
+      "pronunciation": "vay-rus",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Mikroskopikong nakahahawang organismo na maaaring magdulot ng sakit sa tao, hayop, o halaman.",
+      "synonyms": [
+        "Birus"
+      ],
+      "antonyms": [],
+      "example": "Maaaring kumalat ang virus sa pamamagitan ng malapitang pakikisalamuha."
+    },
+    {
+      "word": "Visa",
+      "pronunciation": "vi-sa",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pahintulot na inilalagay o ikinakabit sa pasaporte upang makapasok, manatili, o bumiyahe sa isang bansa.",
+      "synonyms": [],
+      "antonyms": [],
+      "example": "Naghintay siya ng ilang linggo bago maaprubahan ang kaniyang visa."
+    },
+    {
+      "word": "Vlog",
+      "pronunciation": "vlog",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Uri ng blog na gumagamit ng bidyo upang magbahagi ng impormasyon o karanasan.",
+      "synonyms": [],
+      "antonyms": [],
+      "example": "Gumawa siya ng vlog tungkol sa kaniyang paglalakbay."
+    },
+    {
+      "word": "Vlogger",
+      "pronunciation": "vlog-ger",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Taong gumagawa at naglalathala ng mga vlog.",
+      "synonyms": [],
+      "antonyms": [
+        "Manonood"
+      ],
+      "example": "Maraming tagasubaybay ang sikat na vlogger."
+    },
+    {
+      "word": "Vokal",
+      "pronunciation": "vo-kal",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Tinig o bahagi ng musika na gumagamit ng boses sa pag-awit.",
+      "synonyms": [
+        "Tinig",
+        "Boses"
+      ],
+      "antonyms": [
+        "Instrumental"
+      ],
+      "example": "Malinaw ang vokal ng mang-aawit."
+    },
+    {
+      "word": "Vokalis",
+      "pronunciation": "vo-ka-lis",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Taong umaawit bilang pangunahing mang-aawit o bahagi ng isang pangkat musikal.",
+      "synonyms": [
+        "Mang-aawit"
+      ],
+      "antonyms": [],
+      "example": "Mahusay ang vokalis ng kanilang banda."
+    },
+    {
+      "word": "Volleyball",
+      "pronunciation": "vol-ley-bol",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Larong pampalakasan kung saan pinaparaan ng dalawang pangkat ang bola sa ibabaw ng lambat.",
+      "synonyms": [],
+      "antonyms": [],
+      "example": "Naglaro ng volleyball ang magkakaibigan sa palaruan."
+    },
+    {
+      "word": "Volume",
+      "pronunciation": "vol-yum",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Dami o laki ng isang bagay; maaari ring tumukoy sa lakas ng tunog.",
+      "synonyms": [
+        "Dami",
+        "Lakas ng tunog"
+      ],
+      "antonyms": [
+        "Kakauntian"
+      ],
+      "example": "Pakihinaan ang volume ng telebisyon."
+    },
+    {
+      "word": "Voluntaryo",
+      "pronunciation": "vo-lun-tar-yo",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Ginagawa nang kusang-loob at hindi dahil sa pamimilit o obligasyon.",
+      "synonyms": [
+        "Kusang-loob",
+        "Boluntaryo"
+      ],
+      "antonyms": [
+        "Sapilitan",
+        "Pinilit"
+      ],
+      "example": "Voluntaryo siyang tumulong sa paglilinis ng paaralan."
+    },
+    {
+      "word": "Voucher",
+      "pronunciation": "vau-cher",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Dokumento o kupon na ginagamit na patunay ng bayad, diskuwento, o karapatang tumanggap ng serbisyo.",
+      "synonyms": [
+        "Kupon"
+      ],
+      "antonyms": [],
+      "example": "Ginamit niya ang kaniyang voucher upang makakuha ng diskuwento."
+    }
+  ]
+}

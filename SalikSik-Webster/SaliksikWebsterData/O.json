@@ -1,0 +1,374 @@
+{
+  "letter": "O",
+  "words": [
+    {
+      "word": "Obra",
+      "pronunciation": "ob-ra",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Likha o gawa ng isang tao, lalo na sa sining.",
+      "synonyms": ["Likha", "Gawa"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Kahanga-hanga ang obra ng pintor."
+    },
+    {
+      "word": "Obrero",
+      "pronunciation": "ob-re-ro",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Taong nagtatrabaho sa isang pagawaan o industriyal na lugar.",
+      "synonyms": ["Manggagawa", "Trabahador"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Maagang pumasok ang mga obrero sa pagawaan."
+    },
+    {
+      "word": "Obserba",
+      "pronunciation": "ob-ser-ba",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Masusing tumingin o magsuri sa isang bagay.",
+      "synonyms": ["Pagmasdan", "Siyasatin"],
+      "antonyms": ["Balewalain"],
+      "example": "Obserbahan mo ang kilos ng mga ibon."
+    },
+    {
+      "word": "Obserbasyon",
+      "pronunciation": "ob-ser-ba-syon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Masusing pagmamasid upang makakuha ng impormasyon.",
+      "synonyms": ["Pagmamasid", "Pag-oobserba"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Mahalaga ang obserbasyon sa pag-aaral."
+    },
+    {
+      "word": "Obligasyon",
+      "pronunciation": "ob-li-ga-syon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Tungkuling kailangang gampanan.",
+      "synonyms": ["Tungkulin", "Pananagutan"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Tinutupad niya ang kaniyang obligasyon."
+    },
+    {
+      "word": "Obra-maestra",
+      "pronunciation": "ob-ra-ma-es-tra",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pinakamahusay o natatanging likha ng isang alagad ng sining.",
+      "synonyms": ["Natanging likha", "Pinakamahusay na gawa"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Itinuturing na obra-maestra ang kaniyang pinta."
+    },
+    {
+      "word": "Obhetibo",
+      "pronunciation": "ob-he-ti-bo",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Nakabatay sa katotohanan at hindi sa pansariling damdamin.",
+      "synonyms": ["Walang kinikilingan", "Walang pagkiling"],
+      "antonyms": ["Subhetibo", "May kinikilingan"],
+      "example": "Maging obhetibo sa pagbibigay ng hatol."
+    },
+    {
+      "word": "Obrahan",
+      "pronunciation": "ob-ra-han",
+      "part_of_speech": "Walang kasalungat",
+      "meaning": "Walang sapat na batayan upang ituring na pamantayang salitang Tagalog.",
+      "synonyms": ["Walang kasingkahulugan"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Walang halimbawang pangungusap."
+    },
+    {
+      "word": "Oportunidad",
+      "pronunciation": "o-por-tu-ni-dad",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagkakataong maaaring magdulot ng mabuting resulta.",
+      "synonyms": ["Pagkakataon", "Tsansa"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Sinamantala niya ang oportunidad na makapag-aral."
+    },
+    {
+      "word": "Opinyon",
+      "pronunciation": "o-pin-yon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Sariling pananaw o palagay tungkol sa isang bagay.",
+      "synonyms": ["Pananaw", "Palagay"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Iginagalang ko ang iyong opinyon."
+    },
+    {
+      "word": "Opisyal",
+      "pronunciation": "o-pis-yal",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Taong may katungkulan sa isang organisasyon o pamahalaan.",
+      "synonyms": ["Pinuno", "Kinatawan"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Dumalo ang mga opisyal sa pagpupulong."
+    },
+    {
+      "word": "Opisyal",
+      "pronunciation": "o-pis-yal",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Pormal at kinikilala ng kinauukulang institusyon.",
+      "synonyms": ["Pormal", "Kinilala"],
+      "antonyms": ["Di-pormal", "Hindi opisyal"],
+      "example": "Opisyal nang inilabas ang anunsiyo."
+    },
+    {
+      "word": "Opisina",
+      "pronunciation": "o-pi-si-na",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Lugar na pinagtatrabahuhan o pinamamahalaan.",
+      "synonyms": ["Tanggapan", "Kawanihan"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Maaga siyang dumating sa opisina."
+    },
+    {
+      "word": "Operasyon",
+      "pronunciation": "o-pe-ra-syon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Isang gawaing isinasagawa upang makamit ang tiyak na layunin.",
+      "synonyms": ["Pagpapatakbo", "Pagpapatupad"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Naging matagumpay ang operasyon ng pangkat."
+    },
+    {
+      "word": "Organisasyon",
+      "pronunciation": "or-ga-ni-sa-syon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pangkat ng mga taong nagkakaisa para sa isang layunin.",
+      "synonyms": ["Samahan", "Kapisanan"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Aktibo siya sa organisasyon ng paaralan."
+    },
+    {
+      "word": "Organisado",
+      "pronunciation": "or-ga-ni-sa-do",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Maayos ang pagkakaayos o pagkakahanay ng mga bagay.",
+      "synonyms": ["Maayos", "Nakaayos"],
+      "antonyms": ["Magulo", "Magulo ang pagkakaayos"],
+      "example": "Organisado ang mga aklat sa estante."
+    },
+    {
+      "word": "Orihinal",
+      "pronunciation": "o-ri-hi-nal",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Tunay at hindi kinopya mula sa iba.",
+      "synonyms": ["Tunay", "Orihinal na likha"],
+      "antonyms": ["Kopya", "Huwad"],
+      "example": "Orihinal ang disenyo ng kaniyang proyekto."
+    },
+    {
+      "word": "Oras",
+      "pronunciation": "o-ras",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Sukat ng tagal o tiyak na panahon.",
+      "synonyms": ["Panahon", "Sandali"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Mahalaga ang oras sa bawat gawain."
+    },
+    {
+      "word": "Orasyon",
+      "pronunciation": "o-ras-yon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Panalangin o dasal na binibigkas.",
+      "synonyms": ["Dasal", "Panalangin"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Nag-alay siya ng orasyon bago matulog."
+    },
+    {
+      "word": "Ospital",
+      "pronunciation": "os-pi-tal",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pasilidad na nagbibigay ng pangangalagang medikal.",
+      "synonyms": ["Pagamutan", "Pagamutang-bayan"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Dinala sa ospital ang maysakit."
+    },
+    {
+      "word": "Oso",
+      "pronunciation": "o-so",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Malaking hayop na may makapal na balahibo at malalakas na paa.",
+      "synonyms": ["Walang kasingkahulugan"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Nakita namin ang oso sa dokumentaryo."
+    },
+    {
+      "word": "Otomatiko",
+      "pronunciation": "o-to-ma-ti-ko",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Kusang gumagana nang hindi nangangailangan ng tuloy-tuloy na pagkontrol ng tao.",
+      "synonyms": ["Kusang gumagana", "Awtomatiko"],
+      "antonyms": ["Manwal"],
+      "example": "Otomatiko ang pagbukas ng pinto."
+    },
+    {
+      "word": "Oportunista",
+      "pronunciation": "o-por-tu-nis-ta",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Taong sinasamantala ang mga pagkakataon para sa pansariling kapakinabangan.",
+      "synonyms": ["Mapagsamantala"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Hindi siya nagtitiwala sa oportunistang pinuno."
+    },
+    {
+      "word": "Oportunismo",
+      "pronunciation": "o-por-tu-nis-mo",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagkilos upang makinabang sa isang pagkakataon, kadalasan para sa pansariling interes.",
+      "synonyms": ["Pagsasamantala"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Tinuligsa nila ang oportunismo sa pamahalaan."
+    },
+    {
+      "word": "Obrahin",
+      "pronunciation": "ob-ra-hin",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Hindi karaniwang anyo; mas mainam gamitin ang salitang gawin o likhain.",
+      "synonyms": ["Gawin", "Likhain"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Likhain ang proyekto nang may pag-iingat."
+    },
+    {
+      "word": "Okey",
+      "pronunciation": "o-key",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Maayos o katanggap-tanggap.",
+      "synonyms": ["Ayos", "Mabuti"],
+      "antonyms": ["Hindi ayos"],
+      "example": "Okey na ang lahat ng kailangan."
+    },
+    {
+      "word": "Oktubre",
+      "pronunciation": "ok-tu-bre",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Ikasampung buwan ng taon.",
+      "synonyms": ["Walang kasingkahulugan"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Sa Oktubre gaganapin ang pagdiriwang."
+    },
+    {
+      "word": "Oktaba",
+      "pronunciation": "ok-ta-ba",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Sukat na sumasaklaw sa walong antas sa musika.",
+      "synonyms": ["Walang kasingkahulugan"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Malawak ang oktaba ng kaniyang tinig."
+    },
+    {
+      "word": "Oktano",
+      "pronunciation": "ok-ta-no",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Uri ng hidrokarbon na ginagamit bilang batayan sa pagsukat ng katangian ng gasolina.",
+      "synonyms": ["Walang kasingkahulugan"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Tinalakay sa klase ang bilang ng oktano."
+    },
+    {
+      "word": "Olibo",
+      "pronunciation": "o-li-bo",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Puno o bungang ginagamit sa paggawa ng langis ng oliba.",
+      "synonyms": ["Olibang-puno"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Ginagamit ang bunga ng olibo sa paggawa ng langis."
+    },
+    {
+      "word": "Oliba",
+      "pronunciation": "o-li-ba",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Langis na nagmumula sa bunga ng punong olibo.",
+      "synonyms": ["Langis ng olibo"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Gumamit siya ng langis ng oliba sa pagluluto."
+    },
+    {
+      "word": "Ombudsman",
+      "pronunciation": "om-buds-man",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Opisyal o tanggapang nag-iimbestiga ng mga reklamo laban sa mga lingkod-bayan.",
+      "synonyms": ["Tagapagsiyasat ng reklamo"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Nagsampa sila ng reklamo sa Ombudsman."
+    },
+    {
+      "word": "Obispo",
+      "pronunciation": "o-bis-po",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Mataas na pinunong panrelihiyon sa ilang sangay ng Kristiyanismo.",
+      "synonyms": ["Walang kasingkahulugan"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Nanguna ang obispo sa pagdiriwang."
+    },
+    {
+      "word": "Obra",
+      "pronunciation": "ob-ra",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Gawa o likhang-sining.",
+      "synonyms": ["Likha", "Gawa"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Ipinakita niya ang kaniyang obra sa museo."
+    },
+    {
+      "word": "Oksiheno",
+      "pronunciation": "ok-si-he-no",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Gas na mahalaga sa paghinga ng tao at maraming organismo.",
+      "synonyms": ["Oxygen"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Kailangan ng katawan ang oksiheno."
+    },
+    {
+      "word": "Oksihenasyon",
+      "pronunciation": "ok-si-he-na-syon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Proseso ng reaksiyong kemikal kung saan nawawalan ng elektron ang isang sangkap.",
+      "synonyms": ["Walang kasingkahulugan"],
+      "antonyms": ["Reduksiyon"],
+      "example": "Ang kalawang ay bunga ng oksihenasyon."
+    },
+    {
+      "word": "Oksido",
+      "pronunciation": "ok-si-do",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Sangkap na nabubuo kapag ang oksiheno ay nakaugnay sa ibang elemento.",
+      "synonyms": ["Walang kasingkahulugan"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Nabuo ang oksido sa ibabaw ng metal."
+    },
+    {
+      "word": "Orkidyas",
+      "pronunciation": "or-ki-dyas",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Uri ng halamang namumulaklak na kilala sa kakaibang anyo ng bulaklak.",
+      "synonyms": ["Orkid"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Namukadkad ang orkidyas sa hardin."
+    },
+    {
+      "word": "Orkestra",
+      "pronunciation": "or-kes-tra",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pangkat ng mga musikero na tumutugtog gamit ang iba't ibang instrumento.",
+      "synonyms": ["Pangkat ng musikero"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Tumugtog ang orkestra sa entablado."
+    },
+    {
+      "word": "Oryentasyon",
+      "pronunciation": "or-yen-ta-syon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagpapakilala o pagbibigay ng paunang kaalaman tungkol sa isang lugar o gawain.",
+      "synonyms": ["Pagpapakilala", "Paggabay"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Dumalo ang mga mag-aaral sa oryentasyon."
+    },
+    {
+      "word": "Oryentado",
+      "pronunciation": "or-yen-ta-do",
+      "part_of_speech": "Pang-uri",
+      "meaning": "May sapat na kaalaman o gabay tungkol sa isang bagay.",
+      "synonyms": ["May kaalaman", "Nababatid"],
+      "antonyms": ["Walang kaalaman", "Nalilito"],
+      "example": "Oryentado na siya sa mga tuntunin."
+    }
+  ]
+}

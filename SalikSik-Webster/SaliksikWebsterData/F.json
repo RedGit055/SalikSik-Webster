@@ -1,0 +1,512 @@
+
+{
+  "letter": "F",
+  "words": [
+    {
+      "word": "F",
+      "pronunciation": "ef",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Ikaanim na titik ng alpabetong Filipino.",
+      "synonyms": ["Walang kasingkahulugan"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Ang F ay isa sa mga titik ng alpabetong Filipino."
+    },
+    {
+      "word": "Fa",
+      "pronunciation": "fa",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pantig na ginagamit sa ikaapat na tono ng iskala sa musika.",
+      "synonyms": ["Ikaapat na tono"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Ang fa ay bahagi ng mga pantig sa pag-awit."
+    },
+    {
+      "word": "Faga",
+      "pronunciation": "fa-ga",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Salitang Teduray na tumutukoy sa bulalakaw o batong nagmula sa kalawakan.",
+      "synonyms": ["Bulalakaw", "Batong mula sa kalawakan"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Ang faga ay isang salitang mula sa wikang Teduray."
+    },
+    {
+      "word": "Fagfagto",
+      "pronunciation": "fag-fag-to",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Isang ritwal ng mga Ifugao na may kunwaang labanan bilang bahagi ng pasasalamat sa masaganang ani.",
+      "synonyms": ["Ritwal ng pasasalamat"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Bahagi ng kulturang Ifugao ang ritwal na fagfagto."
+    },
+    {
+      "word": "Fakulti",
+      "pronunciation": "fa-kul-ti",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pangkat ng mga guro o tagapagturo sa isang paaralan o pamantasan.",
+      "synonyms": ["Kaguruan", "Pangkat ng mga guro"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Nagdaos ng pagpupulong ang fakulti ng paaralan."
+    },
+    {
+      "word": "Falendag",
+      "pronunciation": "fa-len-dag",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Isang uri ng plawtang kawayan na may malalim na uka, mula sa wikang Teduray.",
+      "synonyms": ["Plawtang kawayan"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Ang falendag ay isang tradisyonal na instrumentong pangmusika."
+    },
+    {
+      "word": "Federal",
+      "pronunciation": "fe-de-ral",
+      "part_of_speech": "Pang-uri",
+      "meaning": "May kaugnayan sa sistemang pampamahalaan na naghahati ng kapangyarihan sa pambansa at panrehiyong pamahalaan.",
+      "synonyms": ["Pederal"],
+      "antonyms": ["Sentralisado"],
+      "example": "Tinalakay sa klase ang sistemang federal."
+    },
+    {
+      "word": "Federalismo",
+      "pronunciation": "fe-de-ra-lis-mo",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Sistema ng pamahalaan kung saan hinahati ang kapangyarihan sa pambansang pamahalaan at mga pamahalaang panrehiyon.",
+      "synonyms": ["Pederalismo"],
+      "antonyms": ["Sentralismo"],
+      "example": "Pinag-aralan nila ang mga katangian ng federalismo."
+    },
+    {
+      "word": "Federalista",
+      "pronunciation": "fe-de-ra-lis-ta",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Taong sumusuporta o naniniwala sa sistemang federal.",
+      "synonyms": ["Tagasuporta ng pederalismo"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Ipinaliwanag ng federalista ang kaniyang paninindigan."
+    },
+    {
+      "word": "Feminismo",
+      "pronunciation": "fe-mi-nis-mo",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Paninindigang nagtataguyod ng pantay na karapatan at oportunidad para sa lahat ng kasarian.",
+      "synonyms": ["Kilusan para sa pagkakapantay-pantay ng kasarian"],
+      "antonyms": ["Diskriminasyon batay sa kasarian"],
+      "example": "Itinataguyod ng feminismo ang pantay na karapatan."
+    },
+    {
+      "word": "Feminista",
+      "pronunciation": "fe-mi-nis-ta",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Taong sumusuporta sa mga prinsipyo at layunin ng feminismo.",
+      "synonyms": ["Tagapagtaguyod ng pagkakapantay-pantay"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Isang feminista ang nagsalita tungkol sa pantay na oportunidad."
+    },
+    {
+      "word": "Fertilisasiyon",
+      "pronunciation": "fer-ti-li-sa-syon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Proseso ng pagsasanib ng selulang reproduktibo ng lalaki at babae; maaari ring tumukoy sa pagpapataba ng lupa.",
+      "synonyms": ["Pertilisasyon", "Pagpapabunga"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Mahalaga ang fertilisasiyon sa proseso ng pagpaparami ng mga halaman."
+    },
+    {
+      "word": "Fertilisador",
+      "pronunciation": "fer-ti-li-sa-dor",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Bagay na ginagamit upang dagdagan ang sustansiya ng lupa at tulungan ang paglago ng halaman.",
+      "synonyms": ["Abono", "Pataba"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Gumamit ang magsasaka ng fertilisador para sa kaniyang pananim."
+    },
+    {
+      "word": "Feedback",
+      "pronunciation": "fid-bak",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Puna, komento, o pagsusuring ibinibigay upang malaman ang kalidad o resulta ng isang gawain.",
+      "synonyms": ["Puna", "Pagtataya", "Komento"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Nakatulong ang feedback ng guro upang mapahusay ang kaniyang proyekto."
+    },
+    {
+      "word": "Filibustero",
+      "pronunciation": "fi-li-bus-te-ro",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Taong iniuugnay sa paghihimagsik o pagsalungat sa kolonyal na pamahalaan noong panahon ng Espanyol.",
+      "synonyms": ["Rebelde", "Mapaghimagsik"],
+      "antonyms": ["Tapat na tagasunod ng pamahalaan"],
+      "example": "Itinuring na filibustero ang ilang Pilipinong lumaban sa kolonyal na pamahalaan."
+    },
+    {
+      "word": "Filibusterismo",
+      "pronunciation": "fi-li-bus-te-ris-mo",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kaisipan o gawaing may kaugnayan sa paghihimagsik laban sa isang mapaniil na pamahalaan; pamagat din ito ng nobela ni Jose Rizal.",
+      "synonyms": ["Paghihimagsik", "Pag-aaklas"],
+      "antonyms": ["Pagsunod", "Pagpapasakop"],
+      "example": "Ang El Filibusterismo ay mahalagang akda sa kasaysayan ng Pilipinas."
+    },
+    {
+      "word": "Filipina",
+      "pronunciation": "fi-li-pi-na",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Babaeng mamamayan o nagmula sa Pilipinas.",
+      "synonyms": ["Babaeng Pilipino"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Ipinagmamalaki niya ang pagiging Filipina."
+    },
+    {
+      "word": "Filipinas",
+      "pronunciation": "fi-li-pi-nas",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pangalan ng Pilipinas sa wikang Espanyol.",
+      "synonyms": ["Pilipinas"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Ang Filipinas ay makasaysayang tawag sa ating bansa."
+    },
+    {
+      "word": "Filipiniana",
+      "pronunciation": "fi-li-pi-ni-ya-na",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Mga aklat, dokumento, sining, pananamit, at iba pang bagay na may kaugnayan sa kultura at kasaysayan ng Pilipinas.",
+      "synonyms": ["Koleksiyong Pilipino", "Kulturang Pilipino"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Maraming aklat na Filipiniana ang matatagpuan sa silid-aklatan."
+    },
+    {
+      "word": "Filipino",
+      "pronunciation": "fi-li-pi-no",
+      "part_of_speech": "Pangngalan / Pang-uri",
+      "meaning": "Tumutukoy sa mamamayan ng Pilipinas o sa wikang pambansa ng bansa.",
+      "synonyms": ["Pilipino"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Ang Filipino ang wikang pambansa ng Pilipinas."
+    },
+    {
+      "word": "Fiesta",
+      "pronunciation": "fi-es-ta",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagdiriwang na karaniwang isinasagawa bilang parangal sa patron o bilang paggunita sa isang mahalagang okasyon.",
+      "synonyms": ["Pista", "Pagdiriwang"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Maraming bisita ang dumalo sa fiesta ng kanilang bayan."
+    },
+    {
+      "word": "Fluido",
+      "pronunciation": "flu-i-do",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Bagay na maaaring dumaloy at walang tiyak na hugis, gaya ng likido o gas.",
+      "synonyms": ["Likas na dumadaloy na bagay"],
+      "antonyms": ["Solido"],
+      "example": "Ang tubig ay isang uri ng fluido."
+    },
+    {
+      "word": "Fólas",
+      "pronunciation": "fo-las",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Salitang Teduray para sa sisidlang ginagamit sa pag-ipon ng dugo ng kinakatay na hayop para sa handaan.",
+      "synonyms": ["Sisidlan"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Ang fólas ay isang salitang mula sa wikang Teduray."
+    },
+    {
+      "word": "Forecast",
+      "pronunciation": "for-kast",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagtataya o hula tungkol sa maaaring mangyari, lalo na sa lagay ng panahon.",
+      "synonyms": ["Pagtataya", "Pagtataya ng panahon"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Ayon sa forecast, uulan mamayang hapon."
+    },
+    {
+      "word": "Forum",
+      "pronunciation": "fo-rum",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagtitipon o lugar kung saan malayang tinatalakay at pinag-uusapan ang isang paksa.",
+      "synonyms": ["Talakayan", "Pagtitipon", "Kumperensiya"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Nagdaos ang paaralan ng forum tungkol sa edukasyon."
+    },
+    {
+      "word": "Frayle",
+      "pronunciation": "fray-le",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Miyembro ng isang orden ng mga paring Katoliko, lalo na sa konteksto ng kasaysayan ng Pilipinas noong panahon ng Espanyol.",
+      "synonyms": ["Monghe", "Paring kabilang sa orden"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Malaki ang naging impluwensiya ng mga frayle noong panahon ng kolonyalismo."
+    },
+    {
+      "word": "Fraternal",
+      "pronunciation": "fra-ter-nal",
+      "part_of_speech": "Pang-uri",
+      "meaning": "May katangiang nagpapakita ng kapatiran, pagkakaisa, o malasakit sa kapwa.",
+      "synonyms": ["Pangkapatiran", "Pangmagkakapatid"],
+      "antonyms": ["Mapanlaban", "Mapanira"],
+      "example": "Namayani ang fraternal na samahan sa kanilang pangkat."
+    },
+    {
+      "word": "Fraternidad",
+      "pronunciation": "fra-ter-ni-dad",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Samahan o kapatirang binubuo ng mga taong may magkakatulad na layunin o ugnayan.",
+      "synonyms": ["Kapatiran", "Samahan"],
+      "antonyms": ["Pagkakawatak-watak"],
+      "example": "Itinatag ang fraternidad upang pag-isahin ang mga kasapi."
+    },
+    {
+      "word": "Fraksyon",
+      "pronunciation": "frak-syon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Bahagi ng isang buo; maaari ring tumukoy sa pangkat na humiwalay sa isang mas malaking samahan.",
+      "synonyms": ["Bahagi", "Pangkat", "Baha-bahagi"],
+      "antonyms": ["Kabuuan"],
+      "example": "Tinuruan sila ng guro kung paano magdagdag ng mga fraksyon."
+    },
+    {
+      "word": "Frustrado",
+      "pronunciation": "frus-tra-do",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Nakadarama ng pagkabigo dahil hindi natupad ang inaasahan o ninanais.",
+      "synonyms": ["Bigô", "Bigo ang kalooban", "Nadismaya"],
+      "antonyms": ["Nasiyahan", "Kontento"],
+      "example": "Naging frustrado siya nang hindi matuloy ang kaniyang plano."
+    },
+    {
+      "word": "Frustrasyon",
+      "pronunciation": "frus-tra-syon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Damdaming dulot ng pagkabigo o paghadlang sa isang hangarin.",
+      "synonyms": ["Pagkabigo", "Pagkadismaya", "Panghihinayang"],
+      "antonyms": ["Kasiyahan", "Kaganapan"],
+      "example": "Naging sanhi ng frustrasyon ang paulit-ulit na pagkabalam ng proyekto."
+    },
+    {
+      "word": "Fundamental",
+      "pronunciation": "fun-da-men-tal",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Pangunahin o mahalagang bahagi na nagsisilbing batayan ng isang bagay.",
+      "synonyms": ["Pangunahin", "Saligan", "Batayan"],
+      "antonyms": ["Pangalawa", "Di-mahalaga"],
+      "example": "Ang pagbabasa ay fundamental na kasanayan sa pag-aaral."
+    },
+    {
+      "word": "Fundamentalismo",
+      "pronunciation": "fun-da-men-ta-lis-mo",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Mahigpit na paninindigan sa mga saligang doktrina o paniniwala ng isang relihiyon o ideolohiya.",
+      "synonyms": ["Mahigpit na pagsunod sa saligang paniniwala"],
+      "antonyms": ["Maluwag na interpretasyon"],
+      "example": "Tinalakay nila ang fundamentalismo bilang isang pananaw sa paniniwala."
+    },
+    {
+      "word": "Fundamentalista",
+      "pronunciation": "fun-da-men-ta-lis-ta",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Taong mahigpit na sumusunod o naninindigan sa mga saligang doktrina ng isang paniniwala.",
+      "synonyms": ["Mahigpit na tagasunod"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Inilarawan sa talakayan ang pananaw ng isang fundamentalista."
+    },
+    {
+      "word": "Fundasyon",
+      "pronunciation": "fun-da-syon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Saligan o pundasyong pinagtatayuan ng isang gusali, ideya, o organisasyon.",
+      "synonyms": ["Pundasyon", "Saligan", "Batayan"],
+      "antonyms": ["Kawalan ng saligan"],
+      "example": "Ang tiwala ang fundasyon ng isang matatag na samahan."
+    },
+    {
+      "word": "Futbol",
+      "pronunciation": "fut-bol",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Isang larong pampalakasan kung saan ginagamit ang paa upang sipain ang bola at makapuntos laban sa kalabang koponan.",
+      "synonyms": ["Soccer", "Laro ng pagsipa ng bola"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Naglaro sila ng futbol sa palaruan."
+    },
+    {
+      "word": "Futbolista",
+      "pronunciation": "fut-bo-lis-ta",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Taong naglalaro ng futbol bilang manlalaro.",
+      "synonyms": ["Manlalaro ng futbol"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Nagsasanay araw-araw ang batang futbolista."
+    },
+    {
+      "word": "Futag",
+      "pronunciation": "fu-tag",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Salitang Ibanag na tumutukoy sa pusod o bahaging nag-uugnay sa sanggol at inunan bago ipanganak.",
+      "synonyms": ["Pusod"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Ang futag ay isang salitang nagmula sa wikang Ibanag."
+    },
+    {
+      "word": "Faks",
+      "pronunciation": "faks",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Paraan o kagamitang ginagamit sa pagpapadala ng kopya ng dokumento sa pamamagitan ng linya ng komunikasyon.",
+      "synonyms": ["Fax", "Paghahatid ng dokumento"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Ipinadala nila ang dokumento sa pamamagitan ng faks."
+    },
+    {
+      "word": "Faksimile",
+      "pronunciation": "fak-si-mi-le",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Eksaktong kopya o reproduksiyon ng isang dokumento, larawan, o sulat.",
+      "synonyms": ["Kopya", "Reproduksiyon", "Salinwangis"],
+      "antonyms": ["Orihinal"],
+      "example": "Nag-ingat ang museo ng faksimile ng lumang dokumento."
+    },
+    {
+      "word": "Faktura",
+      "pronunciation": "fak-tu-ra",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Dokumentong naglalaman ng tala ng mga produktong binili o serbisyong ibinigay at ng halagang dapat bayaran.",
+      "synonyms": ["Resibo ng singil", "Invoice"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Sinuri niya ang faktura bago magbayad."
+    },
+    {
+      "word": "Faktor",
+      "pronunciation": "fak-tor",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Salik o sangkap na nakaaapekto sa isang resulta o pangyayari.",
+      "synonyms": ["Salik", "Dahilan", "Sangkap"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Mahalagang faktor ang oras sa pagpaplano ng proyekto."
+    },
+    {
+      "word": "Faktorya",
+      "pronunciation": "fak-tor-ya",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Lugar o gusaling pinaggagawaan o pinoproseso ng mga produkto.",
+      "synonyms": ["Pabrika", "Pagawaan"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Maraming manggagawa ang nagtatrabaho sa faktorya."
+    },
+    {
+      "word": "Faksyon",
+      "pronunciation": "fak-syon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pangkat sa loob ng isang mas malaking organisasyon na may sariling paninindigan o layunin.",
+      "synonyms": ["Paksyon", "Pangkat", "Pangkatin"],
+      "antonyms": ["Pagkakaisa ng kabuuan"],
+      "example": "Nagkaroon ng hindi pagkakasundo ang dalawang faksyon."
+    },
+    {
+      "word": "Fatal",
+      "pronunciation": "fa-tal",
+      "part_of_speech": "Pang-uri",
+      "meaning": "May napakalubhang bunga o maaaring magdulot ng kamatayan.",
+      "synonyms": ["Nakamamatay", "Malubha"],
+      "antonyms": ["Hindi mapanganib", "Hindi nakamamatay"],
+      "example": "Maaaring magkaroon ng fatal na epekto ang isang malubhang pagkakamali."
+    },
+    {
+      "word": "Fatalismo",
+      "pronunciation": "fa-ta-lis-mo",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Paniniwalang ang mga pangyayari ay nakatakda na at hindi na mababago ng kilos ng tao.",
+      "synonyms": ["Paniniwala sa itinakdang kapalaran"],
+      "antonyms": ["Paniniwala sa malayang pagpapasya"],
+      "example": "Tinalakay nila ang fatalismo sa aralin tungkol sa pilosopiya."
+    },
+    {
+      "word": "Fatalista",
+      "pronunciation": "fa-ta-lis-ta",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Taong naniniwalang nakatakda na ang mga pangyayari at hindi na mababago ang kapalaran.",
+      "synonyms": ["Tagasunod ng fatalismo"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Naniniwala ang fatalista na may mga bagay na hindi na mababago."
+    },
+    {
+      "word": "Festival",
+      "pronunciation": "fes-ti-val",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Malaking pagdiriwang na maaaring magtampok ng sining, musika, kultura, o iba pang gawain.",
+      "synonyms": ["Pista", "Pagdiriwang", "Pistang pangkultura"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Dinaluhan nila ang festival ng sining sa lungsod."
+    },
+    {
+      "word": "Fiktibo",
+      "pronunciation": "fik-ti-bo",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Likha lamang ng imahinasyon at hindi tunay na naganap o umiral.",
+      "synonyms": ["Kathang-isip", "Gawa-gawa"],
+      "antonyms": ["Totoo", "Tunay", "Makasaysayan"],
+      "example": "Fiktibo ang mga tauhan sa kuwento."
+    },
+    {
+      "word": "Fiksyon",
+      "pronunciation": "fik-syon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Uri ng akdang pampanitikan na naglalaman ng mga tauhan at pangyayaring likha ng imahinasyon.",
+      "synonyms": ["Kathang-isip", "Katha"],
+      "antonyms": ["Di-piksyon", "Katotohanan"],
+      "example": "Mahilig siyang magbasa ng mga akdang fiksyon."
+    },
+    {
+      "word": "Filolohiya",
+      "pronunciation": "fi-lo-lo-hi-ya",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pag-aaral ng wika at panitikan sa pamamagitan ng pagsusuri sa mga teksto at kasaysayan ng mga ito.",
+      "synonyms": ["Pag-aaral ng wika at panitikan"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Pinag-aaralan sa filolohiya ang pagbabago ng wika sa paglipas ng panahon."
+    },
+    {
+      "word": "Filosopiya",
+      "pronunciation": "fi-lo-so-pi-ya",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pag-aaral ng mga pangunahing tanong tungkol sa buhay, kaalaman, katotohanan, at moralidad.",
+      "synonyms": ["Pilosopiya", "Pilosopikal na pag-aaral"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Maraming katanungan tungkol sa buhay ang tinatalakay sa filosopiya."
+    },
+    {
+      "word": "Filosopo",
+      "pronunciation": "fi-lo-so-po",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Taong nag-aaral o nag-iisip nang malalim tungkol sa mga tanong ukol sa buhay at katotohanan.",
+      "synonyms": ["Pilosopo", "Iskolar ng pilosopiya"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Naging tanyag ang pilosopo dahil sa kaniyang mga kaisipan."
+    },
+    {
+      "word": "Filantropiya",
+      "pronunciation": "fi-lan-tro-pi-ya",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagmamalasakit sa kapwa na ipinakikita sa pamamagitan ng pagtulong at pagbibigay para sa kabutihan ng iba.",
+      "synonyms": ["Pagkakawanggawa", "Paglilingkod sa kapwa"],
+      "antonyms": ["Kasakiman", "Pagkamakasarili"],
+      "example": "Isinusulong ng kaniyang organisasyon ang filantropiya."
+    },
+    {
+      "word": "Fotograpiya",
+      "pronunciation": "fo-to-gra-pi-ya",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Sining at proseso ng pagkuha ng mga larawan gamit ang kamera.",
+      "synonyms": ["Potograpiya", "Pagkuha ng larawan"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Interesado siya sa fotograpiya at sining ng larawan."
+    },
+    {
+      "word": "Fotograpo",
+      "pronunciation": "fo-to-gra-po",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Taong kumukuha ng mga larawan gamit ang kamera bilang sining o hanapbuhay.",
+      "synonyms": ["Potograpo", "Tagakuha ng larawan"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Maingat na pinili ng fotograpo ang anggulo ng larawan."
+    }
+  ]
+}
+
+

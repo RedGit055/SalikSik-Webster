@@ -1,0 +1,646 @@
+{
+  "letter": "P",
+  "words": [
+    {
+      "word": "Pagkakandili",
+      "pronunciation": "pag-ka-kan-di-li",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Maingat at mapagmahal na pag-aalaga.",
+      "synonyms": [
+        "Pag-aaruga",
+        "Pagkalinga"
+      ],
+      "antonyms": [
+        "Pagpapabaya"
+      ],
+      "example": "Lumaki siya sa pagkakandili ng kaniyang lola."
+    },
+    {
+      "word": "Pagkalinga",
+      "pronunciation": "pag-ka-li-nga",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pag-aalaga at pagmamalasakit sa kapwa.",
+      "synonyms": [
+        "Pag-aaruga",
+        "Pag-aalaga",
+        "Pagkakandili"
+      ],
+      "antonyms": [
+        "Pagpapabaya"
+      ],
+      "example": "Naramdaman ng bata ang pagkalinga ng kaniyang magulang."
+    },
+    {
+      "word": "Pagkamulat",
+      "pronunciation": "pag-ka-mu-lat",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagkakaroon ng kamalayan o pag-unawa sa isang bagay.",
+      "synonyms": [
+        "Pagkabatid",
+        "Pagkamalay"
+      ],
+      "antonyms": [
+        "Kawalang-malay"
+      ],
+      "example": "Nagdulot ng pagkamulat ang kaniyang karanasan."
+    },
+    {
+      "word": "Pagsamo",
+      "pronunciation": "pag-sa-mo",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Taos-pusong pakiusap na may kasamang pagmamakaawa.",
+      "synonyms": [
+        "Pakiusap",
+        "Pamanhik",
+        "Pagmamakaawa"
+      ],
+      "antonyms": [
+        "Pagtanggi"
+      ],
+      "example": "Dininig ng ina ang pagsamo ng kaniyang anak."
+    },
+    {
+      "word": "Pagsasakatuparan",
+      "pronunciation": "pag-sa-sa-ka-tu-pa-ran",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagkakamit o pagsasagawa ng isang layunin o pangako.",
+      "synonyms": [
+        "Pagsasagawa",
+        "Pagtupad"
+      ],
+      "antonyms": [
+        "Pagpapabaya",
+        "Pagkabigo"
+      ],
+      "example": "Pinagsikapan niya ang pagsasakatuparan ng kaniyang pangarap."
+    },
+    {
+      "word": "Pagsasanggalang",
+      "pronunciation": "pag-sa-sang-ga-lang",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagbibigay ng proteksiyon laban sa panganib o kapahamakan.",
+      "synonyms": [
+        "Pag-iingat",
+        "Pagtatanggol"
+      ],
+      "antonyms": [
+        "Pagpapabaya"
+      ],
+      "example": "Mahalaga ang pagsasanggalang sa kalikasan."
+    },
+    {
+      "word": "Pagsibol",
+      "pronunciation": "pag-si-bol",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Unang paglaki o pag-usbong ng isang halaman o bagay.",
+      "synonyms": [
+        "Pag-usbong",
+        "Pagtubo"
+      ],
+      "antonyms": [
+        "Pagkalanta"
+      ],
+      "example": "Masaya niyang nasaksihan ang pagsibol ng mga halaman."
+    },
+    {
+      "word": "Pagsisikap",
+      "pronunciation": "pag-si-si-kap",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Masigasig na paggawa upang makamit ang isang layunin.",
+      "synonyms": [
+        "Pagsusumikap",
+        "Pagpupunyagi"
+      ],
+      "antonyms": [
+        "Katamaran"
+      ],
+      "example": "Dahil sa pagsisikap, nakapagtapos siya ng pag-aaral."
+    },
+    {
+      "word": "Pagsusumamo",
+      "pronunciation": "pag-su-su-ma-mo",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Paulit-ulit o taimtim na pagmamakaawa.",
+      "synonyms": [
+        "Pagmamakaawa",
+        "Pamanhik"
+      ],
+      "antonyms": [
+        "Pagtanggi"
+      ],
+      "example": "Hindi napansin ang pagsusumamo ng bata."
+    },
+    {
+      "word": "Pagtalima",
+      "pronunciation": "pag-ta-li-ma",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagsunod sa utos, tuntunin, o payo.",
+      "synonyms": [
+        "Pagsunod",
+        "Pagtupad"
+      ],
+      "antonyms": [
+        "Pagsuway",
+        "Pagtutol"
+      ],
+      "example": "Ipinakita niya ang pagtalima sa mga alituntunin."
+    },
+    {
+      "word": "Pagtangkilik",
+      "pronunciation": "pag-tang-ki-lik",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagsuporta o pagkiling sa isang tao, produkto, o gawain.",
+      "synonyms": [
+        "Pagsuporta",
+        "Pagtaguyod"
+      ],
+      "antonyms": [
+        "Pagtalikod",
+        "Pagsalungat"
+      ],
+      "example": "Mahalaga ang pagtangkilik sa mga lokal na produkto."
+    },
+    {
+      "word": "Pagtataguyod",
+      "pronunciation": "pag-ta-ta-gu-yod",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Aktibong pagsuporta at pagpapalaganap ng isang layunin.",
+      "synonyms": [
+        "Pagsuporta",
+        "Pagtangkilik"
+      ],
+      "antonyms": [
+        "Pagsalungat",
+        "Paghadlang"
+      ],
+      "example": "Isinusulong niya ang pagtataguyod ng wikang Filipino."
+    },
+    {
+      "word": "Pagtitimpi",
+      "pronunciation": "pag-ti-tim-pi",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagpigil sa sariling damdamin o reaksiyon.",
+      "synonyms": [
+        "Pagpipigil",
+        "Pagpapasensya"
+      ],
+      "antonyms": [
+        "Pagwawala"
+      ],
+      "example": "Nakatulong ang kaniyang pagtitimpi upang maiwasan ang away."
+    },
+    {
+      "word": "Pagtutol",
+      "pronunciation": "pag-tu-tol",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Hindi pagsang-ayon sa isang ideya o pasiya.",
+      "synonyms": [
+        "Pagsalungat",
+        "Pagkontra"
+      ],
+      "antonyms": [
+        "Pagsang-ayon",
+        "Pagtanggap"
+      ],
+      "example": "Ipinahayag niya ang pagtutol sa panukala."
+    },
+    {
+      "word": "Pala-palagay",
+      "pronunciation": "pa-la-pa-la-gay",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Mahilig bumuo ng palagay o hinala.",
+      "synonyms": [
+        "Mapaghinala"
+      ],
+      "antonyms": [
+        "Mapagtiwala"
+      ],
+      "example": "Huwag maging pala-palagay sa kapwa."
+    },
+    {
+      "word": "Palaasa",
+      "pronunciation": "pa-la-a-sa",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Taong labis na umaasa sa tulong o pagkilos ng iba.",
+      "synonyms": [
+        "Umaasa sa iba"
+      ],
+      "antonyms": [
+        "Masikap",
+        "Maaasahan"
+      ],
+      "example": "Hindi siya palaasa at nagsisikap nang mag-isa."
+    },
+    {
+      "word": "Palaaway",
+      "pronunciation": "pa-la-a-way",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Madalas makipagtalo o makipag-away.",
+      "synonyms": [
+        "Palaban",
+        "Mahilig makipag-away"
+      ],
+      "antonyms": [
+        "Mapayapa"
+      ],
+      "example": "Iniiwasan ng lahat ang palaaway na bata."
+    },
+    {
+      "word": "Palaisip",
+      "pronunciation": "pa-la-i-sip",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Taong madalas mag-isip o mag-alala tungkol sa mga bagay.",
+      "synonyms": [
+        "Mapag-isip",
+        "Mapagmuni"
+      ],
+      "antonyms": [],
+      "example": "Palaisip siya tungkol sa kinabukasan."
+    },
+    {
+      "word": "Palaisipan",
+      "pronunciation": "pa-la-i-si-pan",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Tanong o suliraning nangangailangan ng masusing pag-iisip upang masagot.",
+      "synonyms": [
+        "Bugtong",
+        "Misteryo"
+      ],
+      "antonyms": [],
+      "example": "Naging palaisipan sa lahat ang nawawalang susi."
+    },
+    {
+      "word": "Palalo",
+      "pronunciation": "pa-la-lo",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Taong labis ang pagtingin sa sarili at minamaliit ang iba.",
+      "synonyms": [
+        "Mayabang",
+        "Mapagmataas"
+      ],
+      "antonyms": [
+        "Mapagpakumbaba"
+      ],
+      "example": "Hindi nagustuhan ng mga tao ang kaniyang palalong asal."
+    },
+    {
+      "word": "Palasak",
+      "pronunciation": "pa-la-sak",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Karaniwan at madalas makita o marinig.",
+      "synonyms": [
+        "Pangkaraniwan",
+        "Gasgas"
+      ],
+      "antonyms": [
+        "Bihira",
+        "Natatangi"
+      ],
+      "example": "Palasak na ang ganitong kasabihan."
+    },
+    {
+      "word": "Palasuko",
+      "pronunciation": "pa-la-su-ko",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Madaling sumuko sa harap ng pagsubok.",
+      "synonyms": [
+        "Mahina ang loob"
+      ],
+      "antonyms": [
+        "Matatag",
+        "Matiyaga"
+      ],
+      "example": "Hindi siya palasuko sa mga hamon."
+    },
+    {
+      "word": "Palihim",
+      "pronunciation": "pa-li-him",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Ginagawa nang hindi ipinapaalam sa iba.",
+      "synonyms": [
+        "Lihim",
+        "Tago"
+      ],
+      "antonyms": [
+        "Hayag",
+        "Lantad"
+      ],
+      "example": "Palihim siyang naghanda ng sorpresa."
+    },
+    {
+      "word": "Pamanhik",
+      "pronunciation": "pa-man-hik",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Magalang at taimtim na pakiusap.",
+      "synonyms": [
+        "Pakiusap",
+        "Pagsamo"
+      ],
+      "antonyms": [
+        "Pagtanggi"
+      ],
+      "example": "Tinugon niya ang pamanhik ng kaniyang guro."
+    },
+    {
+      "word": "Panaghoy",
+      "pronunciation": "pa-nag-hoy",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Malungkot at malakas na daing o iyak.",
+      "synonyms": [
+        "Daing",
+        "Hibik"
+      ],
+      "antonyms": [
+        "Halakhak"
+      ],
+      "example": "Narinig ang panaghoy mula sa kabilang silid."
+    },
+    {
+      "word": "Pananagutan",
+      "pronunciation": "pa-na-na-gu-tan",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Tungkuling dapat gampanan at panagutan.",
+      "synonyms": [
+        "Responsibilidad",
+        "Obligasyon"
+      ],
+      "antonyms": [],
+      "example": "Bahagi ng kaniyang pananagutan ang pag-aalaga sa pamilya."
+    },
+    {
+      "word": "Pananampalataya",
+      "pronunciation": "pa-na-nam-pa-la-ta-ya",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Matibay na paniniwala o pagtitiwala, lalo na sa Diyos.",
+      "synonyms": [
+        "Pananalig",
+        "Paniniwala"
+      ],
+      "antonyms": [
+        "Pag-aalinlangan"
+      ],
+      "example": "Nananatili ang kaniyang pananampalataya sa gitna ng pagsubok."
+    },
+    {
+      "word": "Panata",
+      "pronunciation": "pa-na-ta",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pangakong taimtim na tutuparin.",
+      "synonyms": [
+        "Sumpa",
+        "Pangako"
+      ],
+      "antonyms": [
+        "Pagtataksil"
+      ],
+      "example": "Tinupad niya ang panata sa kaniyang pamilya."
+    },
+    {
+      "word": "Pangahas",
+      "pronunciation": "pa-nga-has",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Matapang at walang takot humarap sa panganib.",
+      "synonyms": [
+        "Matapang",
+        "Mapangahas"
+      ],
+      "antonyms": [
+        "Duwag",
+        "Mahiyain"
+      ],
+      "example": "Pangahas niyang hinarap ang hamon."
+    },
+    {
+      "word": "Pangamba",
+      "pronunciation": "pa-ngam-ba",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pag-aalala o takot sa maaaring mangyari.",
+      "synonyms": [
+        "Alala",
+        "Pag-aalinlangan"
+      ],
+      "antonyms": [
+        "Kapanatagan",
+        "Katiyakan"
+      ],
+      "example": "May pangamba siya sa nalalapit na pagsusulit."
+    },
+    {
+      "word": "Pangangalaga",
+      "pronunciation": "pa-nga-nga-la-ga",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pag-aasikaso at pag-iingat sa isang tao o bagay.",
+      "synonyms": [
+        "Pag-aalaga",
+        "Pag-iingat"
+      ],
+      "antonyms": [
+        "Pagpapabaya"
+      ],
+      "example": "Kailangan ng mga hayop ang wastong pangangalaga."
+    },
+    {
+      "word": "Pangarap",
+      "pronunciation": "pa-nga-rap",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Hangarin o mithiin na nais makamit.",
+      "synonyms": [
+        "Mithiin",
+        "Adhikain"
+      ],
+      "antonyms": [],
+      "example": "Pangarap niyang maging guro balang araw."
+    },
+    {
+      "word": "Panghihinayang",
+      "pronunciation": "pa-ngi-hi-na-yang",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Damdaming dulot ng pagsisisi sa isang nasayang na pagkakataon o bagay.",
+      "synonyms": [
+        "Pagsisisi"
+      ],
+      "antonyms": [
+        "Kasiyahan"
+      ],
+      "example": "Nakaramdam siya ng panghihinayang sa nasayang na pagkakataon."
+    },
+    {
+      "word": "Pangil",
+      "pronunciation": "pa-ngil",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Mahaba at matulis na ngipin ng ilang hayop.",
+      "synonyms": [],
+      "antonyms": [],
+      "example": "Matalas ang pangil ng buwaya."
+    },
+    {
+      "word": "Pangilag",
+      "pronunciation": "pa-ngi-lag",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pag-iwas o paglayo sa isang tao o bagay.",
+      "synonyms": [
+        "Pag-iwas",
+        "Paglayo"
+      ],
+      "antonyms": [
+        "Paglapit",
+        "Pagsalubong"
+      ],
+      "example": "Makikita sa kaniyang kilos ang pangilag sa gulo."
+    },
+    {
+      "word": "Pangitain",
+      "pronunciation": "pa-ngi-ta-in",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Bagay o pangyayaring tila nakikita sa isip o panaginip.",
+      "synonyms": [
+        "Bisyon",
+        "Guniguni"
+      ],
+      "antonyms": [],
+      "example": "Malinaw sa kaniyang isip ang pangitain ng kinabukasan."
+    },
+    {
+      "word": "Panglaw",
+      "pronunciation": "pang-law",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kalungkutang dulot ng pag-iisa o pangungulila.",
+      "synonyms": [
+        "Lungkot",
+        "Lumbay",
+        "Pangungulila"
+      ],
+      "antonyms": [
+        "Saya",
+        "Galak",
+        "Ligaya"
+      ],
+      "example": "Binalot siya ng panglaw nang umalis ang kaniyang kaibigan."
+    },
+    {
+      "word": "Pangungulila",
+      "pronunciation": "pa-ngu-ngu-li-la",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Matinding pananabik sa isang taong malayo o wala sa tabi.",
+      "synonyms": [
+        "Pananabik",
+        "Lumbay"
+      ],
+      "antonyms": [],
+      "example": "Ramdam niya ang pangungulila sa kaniyang pamilya."
+    },
+    {
+      "word": "Pangwakas",
+      "pronunciation": "pang-wa-kas",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Huling bahagi ng isang gawain o akda.",
+      "synonyms": [
+        "Wakas",
+        "Katapusan"
+      ],
+      "antonyms": [
+        "Panimula",
+        "Simula"
+      ],
+      "example": "Makabuluhan ang pangwakas ng kaniyang talumpati."
+    },
+    {
+      "word": "Panibago",
+      "pronunciation": "pa-ni-ba-go",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Bago o muling ginawa.",
+      "synonyms": [
+        "Bago"
+      ],
+      "antonyms": [
+        "Luma",
+        "Dati"
+      ],
+      "example": "Nagkaroon siya ng panibagong pagkakataon."
+    },
+    {
+      "word": "Panibugho",
+      "pronunciation": "pa-ni-bug-ho",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Matinding selos o inggit, lalo na sa ugnayan ng mga tao.",
+      "synonyms": [
+        "Selos",
+        "Pagseselos"
+      ],
+      "antonyms": [
+        "Pagtitiwala"
+      ],
+      "example": "Nagdulot ng pagtatalo ang kaniyang panibugho."
+    },
+    {
+      "word": "Panimdim",
+      "pronunciation": "pa-nim-dim",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Malalim na pag-iisip o pagninilay na may kasamang lungkot.",
+      "synonyms": [
+        "Pagmumuni-muni",
+        "Pagninilay"
+      ],
+      "antonyms": [],
+      "example": "Naupo siya sa tahimik na sulok at nilamon ng panimdim."
+    },
+    {
+      "word": "Panimula",
+      "pronunciation": "pa-ni-mu-la",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Unang bahagi o pasimula ng isang gawain o akda.",
+      "synonyms": [
+        "Simula",
+        "Pambungad"
+      ],
+      "antonyms": [
+        "Wakas",
+        "Katapusan"
+      ],
+      "example": "Maikli lamang ang panimula ng kuwento."
+    },
+    {
+      "word": "Pantas",
+      "pronunciation": "pan-tas",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Taong may malawak na kaalaman at karunungan.",
+      "synonyms": [
+        "Marunong",
+        "Maalam"
+      ],
+      "antonyms": [
+        "Mangmang"
+      ],
+      "example": "Hinangaan ng lahat ang pantas na guro."
+    },
+    {
+      "word": "Pantasya",
+      "pronunciation": "pan-tas-ya",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Guniguning pangyayari o bagay na hindi tunay.",
+      "synonyms": [
+        "Guniguni",
+        "Kathang-isip"
+      ],
+      "antonyms": [
+        "Katotohanan"
+      ],
+      "example": "Nabuo sa kaniyang isip ang isang kakaibang pantasya."
+    },
+    {
+      "word": "Pighati",
+      "pronunciation": "pig-ha-ti",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Matinding lungkot o dalamhati.",
+      "synonyms": [
+        "Dalamhati",
+        "Lumbay"
+      ],
+      "antonyms": [
+        "Galak",
+        "Tuwa"
+      ],
+      "example": "Naramdaman niya ang pighati sa pagkawala ng kaibigan."
+    }
+  ]
+}

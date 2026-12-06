@@ -1,0 +1,459 @@
+
+{
+  "letter": "I",
+  "words": [
+    {
+      "word": "Iba",
+      "pronunciation": "i-ba",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Hindi katulad o naiiba sa karaniwan.",
+      "synonyms": ["Bukod-tangi", "Naiiba", "Kakaiba"],
+      "antonyms": ["Magkatulad", "Kapareho"],
+      "example": "Iba ang kaniyang pananaw tungkol sa paksa."
+    },
+    {
+      "word": "Ibaon",
+      "pronunciation": "i-ba-on",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Ilagay o itago sa ilalim ng lupa o ibang bagay.",
+      "synonyms": ["Ilubog", "Ilibing", "Itago"],
+      "antonyms": ["Hukayin", "Hanguin"],
+      "example": "Ibaon natin sa lupa ang mga binhi."
+    },
+    {
+      "word": "Ibayo",
+      "pronunciation": "i-ba-yo",
+      "part_of_speech": "Pangngalan / Pang-abay",
+      "meaning": "Kabilang panig o lugar na nasa kabila.",
+      "synonyms": ["Kabila", "Kabilang panig"],
+      "antonyms": ["Dito", "Panig na ito"],
+      "example": "Nakatira ang kaniyang kaibigan sa ibayo ng ilog."
+    },
+    {
+      "word": "Ibig",
+      "pronunciation": "i-big",
+      "part_of_speech": "Pangngalan / Pang-uri",
+      "meaning": "Nais o ninanais ng isang tao.",
+      "synonyms": ["Nais", "Hangad", "Gusto"],
+      "antonyms": ["Ayaw", "Tanggi"],
+      "example": "Ibig niyang matuto ng bagong kasanayan."
+    },
+    {
+      "word": "Ibon",
+      "pronunciation": "i-bon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Hayop na may balahibo, tuka, dalawang pakpak, at dalawang paa.",
+      "synonyms": ["Ibong-lipad", "Hayop na may pakpak"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Malayang lumilipad ang ibon sa himpapawid."
+    },
+    {
+      "word": "Ibuslo",
+      "pronunciation": "i-bus-lo",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Ilagay ang isang bagay sa loob ng supot o sisidlan.",
+      "synonyms": ["Ilagay sa supot", "Ipasok"],
+      "antonyms": ["Hanguin", "Ilabas"],
+      "example": "Ibuslo mo ang mga pinamili bago umalis."
+    },
+    {
+      "word": "Idambana",
+      "pronunciation": "i-dam-ba-na",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Ituring na lubhang dakila o karapat-dapat parangalan.",
+      "synonyms": ["Dakilain", "Parangalan", "Luwalhatiin"],
+      "antonyms": ["Hamakin", "Laitin"],
+      "example": "Idambana natin ang mga taong naglingkod nang tapat."
+    },
+    {
+      "word": "Idlip",
+      "pronunciation": "id-lip",
+      "part_of_speech": "Pangngalan / Pandiwa",
+      "meaning": "Maikli at panandaliang pagtulog.",
+      "synonyms": ["Sandaling tulog", "Maikling pahinga"],
+      "antonyms": ["Pagpupuyat", "Pagkagising"],
+      "example": "Nag-idlip siya habang naghihintay."
+    },
+    {
+      "word": "Igalang",
+      "pronunciation": "i-ga-lang",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Magpakita ng paggalang o pagpapahalaga sa isang tao.",
+      "synonyms": ["Respeto", "Pahalagahan", "Parangalan"],
+      "antonyms": ["Hamakin", "Lapastanganin"],
+      "example": "Dapat igalang ang opinyon ng bawat isa."
+    },
+    {
+      "word": "Iginagalang",
+      "pronunciation": "i-gi-ga-lang",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Pinakikitaan ng paggalang o mataas na pagpapahalaga.",
+      "synonyms": ["Pinahahalagahan", "Pinararangalan"],
+      "antonyms": ["Hinahamak", "Nilalait"],
+      "example": "Iginagalang siya ng buong pamayanan."
+    },
+    {
+      "word": "Iglap",
+      "pronunciation": "ig-lap",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Napakaikling sandali o kisapmata.",
+      "synonyms": ["Kisapmata", "Saglit", "Sandali"],
+      "antonyms": ["Matagal", "Mahabang panahon"],
+      "example": "Sa isang iglap ay nagbago ang panahon."
+    },
+    {
+      "word": "Ihambing",
+      "pronunciation": "i-ham-bing",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Suriin ang pagkakatulad at pagkakaiba ng dalawa o higit pang bagay.",
+      "synonyms": ["Pagtapatin", "Pagsalungatin", "Ikumpara"],
+      "antonyms": ["Ihiwalay", "Ipagkaiba"],
+      "example": "Ihambing ang dalawang akda batay sa kanilang paksa."
+    },
+    {
+      "word": "Ihayag",
+      "pronunciation": "i-ha-yag",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Ipaalam o ilantad sa madla ang isang impormasyon o saloobin.",
+      "synonyms": ["Ipahayag", "Ibalita", "Ilantad"],
+      "antonyms": ["Itago", "Ilihim"],
+      "example": "Ihayag niya ang kaniyang pasiya sa lahat."
+    },
+    {
+      "word": "Ihilamos",
+      "pronunciation": "i-hi-la-mos",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Hugasan ang mukha gamit ang tubig.",
+      "synonyms": ["Hugasan ang mukha", "Maghilamos"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Ihilamos mo muna ang iyong mukha pagkagising."
+    },
+    {
+      "word": "Ihip",
+      "pronunciation": "i-hip",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagbuga o pagdaloy ng hangin.",
+      "synonyms": ["Simoy", "Hampas ng hangin", "Bugso"],
+      "antonyms": ["Kawalan ng hangin"],
+      "example": "Dama ang banayad na ihip ng hangin."
+    },
+    {
+      "word": "Ihiwalay",
+      "pronunciation": "i-hi-wa-lay",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Gawing magkahiwalay ang mga bagay na dating magkasama.",
+      "synonyms": ["Ibukod", "Itingi", "Paghiwalayin"],
+      "antonyms": ["Pagsamahin", "Pag-isahin"],
+      "example": "Ihiwalay ang mga nabubulok sa di-nabubulok na basura."
+    },
+    {
+      "word": "Ikabahala",
+      "pronunciation": "i-ka-ba-ha-la",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Maging dahilan ng pag-aalala o pagkabahala.",
+      "synonyms": ["Ikinababahala", "Ipinag-aalala"],
+      "antonyms": ["Ikinatutuwa", "Ikinagagaan ng loob"],
+      "example": "Walang dapat ikabahala kung handa ang lahat."
+    },
+    {
+      "word": "Ikabubuti",
+      "pronunciation": "i-ka-bu-bu-ti",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Bagay o kilos na nagdudulot ng mabuting resulta.",
+      "synonyms": ["Kapakanan", "Kabutihan", "Kapakinabangan"],
+      "antonyms": ["Ikasasama", "Kapinsalaan"],
+      "example": "Para sa ikabubuti ng lahat ang kaniyang mungkahi."
+    },
+    {
+      "word": "Ikalawa",
+      "pronunciation": "i-ka-la-wa",
+      "part_of_speech": "Pang-uri / Panghalip",
+      "meaning": "Sumusunod sa una sa pagkakasunod-sunod.",
+      "synonyms": ["Pangalawa", "Ikalawang puwesto"],
+      "antonyms": ["Una", "Huli"],
+      "example": "Siya ang ikalawa sa hanay."
+    },
+    {
+      "word": "Ikli",
+      "pronunciation": "ik-li",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kalagayan ng pagiging maikli o hindi mahaba.",
+      "synonyms": ["Kaiklian", "Kakuntian ng haba"],
+      "antonyms": ["Haba", "Pagkakahaba"],
+      "example": "Kapansin-pansin ang ikli ng kaniyang talumpati."
+    },
+    {
+      "word": "Ikubli",
+      "pronunciation": "i-kub-li",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Itago upang hindi makita o malaman ng iba.",
+      "synonyms": ["Ilihim", "Itago", "Ikubkob"],
+      "antonyms": ["Ihayag", "Ilantad"],
+      "example": "Hindi niya kayang ikubli ang kaniyang damdamin."
+    },
+    {
+      "word": "Ilagak",
+      "pronunciation": "i-la-gak",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Ilagay o ipagkatiwala ang isang bagay sa isang tiyak na lugar o tao.",
+      "synonyms": ["Ilagay", "Ipagkatiwala", "Italaga"],
+      "antonyms": ["Bawiin", "Kunin"],
+      "example": "Ilagak niya sa bangko ang kaniyang naipon."
+    },
+    {
+      "word": "Ilagom",
+      "pronunciation": "i-la-gom",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Pagsama-samahin o ibuod ang mahahalagang kaisipan.",
+      "synonyms": ["Ibuod", "Lagumin", "Pagsama-samahin"],
+      "antonyms": ["Palawakin", "Himayin"],
+      "example": "Ilagom natin ang mahahalagang punto ng talakayan."
+    },
+    {
+      "word": "Ilap",
+      "pronunciation": "i-lap",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Mailap o umiiwas sa pakikisalamuha at madaling lapitan.",
+      "synonyms": ["Mailap", "Mahiyain", "Mapag-isa"],
+      "antonyms": ["Palakaibigan", "Palakibo"],
+      "example": "Ilap ang usa sa mga taong lumalapit dito."
+    },
+    {
+      "word": "Ilatag",
+      "pronunciation": "i-la-tag",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Ilagay nang nakabuka o ilahad nang malinaw ang isang ideya o plano.",
+      "synonyms": ["Ihiga", "Iharap", "Ilahad"],
+      "antonyms": ["Iangat", "Itago"],
+      "example": "Ilatag natin ang mga plano para sa proyekto."
+    },
+    {
+      "word": "Ilihim",
+      "pronunciation": "i-li-him",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Panatilihing hindi nalalaman o nakatago ang isang bagay.",
+      "synonyms": ["Ikubli", "Itago", "Ipaglihim"],
+      "antonyms": ["Ihayag", "Ipahayag"],
+      "example": "Wala siyang balak na ilihim ang katotohanan."
+    },
+    {
+      "word": "Ilusyon",
+      "pronunciation": "i-lu-syon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Maling akala o pananaw na nagmumukhang tunay kahit hindi naman.",
+      "synonyms": ["Guniguni", "Maling akala", "Panlilinlang ng pandama"],
+      "antonyms": ["Katotohanan", "Realidad"],
+      "example": "Ang nakikita niya ay isang ilusyon lamang."
+    },
+    {
+      "word": "Imahe",
+      "pronunciation": "i-ma-he",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Larawan o anyong nabubuo sa isip o nakikita sa isang bagay.",
+      "synonyms": ["Larawan", "Hulagway", "Anyo"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Malinaw ang imahe sa lumang litrato."
+    },
+    {
+      "word": "Imahinasyon",
+      "pronunciation": "i-ma-hi-na-syon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kakayahang bumuo ng mga larawan, ideya, o pangyayari sa isip.",
+      "synonyms": ["Guniguni", "Haraya", "Malikhaing pag-iisip"],
+      "antonyms": ["Realidad", "Katotohanan"],
+      "example": "Ginamit niya ang imahinasyon sa pagsulat ng kuwento."
+    },
+    {
+      "word": "Imik",
+      "pronunciation": "i-mik",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Salita o tunog na binibigkas bilang tugon o pahayag.",
+      "synonyms": ["Salita", "Bigkas", "Sambit"],
+      "antonyms": ["Katahimikan", "Pananahimik"],
+      "example": "Walang imik ang bata habang nakikinig."
+    },
+    {
+      "word": "Inam",
+      "pronunciation": "i-nam",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kaaya-ayang lasa o sarap ng isang pagkain.",
+      "synonyms": ["Sarap", "Linamnam", "Lasa"],
+      "antonyms": ["Tabang", "Lasang hindi kaaya-aya"],
+      "example": "Dama ang inam ng bagong lutong pagkain."
+    },
+    {
+      "word": "Inampon",
+      "pronunciation": "i-nam-pon",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Tinanggap at itinuring na sariling anak o kapamilya ang isang tao.",
+      "synonyms": ["Kinupkop", "Inaruga", "Inangkin bilang anak"],
+      "antonyms": ["Itinakwil", "Iniwan"],
+      "example": "Inampon ng mag-asawa ang batang ulila."
+    },
+    {
+      "word": "Inang",
+      "pronunciation": "i-nang",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Tawag sa babaeng nagsilang o nag-aruga ng anak.",
+      "synonyms": ["Ina", "Nanay", "Magulang"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Mahal na mahal niya ang kaniyang inang nag-aruga sa kaniya."
+    },
+    {
+      "word": "Ingat",
+      "pronunciation": "i-ngat",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagiging maingat upang makaiwas sa panganib, pagkakamali, o pinsala.",
+      "synonyms": ["Pag-iingat", "Pagkamasinop", "Pagkamaalisto"],
+      "antonyms": ["Kapabayaan", "Kawalang-ingat"],
+      "example": "Laging pairalin ang ingat sa pagtawid."
+    },
+    {
+      "word": "Inip",
+      "pronunciation": "i-nip",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pakiramdam ng pagkabagot dahil sa paghihintay o kawalan ng ginagawa.",
+      "synonyms": ["Pagkabagot", "Pagkasawa", "Pagkayamot"],
+      "antonyms": ["Kasabikan", "Pagkatuwa"],
+      "example": "Dahil sa inip, nagbasa siya ng aklat."
+    },
+    {
+      "word": "Inog",
+      "pronunciation": "i-nog",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pag-ikot o paggalaw paikot ng isang bagay.",
+      "synonyms": ["Ikot", "Pag-ikot", "Pag-ikot-ikot"],
+      "antonyms": ["Pagtigil", "Kawalang-galaw"],
+      "example": "Mabilis ang inog ng gulong."
+    },
+    {
+      "word": "Insulto",
+      "pronunciation": "in-sul-to",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Salita o kilos na nakasasakit at nagpapababa sa dangal ng isang tao.",
+      "synonyms": ["Lait", "Pang-iinsulto", "Panghahamak"],
+      "antonyms": ["Papuri", "Pagpupuri"],
+      "example": "Hindi nararapat ang insulto sa sinumang tao."
+    },
+    {
+      "word": "Intindi",
+      "pronunciation": "in-tin-di",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pag-unawa o pagkakaunawa sa isang bagay.",
+      "synonyms": ["Unawa", "Pagkaunawa", "Pag-intindi"],
+      "antonyms": ["Pagkalito", "Di-pagkaunawa"],
+      "example": "Malalim ang kaniyang intindi sa aralin."
+    },
+    {
+      "word": "Irog",
+      "pronunciation": "i-rog",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Taong minamahal o iniibig; karaniwang ginagamit sa panitikan.",
+      "synonyms": ["Minamahal", "Sinta", "Giliw"],
+      "antonyms": ["Kaaway", "Kinamumuhian"],
+      "example": "Tinawag niya ang kaniyang minamahal na irog."
+    },
+    {
+      "word": "Isa",
+      "pronunciation": "i-sa",
+      "part_of_speech": "Pangbilang",
+      "meaning": "Bilang na kumakatawan sa iisang tao o bagay.",
+      "synonyms": ["Iisa", "Nag-iisa"],
+      "antonyms": ["Marami", "Maramihan"],
+      "example": "Isa lamang ang natitirang aklat."
+    },
+    {
+      "word": "Isagasa",
+      "pronunciation": "i-sa-ga-sa",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Itulak o iharap nang marahas sa isang bagay; maaari ring mangahulugang isagawa nang hindi isinasaalang-alang ang maaaring maging epekto.",
+      "synonyms": ["Ibangga", "Iharap", "Itulak"],
+      "antonyms": ["Iwasan", "Ilayo"],
+      "example": "Huwag isagasa ang sariling pasiya nang hindi nakikinig sa iba."
+    },
+    {
+      "word": "Isalin",
+      "pronunciation": "i-sa-lin",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Ilipat ang kahulugan ng salita o teksto mula sa isang wika patungo sa iba.",
+      "synonyms": ["Itranslate", "Ihayag sa ibang wika", "Ilipat ang kahulugan"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Isalin sa Filipino ang pangungusap na nasa Ingles."
+    },
+    {
+      "word": "Isilid",
+      "pronunciation": "i-si-lid",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Ilagay ang isang bagay sa loob ng sisidlan o lalagyan.",
+      "synonyms": ["Ilagay", "Ipasok", "Ibaon"],
+      "antonyms": ["Ilabas", "Hanguin"],
+      "example": "Isilid mo ang mga dokumento sa sobre."
+    },
+    {
+      "word": "Isip",
+      "pronunciation": "i-sip",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kakayahan ng tao na mag-isip, umunawa, magpasya, at bumuo ng mga ideya.",
+      "synonyms": ["Diwa", "Kaisipan", "Pag-iisip"],
+      "antonyms": ["Kawalan ng malay"],
+      "example": "Gamitin ang isip bago gumawa ng pasiya."
+    },
+    {
+      "word": "Isiwalat",
+      "pronunciation": "i-si-wa-lat",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Ihayag o ilantad ang isang bagay na dating inililihim.",
+      "synonyms": ["Ihayag", "Ilantad", "Ibulgar"],
+      "antonyms": ["Ikubli", "Ilihim"],
+      "example": "Isiwalat niya ang katotohanan sa harap ng lahat."
+    },
+    {
+      "word": "Isla",
+      "pronunciation": "is-la",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Lupang napalilibutan ng tubig sa lahat ng panig.",
+      "synonyms": ["Pulo"],
+      "antonyms": ["Kalupaang kontinental"],
+      "example": "Maraming isla ang bumubuo sa Pilipinas."
+    },
+    {
+      "word": "Ispiritu",
+      "pronunciation": "is-pi-ri-tu",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Di-nakikitang nilalang o diwa na pinaniniwalaang hiwalay sa pisikal na katawan.",
+      "synonyms": ["Espiritu", "Diwa"],
+      "antonyms": ["Katawang pisikal"],
+      "example": "Tinalakay nila ang konsepto ng ispiritu sa kanilang aralin."
+    },
+    {
+      "word": "Istilo",
+      "pronunciation": "is-ti-lo",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Natatanging paraan ng paggawa, pagpapahayag, o pagpapakita ng isang bagay.",
+      "synonyms": ["Estilo", "Pamamaraan", "Paraan"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Natatangi ang istilo niya sa pagguhit."
+    },
+    {
+      "word": "Iwas",
+      "pronunciation": "i-was",
+      "part_of_speech": "Pangngalan / Pandiwa",
+      "meaning": "Paglayo o pag-iingat upang hindi masangkot o maapektuhan ng isang bagay.",
+      "synonyms": ["Paglayo", "Pag-iwas", "Paglikas"],
+      "antonyms": ["Paglapit", "Pagsuong"],
+      "example": "Iwas sa mga gawaing maaaring magdulot ng kapahamakan."
+    },
+    {
+      "word": "Iwasan",
+      "pronunciation": "i-wa-san",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Lumayo o huwag makisangkot sa isang tao, bagay, o pangyayari.",
+      "synonyms": ["Layuan", "Takasan", "Pagsikapang hindi masangkot"],
+      "antonyms": ["Harapin", "Lapitan"],
+      "example": "Iwasan ang pagpapaliban ng mahahalagang gawain."
+    }
+  ]
+}
+
+
+

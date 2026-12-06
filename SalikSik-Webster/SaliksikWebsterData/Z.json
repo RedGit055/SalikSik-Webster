@@ -1,0 +1,78 @@
+
+{
+  "letter": "Z",
+  "words": [
+    {
+      "word": "zi",
+      "pronunciation": "zi",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Ikadalawampu't walong titik ng alpabetong Filipino.",
+      "synonyms": "Z, zeta",
+      "antonyms": "Walang kasalungat",
+      "example": "Ang zi ang huling titik sa alpabetong Filipino."
+    },
+    {
+      "word": "zigzag",
+      "pronunciation": "zig-zag",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Hugis o landas na salit-salit ang liko sa magkasalungat na direksiyon.",
+      "synonyms": "Paliku-likong landas",
+      "antonyms": "Tuwid",
+      "example": "Zigzag ang daan paakyat sa bundok."
+    },
+    {
+      "word": "zodyak",
+      "pronunciation": "zod-yak",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pangkat ng labindalawang sagisag na ginagamit sa astrolohiya.",
+      "synonyms": "Tanda ng zodyak",
+      "antonyms": "Walang kasalungat",
+      "example": "Interesado siyang malaman ang kaniyang tanda sa zodyak."
+    },
+    {
+      "word": "zoologo",
+      "pronunciation": "zo-o-lo-go",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Dalubhasa sa pag-aaral ng mga hayop.",
+      "synonyms": "Dalubhasa sa hayop",
+      "antonyms": "Walang kasalungat",
+      "example": "Pinag-aaralan ng zoologo ang iba't ibang uri ng hayop."
+    },
+    {
+      "word": "zoolohiya",
+      "pronunciation": "zo-o-lo-hi-ya",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Sangay ng agham na tumatalakay sa mga hayop, kanilang katangian, estruktura at pamumuhay.",
+      "synonyms": "Agham ng mga hayop",
+      "antonyms": "Walang kasalungat",
+      "example": "Bahagi ng zoolohiya ang pag-aaral sa mga mammal."
+    },
+    {
+      "word": "zumigzag",
+      "pronunciation": "zu-mig-zag",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Kumilos o dumaan sa landas na may salit-salitang liko.",
+      "synonyms": "Gumalaw nang paliku-liko",
+      "antonyms": "Dumiretso",
+      "example": "Zumigzag ang motorsiklo sa makitid na daan."
+    },
+    {
+      "word": "zero",
+      "pronunciation": "zi-ro",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Bilang na walang halaga o katumbas na dami.",
+      "synonyms": "Sero, wala",
+      "antonyms": "Hindi-sero",
+      "example": "Zero ang natirang puntos sa kaniyang talaan."
+    },
+    {
+      "word": "zipper",
+      "pronunciation": "zi-per",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pangsara ng damit, bag o iba pang gamit na binubuksan at isinasara sa pamamagitan ng magkakabit na ngipin.",
+      "synonyms": "Pangsara",
+      "antonyms": "Walang kasalungat",
+      "example": "Nasira ang zipper ng kaniyang bag."
+    }
+  ]
+}

@@ -1,0 +1,500 @@
+{
+  "letter": "R",
+  "words": [
+    {
+      "word": "Ragasa",
+      "pronunciation": "ra-ga-sa",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Malakas at mabilis na pag-agos o pagdaloy.",
+      "synonyms": ["Agos", "Daluyong"],
+      "antonyms": ["Paghupa", "Paghinahon"],
+      "example": "Ragasa ng tubig ang bumuhos mula sa bundok."
+    },
+    {
+      "word": "Ramdam",
+      "pronunciation": "ram-dam",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Nararamdaman o napapansin sa damdamin o pandama.",
+      "synonyms": ["Dama", "Nadarama"],
+      "antonyms": ["Hindi dama", "Hindi pansin"],
+      "example": "Ramdam ko ang kaniyang pag-aalala."
+    },
+    {
+      "word": "Ramdamin",
+      "pronunciation": "ram-da-min",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Damhin o unawain sa pamamagitan ng damdamin.",
+      "synonyms": ["Damhin", "Maramdaman"],
+      "antonyms": ["Balewalain"],
+      "example": "Ramdamin mo ang bawat salitang kaniyang sinabi."
+    },
+    {
+      "word": "Rambol",
+      "pronunciation": "ram-bol",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Magulong away o kaguluhan.",
+      "synonyms": ["Gulo", "Kaguluhan"],
+      "antonyms": ["Kaayusan", "Kapayapaan"],
+      "example": "Nagsimula ang rambol sa gitna ng palengke."
+    },
+    {
+      "word": "Rambulan",
+      "pronunciation": "ram-bu-lan",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pangyayari kung saan nag-aaway o nagsusuntukan ang mga tao.",
+      "synonyms": ["Awayan", "Suntukan"],
+      "antonyms": ["Pagkakasundo", "Kapayapaan"],
+      "example": "Agad na pinigil ng mga guwardiya ang rambulan."
+    },
+    {
+      "word": "Rangya",
+      "pronunciation": "rang-ya",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Karangyaan o kalagayang marangya at marangalan.",
+      "synonyms": ["Karangyaan", "Luho"],
+      "antonyms": ["Payak na pamumuhay", "Kahirapan"],
+      "example": "Hindi niya hinahangad ang rangya sa buhay."
+    },
+    {
+      "word": "Rimarim",
+      "pronunciation": "ri-ma-rim",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Matinding pagkasuklam o pagkamuhi sa isang bagay.",
+      "synonyms": ["Suklam", "Pandidiri"],
+      "antonyms": ["Paghanga", "Pagkagiliw"],
+      "example": "Rimarim ang kaniyang nadama sa maruming paligid."
+    },
+    {
+      "word": "Riwasa",
+      "pronunciation": "ri-wa-sa",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Mayaman, masagana, o sagana sa kabuhayan.",
+      "synonyms": ["Mayaman", "Maunlad", "Masagana"],
+      "antonyms": ["Mahirap", "Salat"],
+      "example": "Riwasa ang kanilang pamumuhay noon."
+    },
+    {
+      "word": "Rurok",
+      "pronunciation": "ru-rok",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pinakamataas na bahagi o pinakamataas na antas ng isang bagay.",
+      "synonyms": ["Tuktok", "Tuktukan", "Kasukdulan"],
+      "antonyms": ["Ilalim", "Pinakababa"],
+      "example": "Narating niya ang rurok ng kaniyang tagumpay."
+    },
+    {
+      "word": "Rito",
+      "pronunciation": "ri-to",
+      "part_of_speech": "Pang-abay",
+      "meaning": "Tumutukoy sa lugar na malapit sa nagsasalita.",
+      "synonyms": ["Dito"],
+      "antonyms": ["Doon"],
+      "example": "Rito tayo maghintay."
+    },
+    {
+      "word": "Riyan",
+      "pronunciation": "ri-yan",
+      "part_of_speech": "Pang-abay",
+      "meaning": "Tumutukoy sa lugar na malapit sa kausap.",
+      "synonyms": ["Diyan"],
+      "antonyms": ["Rito"],
+      "example": "Ilagay mo riyan ang iyong bag."
+    },
+    {
+      "word": "Roon",
+      "pronunciation": "ro-on",
+      "part_of_speech": "Pang-abay",
+      "meaning": "Tumutukoy sa lugar na malayo sa nagsasalita at kausap.",
+      "synonyms": ["Doon"],
+      "antonyms": ["Rito"],
+      "example": "Roon kami naglaro kahapon."
+    },
+    {
+      "word": "Raw",
+      "pronunciation": "raw",
+      "part_of_speech": "Pang-abay",
+      "meaning": "Salitang nagpapahiwatig na ang impormasyon ay iniulat o sinabi ng iba.",
+      "synonyms": ["Ayon daw", "Sabi nila"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Uulan raw mamayang gabi."
+    },
+    {
+      "word": "Rin",
+      "pronunciation": "rin",
+      "part_of_speech": "Pang-abay",
+      "meaning": "Salitang nagpapahiwatig ng pagdaragdag o pagsasama.",
+      "synonyms": ["Din", "Gayundin"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Nais ko rin siyang makilala."
+    },
+    {
+      "word": "Radyo",
+      "pronunciation": "rad-yo",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kagamitang tumatanggap o nagpapalabas ng mga programang tunog.",
+      "synonyms": ["Walang eksaktong kasingkahulugan"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Nakikinig si Tatay sa radyo."
+    },
+    {
+      "word": "Radikal",
+      "pronunciation": "ra-di-kal",
+      "part_of_speech": "Pang-uri",
+      "meaning": "May malalim o malawakang pagbabago sa pananaw o pamamaraan.",
+      "synonyms": ["Malawakan", "Pangunahing pagbabago"],
+      "antonyms": ["Katamtaman", "Konserbatibo"],
+      "example": "Radikal ang pagbabagong iminungkahi niya."
+    },
+    {
+      "word": "Ranggo",
+      "pronunciation": "rang-go",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Antas o posisyon ng isang tao sa isang pangkat o organisasyon.",
+      "synonyms": ["Antas", "Katayuan", "Posisyon"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Tumaas ang kaniyang ranggo sa organisasyon."
+    },
+    {
+      "word": "Rason",
+      "pronunciation": "ra-son",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Dahilan o paliwanag sa isang pangyayari o kilos.",
+      "synonyms": ["Dahilan", "Katwiran"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Ipaliwanag mo ang iyong rason."
+    },
+    {
+      "word": "Rasyonal",
+      "pronunciation": "ra-syo-nal",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Nakabatay sa lohika at makatuwirang pag-iisip.",
+      "synonyms": ["Makatwiran", "Lohikal"],
+      "antonyms": ["Di-makatwiran", "Di-lohikal"],
+      "example": "Rasyonal ang kaniyang naging pasiya."
+    },
+    {
+      "word": "Rasyon",
+      "pronunciation": "ra-syon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Takdang bahagi o dami ng pagkaing o suplay na inilaan sa isang tao.",
+      "synonyms": ["Takdang bahagi", "Alokasyon"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Namahagi sila ng rasyon sa mga nasalanta."
+    },
+    {
+      "word": "Rehas",
+      "pronunciation": "re-has",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Bakod o harang na yari sa magkakabit na bakal.",
+      "synonyms": ["Bakal na harang", "Sala-sala"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "May matibay na rehas ang bintana."
+    },
+    {
+      "word": "Reyna",
+      "pronunciation": "rey-na",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Babaeng namumuno sa isang kaharian o asawa ng isang hari.",
+      "synonyms": ["Reyna ng kaharian"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Mabait ang reyna sa kaniyang nasasakupan."
+    },
+    {
+      "word": "Reklamo",
+      "pronunciation": "rek-la-mo",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pahayag ng hindi pagsang-ayon o kawalang-kasiyahan.",
+      "synonyms": ["Daing", "Sumbong"],
+      "antonyms": ["Papuri", "Pagsang-ayon"],
+      "example": "Naghain siya ng reklamo laban sa serbisyo."
+    },
+    {
+      "word": "Reklamasyon",
+      "pronunciation": "rek-la-ma-syon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pormal na paghahain ng reklamo o paghingi ng kabayaran.",
+      "synonyms": ["Paghahabol", "Pormal na reklamo"],
+      "antonyms": ["Pagsang-ayon"],
+      "example": "Naghain siya ng reklamasyon tungkol sa kaniyang bayarin."
+    },
+    {
+      "word": "Rekord",
+      "pronunciation": "rek-ord",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Naitalang impormasyon o pinakamataas na naabot sa isang gawain.",
+      "synonyms": ["Tala", "Talaan"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Nagtala siya ng bagong rekord sa paligsahan."
+    },
+    {
+      "word": "Rekomenda",
+      "pronunciation": "re-ko-men-da",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Magmungkahi o magbigay ng payo tungkol sa isang bagay.",
+      "synonyms": ["Mungkahi", "Iminungkahi"],
+      "antonyms": ["Tutulan", "Salungatin"],
+      "example": "Irekomenda ko ang aklat na ito."
+    },
+    {
+      "word": "Rekomendasyon",
+      "pronunciation": "re-ko-men-da-syon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Mungkahi o payong ibinibigay para sa isang tao o bagay.",
+      "synonyms": ["Mungkahi", "Payo"],
+      "antonyms": ["Pagtutol"],
+      "example": "Tinanggap niya ang rekomendasyon ng guro."
+    },
+    {
+      "word": "Rekisit(o)",
+      "pronunciation": "re-ki-si-to",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kailangang kondisyon o bagay upang maisagawa ang isang gawain.",
+      "synonyms": ["Pangangailangan", "Kailangan"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Kumpletuhin muna ang mga rekisito sa pagpapatala."
+    },
+    {
+      "word": "Rehiyon",
+      "pronunciation": "re-hi-yon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Malawak na bahagi ng isang bansa na binubuo ng ilang lalawigan o lugar.",
+      "synonyms": ["Pook", "Dako"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Nakatira ang kaniyang pamilya sa ibang rehiyon."
+    },
+    {
+      "word": "Rehistro",
+      "pronunciation": "re-his-tro",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Opisyal na talaan ng mga pangalan o impormasyon.",
+      "synonyms": ["Talaan", "Registro"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Nasa rehistro ang pangalan ng mga mag-aaral."
+    },
+    {
+      "word": "Rehistrasyon",
+      "pronunciation": "re-his-tra-syon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Proseso ng opisyal na pagtatala o pagpaparehistro.",
+      "synonyms": ["Pagpapatala", "Pagpaparehistro"],
+      "antonyms": ["Pagkansela"],
+      "example": "Maaga kaming pumila para sa rehistrasyon."
+    },
+    {
+      "word": "Relasyon",
+      "pronunciation": "re-la-syon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Ugnayan o koneksiyon ng dalawang tao o bagay.",
+      "synonyms": ["Ugnayan", "Kaugnayan"],
+      "antonyms": ["Pagkakahiwalay", "Pagkakawatak"],
+      "example": "Mahalaga ang magandang relasyon sa pamilya."
+    },
+    {
+      "word": "Relihiyon",
+      "pronunciation": "re-li-hi-yon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Paniniwala at pagsamba na may kaugnayan sa Diyos o mga espirituwal na bagay.",
+      "synonyms": ["Pananampalataya", "Paniniwalang panrelihiyon"],
+      "antonyms": ["Walang eksaktong kasalungat"],
+      "example": "Iginagalang niya ang relihiyon ng iba."
+    },
+    {
+      "word": "Relihiyoso",
+      "pronunciation": "re-li-hi-yo-so",
+      "part_of_speech": "Pang-uri",
+      "meaning": "May matibay na paniniwala at pagsunod sa isang relihiyon.",
+      "synonyms": ["Maka-Diyos", "Madasalin"],
+      "antonyms": ["Walang eksaktong kasalungat"],
+      "example": "Relihiyoso ang kaniyang pamilya."
+    },
+    {
+      "word": "Relos",
+      "pronunciation": "re-los",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kagamitang ginagamit upang malaman ang oras.",
+      "synonyms": ["Orasan", "Relo"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Tumingin siya sa kaniyang relos."
+    },
+    {
+      "word": "Remedyo",
+      "pronunciation": "re-med-yo",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Paraan o gamot na ginagamit upang malunasan ang isang problema o karamdaman.",
+      "synonyms": ["Lunas", "Panggamot"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Naghanap sila ng remedyo sa problema."
+    },
+    {
+      "word": "Renta",
+      "pronunciation": "ren-ta",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Halagang ibinabayad upang pansamantalang magamit ang isang ari-arian.",
+      "synonyms": ["Upa", "Bayad sa pag-upa"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Sa katapusan ng buwan ang bayad sa renta."
+    },
+    {
+      "word": "Reseta",
+      "pronunciation": "re-se-ta",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Nakasulat na tagubilin ng doktor tungkol sa gamot o gamutan.",
+      "synonyms": ["Reseta ng doktor", "Tagubilin sa gamot"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Sinunod niya ang reseta ng doktor."
+    },
+    {
+      "word": "Resibo",
+      "pronunciation": "re-si-bo",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Katibayan na may naganap na pagbabayad o transaksiyon.",
+      "synonyms": ["Katibayan ng bayad", "Kuwitansiya"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Itago mo ang resibo pagkatapos bumili."
+    },
+    {
+      "word": "Reserba",
+      "pronunciation": "re-ser-ba",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Nakatabing suplay o taong maaaring gamitin kapag kinakailangan.",
+      "synonyms": ["Imbak", "Nakatabi"],
+      "antonyms": ["Naubos", "Ginamit"],
+      "example": "May reserba pa silang pagkain."
+    },
+    {
+      "word": "Respeto",
+      "pronunciation": "res-pe-to",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagkilala at pagpapahalaga sa dignidad o karapatan ng iba.",
+      "synonyms": ["Paggalang", "Pagpapahalaga"],
+      "antonyms": ["Kawalang-galang", "Paghamak"],
+      "example": "Ipakita ang respeto sa bawat isa."
+    },
+    {
+      "word": "Responsable",
+      "pronunciation": "res-pon-sa-ble",
+      "part_of_speech": "Pang-uri",
+      "meaning": "May pananagutan at maaasahan sa pagtupad ng tungkulin.",
+      "synonyms": ["Maaasahan", "Mapanagutan"],
+      "antonyms": ["Iresponsable", "Pabaya"],
+      "example": "Responsable siya sa kaniyang mga gawain."
+    },
+    {
+      "word": "Responsibilidad",
+      "pronunciation": "res-pon-sa-bi-li-dad",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Tungkulin o pananagutang dapat gampanan.",
+      "synonyms": ["Pananagutan", "Tungkulin"],
+      "antonyms": ["Kawalan ng pananagutan"],
+      "example": "Bahagi ng responsibilidad niya ang pag-aalaga sa kapatid."
+    },
+    {
+      "word": "Resulta",
+      "pronunciation": "re-sul-ta",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kinalabasan o bunga ng isang kilos o pangyayari.",
+      "synonyms": ["Bunga", "Kinalabasan"],
+      "antonyms": ["Sanhi", "Dahilan"],
+      "example": "Masaya siya sa resulta ng pagsusulit."
+    },
+    {
+      "word": "Retaso",
+      "pronunciation": "re-ta-so",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Natirang maliit na piraso ng tela matapos itong gupitin.",
+      "synonyms": ["Tirang tela", "Piraso ng tela"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Ginamit niya ang retaso sa paggawa ng palamuti."
+    },
+    {
+      "word": "Retrato",
+      "pronunciation": "re-tra-to",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Larawan ng isang tao o bagay.",
+      "synonyms": ["Larawan", "Pinta"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Nakasabit sa dingding ang retrato ng pamilya."
+    },
+    {
+      "word": "Reporma",
+      "pronunciation": "re-por-ma",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagbabagong ginagawa upang mapabuti ang isang sistema o institusyon.",
+      "synonyms": ["Pagbabago", "Pagpapabuti"],
+      "antonyms": ["Pagpapanatili ng dating sistema"],
+      "example": "Ipinanukala nila ang reporma sa edukasyon."
+    },
+    {
+      "word": "Rebolusyon",
+      "pronunciation": "re-bo-lu-syon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Malawakang pagbabago sa pamahalaan, lipunan, o sistema.",
+      "synonyms": ["Pag-aalsa", "Pagbabagong panlipunan"],
+      "antonyms": ["Walang eksaktong kasalungat"],
+      "example": "Nagdulot ng malaking pagbabago ang rebolusyon."
+    },
+    {
+      "word": "Rebyu",
+      "pronunciation": "reb-yu",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagsusuri o pagbabalik-aral tungkol sa isang paksa o akda.",
+      "synonyms": ["Pagsusuri", "Balik-aral"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Nagbasa siya ng rebyu tungkol sa aklat."
+    },
+    {
+      "word": "Ritmo",
+      "pronunciation": "rit-mo",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Maayos na pagkakasunod-sunod ng mga tunog o galaw.",
+      "synonyms": ["Indayog", "Tugma ng tunog"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Sinundan niya ang ritmo ng musika."
+    },
+    {
+      "word": "Ritwal",
+      "pronunciation": "rit-wal",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Nakaugaliang seremonya o gawaing isinasagawa ayon sa tiyak na pamamaraan.",
+      "synonyms": ["Seremonya", "Seremonyaing gawain"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Bahagi ng kanilang kultura ang ritwal."
+    },
+    {
+      "word": "Rosas",
+      "pronunciation": "ro-sas",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Uri ng halamang namumulaklak na kilala sa bango at ganda nito.",
+      "synonyms": ["Bulaklak na rosas"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Binigyan niya ng rosas ang kaniyang ina."
+    },
+    {
+      "word": "Rosaryo",
+      "pronunciation": "ro-sar-yo",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kagamitang panrelihiyon na ginagamit sa pagdarasal.",
+      "synonyms": ["Kuwintas-pananalangin"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Hawak niya ang rosaryo habang nagdarasal."
+    },
+    {
+      "word": "Roly(o)",
+      "pronunciation": "rol-yo",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Bagay na nakabilot o nakapulupot sa hugis na silindro.",
+      "synonyms": ["Balumbon", "Bilog na balot"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Bumili siya ng rolyo ng papel."
+    },
+    {
+      "word": "Rotasyon",
+      "pronunciation": "ro-ta-syon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pag-ikot sa isang sentro o pagpapalitan ayon sa takdang pagkakasunod-sunod.",
+      "synonyms": ["Pag-ikot", "Pagpapalitan"],
+      "antonyms": ["Pagtigil"],
+      "example": "May rotasyon ang mga tauhan sa kanilang iskedyul."
+    }
+  ]
+}

@@ -1,0 +1,187 @@
+
+{
+  "letter": "L",
+  "words": [
+    {
+      "word": "Lagaslas",
+      "pronunciation": "lag-as-las",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Tunog ng tubig na umaagos o bumabagsak nang tuluy-tuloy.",
+      "synonyms": ["Daloy", "Agos"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Nakaaaliw pakinggan ang lagaslas ng batis."
+    },
+    {
+      "word": "Lagim",
+      "pronunciation": "la-gim",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Matinding takot o pangamba.",
+      "synonyms": ["Sindak", "Hilakbot", "Kakilabutan"],
+      "antonyms": ["Kapanatagan", "Kapanatagan ng loob"],
+      "example": "Naghatid ng lagim ang kuwento sa mga nakikinig."
+    },
+    {
+      "word": "Laho",
+      "pronunciation": "la-ho",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagkawala o pagkapawi ng isang bagay.",
+      "synonyms": ["Paglaho", "Pagkawala", "Pagkapawi"],
+      "antonyms": ["Paglitaw", "Pagkakaroon"],
+      "example": "Hindi niya namalayan ang laho ng dating alaala."
+    },
+    {
+      "word": "Lambong",
+      "pronunciation": "lam-bong",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Manipis na telang pantakip sa mukha o ulo; maaari ring tumukoy sa anumang bagay na nagkukubli.",
+      "synonyms": ["Tabing", "Pantakip", "Belo"],
+      "antonyms": ["Pagkakabunyag", "Pagkakalantad"],
+      "example": "Tila lambong ang hamog na bumalot sa kabundukan."
+    },
+    {
+      "word": "Lambing",
+      "pronunciation": "lam-bing",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Malumanay na pagpapakita ng pagmamahal o paglalambing.",
+      "synonyms": ["Paglalambing", "Kagiliwan", "Pagmamahal"],
+      "antonyms": ["Karahasan", "Kalamigan ng pakikitungo"],
+      "example": "Natutunaw ang kaniyang pagod sa lambing ng ina."
+    },
+    {
+      "word": "Lantad",
+      "pronunciation": "lan-tad",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Hayag, nakikita, o hindi nakatago.",
+      "synonyms": ["Hayag", "Bukas", "Nakikita"],
+      "antonyms": ["Tago", "Lihim", "Nakukubli"],
+      "example": "Lantad sa lahat ang kaniyang tunay na hangarin."
+    },
+    {
+      "word": "Lansag",
+      "pronunciation": "lan-sag",
+      "part_of_speech": "Pang-uri / Pandiwa",
+      "meaning": "Wasak o pinaghiwa-hiwalay; maaari ring tumukoy sa pagbubuwag ng isang estruktura.",
+      "synonyms": ["Wasak", "Giba", "Buwag"],
+      "antonyms": ["Buo", "Matatag", "Nakatayo"],
+      "example": "Lansag na ang lumang estrukturang itinayo noon."
+    },
+    {
+      "word": "Lasap",
+      "pronunciation": "la-sap",
+      "part_of_speech": "Pangngalan / Pandiwa",
+      "meaning": "Dama o karanasang natatamo, lalo na sa panlasa.",
+      "synonyms": ["Lasa", "Tikim", "Danas"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Lasap niya ang tamis ng tagumpay matapos ang pagsisikap."
+    },
+    {
+      "word": "Layag",
+      "pronunciation": "la-yag",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Malapad na telang ginagamit upang saluhin ang hangin at itulak ang bangka.",
+      "synonyms": ["Layag ng bangka", "Lona"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Humampas ang hangin sa layag ng bangka."
+    },
+    {
+      "word": "Lihim",
+      "pronunciation": "li-him",
+      "part_of_speech": "Pangngalan / Pang-uri",
+      "meaning": "Bagay o impormasyong hindi ipinapaalam sa iba.",
+      "synonyms": ["Sikreto", "Tago", "Kubli"],
+      "antonyms": ["Hayag", "Lantad", "Bukas"],
+      "example": "Ipinagkatiwala niya sa kaibigan ang kaniyang lihim."
+    },
+    {
+      "word": "Ligalig",
+      "pronunciation": "li-ga-lig",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagkabalisa o kawalan ng kapanatagan.",
+      "synonyms": ["Balisa", "Pagkabalisa", "Pag-aalala"],
+      "antonyms": ["Kapanatagan", "Kapayapaan"],
+      "example": "Nawala ang kaniyang ligalig nang malaman ang katotohanan."
+    },
+    {
+      "word": "Likas",
+      "pronunciation": "li-kas",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Orihinal na taglay o nagmumula sa kalikasan.",
+      "synonyms": ["Natural", "Dati nang taglay", "Katutubo"],
+      "antonyms": ["Artipisyal", "Gawa-gawa"],
+      "example": "Likas sa kaniya ang pagiging matulungin."
+    },
+    {
+      "word": "Linang",
+      "pronunciation": "li-nang",
+      "part_of_speech": "Pandiwa / Pangngalan",
+      "meaning": "Pagpapaunlad o pagpapahusay ng kakayahan at katangian.",
+      "synonyms": ["Paunlarin", "Husayin", "Pagyamanin"],
+      "antonyms": ["Pabayaan", "Pigilin ang pag-unlad"],
+      "example": "Linangin natin ang ating mga kakayahan."
+    },
+    {
+      "word": "Lirip",
+      "pronunciation": "li-rip",
+      "part_of_speech": "Pangngalan / Pandiwa",
+      "meaning": "Malalim na pag-unawa o pagkilala sa isang bagay.",
+      "synonyms": ["Unawa", "Batid", "Pagkilala"],
+      "antonyms": ["Kamangmangan", "Kawalang-unawa"],
+      "example": "Kailangan ang lirip sa tunay na kahulugan ng kaniyang sinabi."
+    },
+    {
+      "word": "Liyab",
+      "pronunciation": "li-yab",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Matindi at nag-aapoy na apoy; maaari ring sumagisag sa matinding damdamin.",
+      "synonyms": ["Alab", "Siklab", "Apoy"],
+      "antonyms": ["Pawi", "Luksa ng apoy"],
+      "example": "Hindi napawi ang liyab ng kaniyang pangarap."
+    },
+    {
+      "word": "Lukob",
+      "pronunciation": "lu-kob",
+      "part_of_speech": "Pangngalan / Pandiwa",
+      "meaning": "Pagkukubli o pagtakip sa isang bagay.",
+      "synonyms": ["Kubli", "Takip", "Balot"],
+      "antonyms": ["Paglalantad", "Pagbubunyag"],
+      "example": "Nasa ilalim ng lukob ng mga puno ang munting bahay."
+    },
+    {
+      "word": "Lumbay",
+      "pronunciation": "lum-bay",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Malalim na kalungkutan o pangungulila.",
+      "synonyms": ["Pangungulila", "Pighati", "Dalamhati"],
+      "antonyms": ["Galak", "Tuwa", "Kasiyahan"],
+      "example": "Nabakas sa kaniyang mukha ang lumbay."
+    },
+    {
+      "word": "Lunas",
+      "pronunciation": "lu-nas",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Paraan o bagay na nakapagpapagaling o nakalulutas ng suliranin.",
+      "synonyms": ["Gamot", "Panggamot", "Solusyon"],
+      "antonyms": ["Sanhi ng karamdaman", "Pagpapalala"],
+      "example": "Pananaliksik ang naging lunas sa kanilang suliranin."
+    },
+    {
+      "word": "Luwalhati",
+      "pronunciation": "lu-wal-ha-ti",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Dakilang karangalan, kaluwalhatian, o matinding kagalakan.",
+      "synonyms": ["Karangalan", "Kaluwalhatian", "Kadakilaan"],
+      "antonyms": ["Kahihiyan", "Kapintasan"],
+      "example": "Itinuturing niyang luwalhati ang makapaglingkod sa bayan."
+    },
+    {
+      "word": "Luningning",
+      "pronunciation": "lu-ning-ning",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kislap o ningning na nagbibigay-liwanag at ganda.",
+      "synonyms": ["Ningning", "Kislap", "Kinang"],
+      "antonyms": ["Kadiliman", "Kawalan ng ningning"],
+      "example": "Kapansin-pansin ang luningning ng mga bituin."
+    }
+  ]
+}
+

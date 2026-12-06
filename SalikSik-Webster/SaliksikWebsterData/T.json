@@ -1,0 +1,924 @@
+{
+  "letter": "T",
+  "words": [
+  {
+    "word": "Tadhana",
+    "pronunciation": "ta-DHA-na",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Kapalaran o mga pangyayaring tila nakatakda nang mangyari.",
+    "synonyms": ["Kapalaran", "Palad"],
+    "antonyms": ["Walang tiyak na katumbas"],
+    "example": "Tinanggap niya ang kaniyang tadhana."
+  },
+  {
+    "word": "Taghoy",
+    "pronunciation": "TAG-hoy",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Malungkot na daing o malakas na pagpapahayag ng dalamhati.",
+    "synonyms": ["Daing", "Panaghoy", "Hinagpis"],
+    "antonyms": ["Tuwa", "Saya"],
+    "example": "Narinig ang taghoy ng babaeng nagdadalamhati."
+  },
+  {
+    "word": "Taglay",
+    "pronunciation": "TAG-lay",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Mayroon o nagtataglay ng isang katangian o bagay.",
+    "synonyms": ["Angkin", "Dala", "Mayroon"],
+    "antonyms": ["Salat", "Wala"],
+    "example": "Taglay niya ang talinong hinahangaan ng marami."
+  },
+  {
+    "word": "Talinghaga",
+    "pronunciation": "ta-ling-HA-ga",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Pahayag na may nakatagong kahulugan at hindi dapat unawain nang literal.",
+    "synonyms": ["Pagwawangis", "Metapora", "Simbolismo"],
+    "antonyms": ["Tuwirang pahayag", "Literal na kahulugan"],
+    "example": "Gumamit ang makata ng talinghaga sa kaniyang tula."
+  },
+  {
+    "word": "Talulot",
+    "pronunciation": "ta-LU-lot",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Bahagi ng bulaklak na karaniwang makulay at nakapaligid sa gitna nito.",
+    "synonyms": ["Dahon ng bulaklak"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Nalagas ang talulot ng rosas."
+  },
+  {
+    "word": "Taling",
+    "pronunciation": "TA-ling",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Manipis na lubid o pisi na ginagamit sa pagtali.",
+    "synonyms": ["Pisi", "Lubid", "Sinulid"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Gumamit siya ng taling upang itali ang kahon."
+  },
+  {
+    "word": "Tampalasan",
+    "pronunciation": "tam-pa-LA-san",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Taong walang galang at gumagawa ng masama sa kapwa.",
+    "synonyms": ["Salbahe", "Walang-hiya", "Bastos"],
+    "antonyms": ["Magalang", "Mabuti"],
+    "example": "Hindi dapat tularan ang isang tampalasan."
+  },
+  {
+    "word": "Talinghaga",
+    "pronunciation": "ta-ling-HA-ga",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Masining na paraan ng pagpapahayag ng ideya gamit ang nakatagong kahulugan.",
+    "synonyms": ["Patalinghagang pahayag", "Pagwawangis"],
+    "antonyms": ["Payak na pahayag", "Tuwirang pananalita"],
+    "example": "May malalim na kahulugan ang talinghaga sa kaniyang akda."
+  },
+  {
+    "word": "Tampok",
+    "pronunciation": "TAM-pok",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Natatangi o higit na binibigyang-pansin.",
+    "synonyms": ["Bida", "Pangunahin", "Natatangi"],
+    "antonyms": ["Pangalawa", "Hindi napapansin"],
+    "example": "Siya ang tampok na panauhin sa programa."
+  },
+  {
+    "word": "Tamis",
+    "pronunciation": "TA-mis",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Lasa ng pagkaing may asukal o katangiang matamis.",
+    "synonyms": ["Tamis-lasa", "Pagkatamis"],
+    "antonyms": ["Asim", "Kapaitan"],
+    "example": "Ramdam ang tamis ng hinog na mangga."
+  },
+  {
+    "word": "Tanikala",
+    "pronunciation": "ta-ni-KA-la",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Kadena na binubuo ng magkakaugnay na metal na singsing.",
+    "synonyms": ["Kadena", "Kawing"],
+    "antonyms": ["Kalayaan"],
+    "example": "Inalis ng bilanggo ang tanikala sa kaniyang paa."
+  },
+  {
+    "word": "Tanglaw",
+    "pronunciation": "TANG-law",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Liwanag na nagsisilbing gabay o palatandaan.",
+    "synonyms": ["Ilaw", "Sulo", "Liwanag"],
+    "antonyms": ["Dilim", "Kadiliman"],
+    "example": "Ang kaniyang ina ang tanglaw ng kanilang tahanan."
+  },
+  {
+    "word": "Tangan",
+    "pronunciation": "TA-ngan",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Hawak o dala ang isang bagay.",
+    "synonyms": ["Hawak", "Bitbit", "Dala"],
+    "antonyms": ["Bitaw", "Bitiw"],
+    "example": "Tangan niya ang liham ng kaniyang ama."
+  },
+  {
+    "word": "Tanyag",
+    "pronunciation": "TAN-yag",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Kilala o bantog dahil sa kakayahan o nagawa.",
+    "synonyms": ["Bantog", "Kilalang-kilala", "Sikat"],
+    "antonyms": ["Di-kilala", "Hindi tanyag"],
+    "example": "Tanyag ang manunulat dahil sa kaniyang mga akda."
+  },
+  {
+    "word": "Tapat",
+    "pronunciation": "TA-pat",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Nagsasabi ng totoo at hindi nagtataksil sa tiwala.",
+    "synonyms": ["Matapat", "Mapagkakatiwalaan", "Totoo"],
+    "antonyms": ["Sinungaling", "Taksil"],
+    "example": "Tapat siya sa kaniyang mga kaibigan."
+  },
+  {
+    "word": "Taling",
+    "pronunciation": "TA-ling",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Pang-ugnay na ginagamit sa pagtali ng mga bagay.",
+    "synonyms": ["Pisi", "Tali"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Naputol ang taling ginamit sa sako."
+  },
+  {
+    "word": "Tampipi",
+    "pronunciation": "tam-PI-pi",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Lalagyang hinabi mula sa kawayan o iba pang materyales na ginagamit sa pag-iimbak ng gamit.",
+    "synonyms": ["Kaban", "Lalagyan"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Inilagay niya sa tampipi ang kaniyang mga damit."
+  },
+  {
+    "word": "Tibay",
+    "pronunciation": "TI-bay",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Kakayahang makatiis sa puwersa, hirap, o pagsubok.",
+    "synonyms": ["Lakas", "Tatagan", "Tatag"],
+    "antonyms": ["Hina", "Lambot"],
+    "example": "Sinubok ng bagyo ang tibay ng bahay."
+  },
+  {
+    "word": "Tinig",
+    "pronunciation": "TI-nig",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Tunog na nalilikha ng tao sa pagsasalita o pag-awit.",
+    "synonyms": ["Boses", "Himig"],
+    "antonyms": ["Katahimikan", "Kawalan ng tunog"],
+    "example": "Malinaw ang tinig ng mang-aawit."
+  },
+  {
+    "word": "Tila",
+    "pronunciation": "TI-la",
+    "part_of_speech": "Pang-abay",
+    "meaning": "Nagpapahayag ng paghahambing o impresyon na parang totoo.",
+    "synonyms": ["Parang", "Animo", "Waring"],
+    "antonyms": ["Tiyak", "Tunay"],
+    "example": "Tila masaya siya sa kaniyang bagong trabaho."
+  },
+  {
+    "word": "Timpi",
+    "pronunciation": "TIM-pi",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Pagpipigil sa sarili, lalo na sa damdamin o kilos.",
+    "synonyms": ["Pagtitimpi", "Pagpipigil", "Pagpapasensya"],
+    "antonyms": ["Pagwawala", "Pagpapadala sa galit"],
+    "example": "Nagtimpi siya kahit labis ang kaniyang galit."
+  },
+  {
+    "word": "Tuklas",
+    "pronunciation": "TUK-las",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Bagong kaalaman o bagay na natagpuan matapos magsiyasat.",
+    "synonyms": ["Pagkatuklas", "Natuklasan"],
+    "antonyms": ["Pagkakalimot", "Pagkawala"],
+    "example": "Mahalaga ang tuklas ng mga siyentipiko."
+  },
+  {
+    "word": "Tuklasin",
+    "pronunciation": "tuk-LA-sin",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Alamin o hanapin ang isang bagay na hindi pa nalalaman.",
+    "synonyms": ["Alamin", "Saliksikin", "Siyasatin"],
+    "antonyms": ["Balewalain", "Ipagwalang-bahala"],
+    "example": "Nais niyang tuklasin ang katotohanan."
+  },
+  {
+    "word": "Turing",
+    "pronunciation": "TU-ring",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Pagkilala o pagtingin sa isang tao o bagay.",
+    "synonyms": ["Pagtingin", "Pagkilala", "Paghahaka"],
+    "antonyms": ["Pagwawalang-bahala"],
+    "example": "Mataas ang turing niya sa kaniyang guro."
+  },
+  {
+    "word": "Turingin",
+    "pronunciation": "tu-RI-ngin",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Kilalanin o ituring ang isang tao o bagay sa isang paraan.",
+    "synonyms": ["Kilalanin", "Ituring"],
+    "antonyms": ["Balewalain"],
+    "example": "Turingin mo siyang kaibigan."
+  },
+  {
+    "word": "Tadhana",
+    "pronunciation": "ta-DHA-na",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Kapalarang hinaharap ng isang tao.",
+    "synonyms": ["Palad", "Kapalaran"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Hindi niya inakalang iyon ang kaniyang tadhana."
+  },
+  {
+    "word": "Tukod",
+    "pronunciation": "TU-kod",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Bagay na ginagamit na suporta upang hindi bumagsak ang isang bagay.",
+    "synonyms": ["Suporta", "Alalay", "Sandigan"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Gumamit siya ng tukod upang patibayin ang bakod."
+  },
+  {
+    "word": "Tuwid",
+    "pronunciation": "TU-wid",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Hindi baluktot o sumusunod sa wastong asal at prinsipyo.",
+    "synonyms": ["Diretso", "Matuwid", "Makatarungan"],
+    "antonyms": ["Baluktot", "Lihis"],
+    "example": "Pinili niya ang tuwid na landas."
+  },
+  {
+    "word": "Tumal",
+    "pronunciation": "TU-mal",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Mabagal o kakaunti ang kilos, benta, o pag-usad.",
+    "synonyms": ["Mabagal", "Mahina"],
+    "antonyms": ["Mabilis", "Masigla"],
+    "example": "Tumal ang bentahan sa palengke ngayong araw."
+  },
+  {
+    "word": "Tudla",
+    "pronunciation": "TUD-la",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Tumpak na puntirya o direksiyon ng isang bagay na ipinupukol.",
+    "synonyms": ["Puntirya", "Tama"],
+    "antonyms": ["Ligaw", "Maling tama"],
+    "example": "Nasa gitna ng tudla ang palaso."
+  },
+  {
+    "word": "Tibukin",
+    "pronunciation": "ti-BU-kin",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Paluin o hampasin nang paulit-ulit.",
+    "synonyms": ["Hampasin", "Paluin"],
+    "antonyms": ["Huwag galawin"],
+    "example": "Tibukin ang tambol upang marinig ang tunog nito."
+  },
+  {
+    "word": "Talinghaga",
+    "pronunciation": "ta-ling-HA-ga",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Pahayag na nagtataglay ng mas malalim na diwa.",
+    "synonyms": ["Simbolismo", "Pagwawangis"],
+    "antonyms": ["Payak na pahayag"],
+    "example": "Nagbigay ng talinghaga ang makata tungkol sa buhay."
+  },
+  {
+    "word": "Tilaok",
+    "pronunciation": "ti-LA-ok",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Malakas na tunog o pag-tilaok ng tandang.",
+    "synonyms": ["Huni", "Tawag ng tandang"],
+    "antonyms": ["Katahimikan"],
+    "example": "Nagising kami sa tilaok ng manok."
+  },
+  {
+    "word": "Tibay-loob",
+    "pronunciation": "TI-bay-LO-ob",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Lakas ng loob na harapin ang takot at pagsubok.",
+    "synonyms": ["Lakas ng loob", "Tapang", "Lakas ng diwa"],
+    "antonyms": ["Kaduwagan", "Takot"],
+    "example": "Kailangan niya ng tibay-loob upang magsimula muli."
+  },
+  {
+    "word": "Takas",
+    "pronunciation": "TA-kas",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Paglayo o pagtakas mula sa isang lugar o sitwasyon.",
+    "synonyms": ["Pagtakas", "Paglayas"],
+    "antonyms": ["Pananatili", "Pagharap"],
+    "example": "Nabigo ang kaniyang tangkang takas."
+  },
+  {
+    "word": "Tangkilik",
+    "pronunciation": "tang-KI-lik",
+    "part_of_speech": "Pangngalan / Pandiwa",
+    "meaning": "Suporta, pagtangkilik, o pagkiling sa isang tao o produkto.",
+    "synonyms": ["Suporta", "Pagtaguyod", "Pag-alalay"],
+    "antonyms": ["Pagtutol", "Pagsalungat"],
+    "example": "Tangkilik natin ang mga produktong sariling atin."
+  },
+  {
+    "word": "Tala",
+    "pronunciation": "TA-la",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Maliwanag na bagay sa kalangitan na nakikita sa gabi.",
+    "synonyms": ["Bituin", "Bituing-gabay"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Kumikinang ang tala sa madilim na langit."
+  },
+  {
+    "word": "Takas",
+    "pronunciation": "TA-kas",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Pag-iwas o paglisan upang makatakas sa panganib.",
+    "synonyms": ["Paglayas", "Pag-iwas"],
+    "antonyms": ["Pagharap", "Pananatili"],
+    "example": "Ang kaniyang takas ay naging matagumpay."
+  },
+  {
+    "word": "Tanganan",
+    "pronunciation": "ta-NGA-nan",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Hawakan o panghawakan ang isang bagay.",
+    "synonyms": ["Hawakan", "Kapitan"],
+    "antonyms": ["Bitawan", "Pakawalan"],
+    "example": "Tanganan mo nang mahigpit ang lubid."
+  },
+  {
+    "word": "Tanyag",
+    "pronunciation": "TAN-yag",
+    "part_of_speech": "Pang-uri",
+    "meaning": "May malawak na pagkakakilala o pagkilala ng madla.",
+    "synonyms": ["Sikat", "Bantog", "Kilalang-kilala"],
+    "antonyms": ["Di-kilala", "Di-bantog"],
+    "example": "Tanyag ang pook na iyon sa kasaysayan."
+  },
+  {
+    "word": "Tula",
+    "pronunciation": "TU-la",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Akdang pampanitikan na gumagamit ng masining at piling mga salita.",
+    "synonyms": ["Panulaan", "Akdang patula"],
+    "antonyms": ["Tuluyan"],
+    "example": "Sumulat siya ng tula para sa kaniyang ina."
+  },
+  {
+    "word": "Talinghaga",
+    "pronunciation": "ta-ling-HA-ga",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Masining na pagpapahayag na may ibang kahulugang nakapaloob.",
+    "synonyms": ["Pagwawangis", "Patalinghagang pananalita"],
+    "antonyms": ["Literal na pananalita"],
+    "example": "Ginamit niya ang talinghaga upang ilarawan ang pag-ibig."
+  },
+  {
+    "word": "Tindig",
+    "pronunciation": "TIN-dig",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Ayos o paraan ng pagtayo; maaari ring tumukoy sa paninindigan.",
+    "synonyms": ["Tayo", "Paninindigan", "Postura"],
+    "antonyms": ["Yuko", "Pag-urong"],
+    "example": "Matatag ang kaniyang tindig sa harap ng pagsubok."
+  },
+  {
+    "word": "Tikas",
+    "pronunciation": "TI-kas",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Kaaya-ayang tindig o anyo na nagpapakita ng kumpiyansa.",
+    "synonyms": ["Porma", "Tindig", "Ayos"],
+    "antonyms": ["Kuyom", "Kawalan ng kumpiyansa"],
+    "example": "Kapansin-pansin ang tikas ng sundalo."
+  },
+  {
+    "word": "Turing",
+    "pronunciation": "TU-ring",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Pagpapahalaga o pagtingin sa isang tao o bagay.",
+    "synonyms": ["Pagpapahalaga", "Pagkilala"],
+    "antonyms": ["Pagmamaliit", "Pagwawalang-bahala"],
+    "example": "Mahalaga ang turing niya sa pagkakaibigan."
+  },
+  {
+    "word": "Tumalima",
+    "pronunciation": "tu-ma-LI-ma",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Sumunod sa utos, tuntunin, o alituntunin.",
+    "synonyms": ["Sumunod", "Makiayon", "Sundin"],
+    "antonyms": ["Sumuway", "Lumabag"],
+    "example": "Tumalima ang mga mag-aaral sa mga alituntunin."
+  },
+  {
+    "word": "Tugon",
+    "pronunciation": "TU-gon",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Sagot o reaksiyon sa isang tanong, pahayag, o pangyayari.",
+    "synonyms": ["Sagot", "Pagtugon", "Reaksiyon"],
+    "antonyms": ["Kawalan ng tugon", "Pananahimik"],
+    "example": "Naghintay siya ng tugon mula sa kaniyang guro."
+  },
+  {
+    "word": "Tampisaw",
+    "pronunciation": "tam-PI-saw",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Maglaro o magpagalaw-galaw sa tubig.",
+    "synonyms": ["Maglaro sa tubig", "Magpaligo"],
+    "antonyms": ["Manatiling tuyo"],
+    "example": "Nagtampisaw ang mga bata sa mababaw na tubig."
+  },
+  {
+    "word": "Tanikala",
+    "pronunciation": "ta-ni-KA-la",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Kadenang sumasagisag din sa pagkakagapos o kawalan ng kalayaan.",
+    "synonyms": ["Kadena", "Gapos", "Kawing"],
+    "antonyms": ["Kalayaan", "Paglaya"],
+    "example": "Ninais niyang makawala sa tanikala ng pang-aapi."
+  },
+  {
+    "word": "Tangi",
+    "pronunciation": "TA-ngi",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Natatangi o naiiba sa karaniwan.",
+    "synonyms": ["Bukod-tangi", "Natatangi", "Bukod"],
+    "antonyms": ["Karaniwan", "Pangkaraniwan"],
+    "example": "Tangi ang kaniyang talento sa pagguhit."
+  },
+  {
+    "word": "Tanyag",
+    "pronunciation": "TAN-yag",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Kilala at hinahangaan ng maraming tao.",
+    "synonyms": ["Bantog", "Sikat"],
+    "antonyms": ["Di-kilala"],
+    "example": "Isa siyang tanyag na makata."
+  },
+  {
+    "word": "Tadhana",
+    "pronunciation": "ta-DHA-na",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Kapalaran o mga pangyayaring tila nakatakda nang mangyari.",
+    "synonyms": ["Kapalaran", "Palad"],
+    "antonyms": ["Walang tiyak na katumbas"],
+    "example": "Tinanggap niya ang kaniyang tadhana."
+  },
+  {
+    "word": "Taghoy",
+    "pronunciation": "TAG-hoy",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Malungkot na daing o malakas na pagpapahayag ng dalamhati.",
+    "synonyms": ["Daing", "Panaghoy", "Hinagpis"],
+    "antonyms": ["Tuwa", "Saya"],
+    "example": "Narinig ang taghoy ng babaeng nagdadalamhati."
+  },
+  {
+    "word": "Taglay",
+    "pronunciation": "TAG-lay",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Mayroon o nagtataglay ng isang katangian o bagay.",
+    "synonyms": ["Angkin", "Dala", "Mayroon"],
+    "antonyms": ["Salat", "Wala"],
+    "example": "Taglay niya ang talinong hinahangaan ng marami."
+  },
+  {
+    "word": "Talinghaga",
+    "pronunciation": "ta-ling-HA-ga",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Pahayag na may nakatagong kahulugan at hindi dapat unawain nang literal.",
+    "synonyms": ["Pagwawangis", "Metapora", "Simbolismo"],
+    "antonyms": ["Tuwirang pahayag", "Literal na kahulugan"],
+    "example": "Gumamit ang makata ng talinghaga sa kaniyang tula."
+  },
+  {
+    "word": "Talulot",
+    "pronunciation": "ta-LU-lot",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Bahagi ng bulaklak na karaniwang makulay at nakapaligid sa gitna nito.",
+    "synonyms": ["Dahon ng bulaklak"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Nalagas ang talulot ng rosas."
+  },
+  {
+    "word": "Taling",
+    "pronunciation": "TA-ling",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Manipis na lubid o pisi na ginagamit sa pagtali.",
+    "synonyms": ["Pisi", "Lubid", "Sinulid"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Gumamit siya ng taling upang itali ang kahon."
+  },
+  {
+    "word": "Tampalasan",
+    "pronunciation": "tam-pa-LA-san",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Taong walang galang at gumagawa ng masama sa kapwa.",
+    "synonyms": ["Salbahe", "Walang-hiya", "Bastos"],
+    "antonyms": ["Magalang", "Mabuti"],
+    "example": "Hindi dapat tularan ang isang tampalasan."
+  },
+  {
+    "word": "Talinghaga",
+    "pronunciation": "ta-ling-HA-ga",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Masining na paraan ng pagpapahayag ng ideya gamit ang nakatagong kahulugan.",
+    "synonyms": ["Patalinghagang pahayag", "Pagwawangis"],
+    "antonyms": ["Payak na pahayag", "Tuwirang pananalita"],
+    "example": "May malalim na kahulugan ang talinghaga sa kaniyang akda."
+  },
+  {
+    "word": "Tampok",
+    "pronunciation": "TAM-pok",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Natatangi o higit na binibigyang-pansin.",
+    "synonyms": ["Bida", "Pangunahin", "Natatangi"],
+    "antonyms": ["Pangalawa", "Hindi napapansin"],
+    "example": "Siya ang tampok na panauhin sa programa."
+  },
+  {
+    "word": "Tamis",
+    "pronunciation": "TA-mis",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Lasa ng pagkaing may asukal o katangiang matamis.",
+    "synonyms": ["Tamis-lasa", "Pagkatamis"],
+    "antonyms": ["Asim", "Kapaitan"],
+    "example": "Ramdam ang tamis ng hinog na mangga."
+  },
+  {
+    "word": "Tanikala",
+    "pronunciation": "ta-ni-KA-la",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Kadena na binubuo ng magkakaugnay na metal na singsing.",
+    "synonyms": ["Kadena", "Kawing"],
+    "antonyms": ["Kalayaan"],
+    "example": "Inalis ng bilanggo ang tanikala sa kaniyang paa."
+  },
+  {
+    "word": "Tanglaw",
+    "pronunciation": "TANG-law",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Liwanag na nagsisilbing gabay o palatandaan.",
+    "synonyms": ["Ilaw", "Sulo", "Liwanag"],
+    "antonyms": ["Dilim", "Kadiliman"],
+    "example": "Ang kaniyang ina ang tanglaw ng kanilang tahanan."
+  },
+  {
+    "word": "Tangan",
+    "pronunciation": "TA-ngan",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Hawak o dala ang isang bagay.",
+    "synonyms": ["Hawak", "Bitbit", "Dala"],
+    "antonyms": ["Bitaw", "Bitiw"],
+    "example": "Tangan niya ang liham ng kaniyang ama."
+  },
+  {
+    "word": "Tanyag",
+    "pronunciation": "TAN-yag",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Kilala o bantog dahil sa kakayahan o nagawa.",
+    "synonyms": ["Bantog", "Kilalang-kilala", "Sikat"],
+    "antonyms": ["Di-kilala", "Hindi tanyag"],
+    "example": "Tanyag ang manunulat dahil sa kaniyang mga akda."
+  },
+  {
+    "word": "Tapat",
+    "pronunciation": "TA-pat",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Nagsasabi ng totoo at hindi nagtataksil sa tiwala.",
+    "synonyms": ["Matapat", "Mapagkakatiwalaan", "Totoo"],
+    "antonyms": ["Sinungaling", "Taksil"],
+    "example": "Tapat siya sa kaniyang mga kaibigan."
+  },
+  {
+    "word": "Taling",
+    "pronunciation": "TA-ling",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Pang-ugnay na ginagamit sa pagtali ng mga bagay.",
+    "synonyms": ["Pisi", "Tali"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Naputol ang taling ginamit sa sako."
+  },
+  {
+    "word": "Tampipi",
+    "pronunciation": "tam-PI-pi",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Lalagyang hinabi mula sa kawayan o iba pang materyales na ginagamit sa pag-iimbak ng gamit.",
+    "synonyms": ["Kaban", "Lalagyan"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Inilagay niya sa tampipi ang kaniyang mga damit."
+  },
+  {
+    "word": "Tibay",
+    "pronunciation": "TI-bay",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Kakayahang makatiis sa puwersa, hirap, o pagsubok.",
+    "synonyms": ["Lakas", "Tatagan", "Tatag"],
+    "antonyms": ["Hina", "Lambot"],
+    "example": "Sinubok ng bagyo ang tibay ng bahay."
+  },
+  {
+    "word": "Tinig",
+    "pronunciation": "TI-nig",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Tunog na nalilikha ng tao sa pagsasalita o pag-awit.",
+    "synonyms": ["Boses", "Himig"],
+    "antonyms": ["Katahimikan", "Kawalan ng tunog"],
+    "example": "Malinaw ang tinig ng mang-aawit."
+  },
+  {
+    "word": "Tila",
+    "pronunciation": "TI-la",
+    "part_of_speech": "Pang-abay",
+    "meaning": "Nagpapahayag ng paghahambing o impresyon na parang totoo.",
+    "synonyms": ["Parang", "Animo", "Waring"],
+    "antonyms": ["Tiyak", "Tunay"],
+    "example": "Tila masaya siya sa kaniyang bagong trabaho."
+  },
+  {
+    "word": "Timpi",
+    "pronunciation": "TIM-pi",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Pagpipigil sa sarili, lalo na sa damdamin o kilos.",
+    "synonyms": ["Pagtitimpi", "Pagpipigil", "Pagpapasensya"],
+    "antonyms": ["Pagwawala", "Pagpapadala sa galit"],
+    "example": "Nagtimpi siya kahit labis ang kaniyang galit."
+  },
+  {
+    "word": "Tuklas",
+    "pronunciation": "TUK-las",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Bagong kaalaman o bagay na natagpuan matapos magsiyasat.",
+    "synonyms": ["Pagkatuklas", "Natuklasan"],
+    "antonyms": ["Pagkakalimot", "Pagkawala"],
+    "example": "Mahalaga ang tuklas ng mga siyentipiko."
+  },
+  {
+    "word": "Tuklasin",
+    "pronunciation": "tuk-LA-sin",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Alamin o hanapin ang isang bagay na hindi pa nalalaman.",
+    "synonyms": ["Alamin", "Saliksikin", "Siyasatin"],
+    "antonyms": ["Balewalain", "Ipagwalang-bahala"],
+    "example": "Nais niyang tuklasin ang katotohanan."
+  },
+  {
+    "word": "Turing",
+    "pronunciation": "TU-ring",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Pagkilala o pagtingin sa isang tao o bagay.",
+    "synonyms": ["Pagtingin", "Pagkilala", "Paghahaka"],
+    "antonyms": ["Pagwawalang-bahala"],
+    "example": "Mataas ang turing niya sa kaniyang guro."
+  },
+  {
+    "word": "Turingin",
+    "pronunciation": "tu-RI-ngin",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Kilalanin o ituring ang isang tao o bagay sa isang paraan.",
+    "synonyms": ["Kilalanin", "Ituring"],
+    "antonyms": ["Balewalain"],
+    "example": "Turingin mo siyang kaibigan."
+  },
+  {
+    "word": "Tadhana",
+    "pronunciation": "ta-DHA-na",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Kapalarang hinaharap ng isang tao.",
+    "synonyms": ["Palad", "Kapalaran"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Hindi niya inakalang iyon ang kaniyang tadhana."
+  },
+  {
+    "word": "Tukod",
+    "pronunciation": "TU-kod",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Bagay na ginagamit na suporta upang hindi bumagsak ang isang bagay.",
+    "synonyms": ["Suporta", "Alalay", "Sandigan"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Gumamit siya ng tukod upang patibayin ang bakod."
+  },
+  {
+    "word": "Tuwid",
+    "pronunciation": "TU-wid",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Hindi baluktot o sumusunod sa wastong asal at prinsipyo.",
+    "synonyms": ["Diretso", "Matuwid", "Makatarungan"],
+    "antonyms": ["Baluktot", "Lihis"],
+    "example": "Pinili niya ang tuwid na landas."
+  },
+  {
+    "word": "Tumal",
+    "pronunciation": "TU-mal",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Mabagal o kakaunti ang kilos, benta, o pag-usad.",
+    "synonyms": ["Mabagal", "Mahina"],
+    "antonyms": ["Mabilis", "Masigla"],
+    "example": "Tumal ang bentahan sa palengke ngayong araw."
+  },
+  {
+    "word": "Tudla",
+    "pronunciation": "TUD-la",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Tumpak na puntirya o direksiyon ng isang bagay na ipinupukol.",
+    "synonyms": ["Puntirya", "Tama"],
+    "antonyms": ["Ligaw", "Maling tama"],
+    "example": "Nasa gitna ng tudla ang palaso."
+  },
+  {
+    "word": "Tibukin",
+    "pronunciation": "ti-BU-kin",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Paluin o hampasin nang paulit-ulit.",
+    "synonyms": ["Hampasin", "Paluin"],
+    "antonyms": ["Huwag galawin"],
+    "example": "Tibukin ang tambol upang marinig ang tunog nito."
+  },
+  {
+    "word": "Talinghaga",
+    "pronunciation": "ta-ling-HA-ga",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Pahayag na nagtataglay ng mas malalim na diwa.",
+    "synonyms": ["Simbolismo", "Pagwawangis"],
+    "antonyms": ["Payak na pahayag"],
+    "example": "Nagbigay ng talinghaga ang makata tungkol sa buhay."
+  },
+  {
+    "word": "Tilaok",
+    "pronunciation": "ti-LA-ok",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Malakas na tunog o pag-tilaok ng tandang.",
+    "synonyms": ["Huni", "Tawag ng tandang"],
+    "antonyms": ["Katahimikan"],
+    "example": "Nagising kami sa tilaok ng manok."
+  },
+  {
+    "word": "Tibay-loob",
+    "pronunciation": "TI-bay-LO-ob",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Lakas ng loob na harapin ang takot at pagsubok.",
+    "synonyms": ["Lakas ng loob", "Tapang", "Lakas ng diwa"],
+    "antonyms": ["Kaduwagan", "Takot"],
+    "example": "Kailangan niya ng tibay-loob upang magsimula muli."
+  },
+  {
+    "word": "Takas",
+    "pronunciation": "TA-kas",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Paglayo o pagtakas mula sa isang lugar o sitwasyon.",
+    "synonyms": ["Pagtakas", "Paglayas"],
+    "antonyms": ["Pananatili", "Pagharap"],
+    "example": "Nabigo ang kaniyang tangkang takas."
+  },
+  {
+    "word": "Tangkilik",
+    "pronunciation": "tang-KI-lik",
+    "part_of_speech": "Pangngalan / Pandiwa",
+    "meaning": "Suporta, pagtangkilik, o pagkiling sa isang tao o produkto.",
+    "synonyms": ["Suporta", "Pagtaguyod", "Pag-alalay"],
+    "antonyms": ["Pagtutol", "Pagsalungat"],
+    "example": "Tangkilik natin ang mga produktong sariling atin."
+  },
+  {
+    "word": "Tala",
+    "pronunciation": "TA-la",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Maliwanag na bagay sa kalangitan na nakikita sa gabi.",
+    "synonyms": ["Bituin", "Bituing-gabay"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Kumikinang ang tala sa madilim na langit."
+  },
+  {
+    "word": "Takas",
+    "pronunciation": "TA-kas",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Pag-iwas o paglisan upang makatakas sa panganib.",
+    "synonyms": ["Paglayas", "Pag-iwas"],
+    "antonyms": ["Pagharap", "Pananatili"],
+    "example": "Ang kaniyang takas ay naging matagumpay."
+  },
+  {
+    "word": "Tanganan",
+    "pronunciation": "ta-NGA-nan",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Hawakan o panghawakan ang isang bagay.",
+    "synonyms": ["Hawakan", "Kapitan"],
+    "antonyms": ["Bitawan", "Pakawalan"],
+    "example": "Tanganan mo nang mahigpit ang lubid."
+  },
+  {
+    "word": "Tanyag",
+    "pronunciation": "TAN-yag",
+    "part_of_speech": "Pang-uri",
+    "meaning": "May malawak na pagkakakilala o pagkilala ng madla.",
+    "synonyms": ["Sikat", "Bantog", "Kilalang-kilala"],
+    "antonyms": ["Di-kilala", "Di-bantog"],
+    "example": "Tanyag ang pook na iyon sa kasaysayan."
+  },
+  {
+    "word": "Tula",
+    "pronunciation": "TU-la",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Akdang pampanitikan na gumagamit ng masining at piling mga salita.",
+    "synonyms": ["Panulaan", "Akdang patula"],
+    "antonyms": ["Tuluyan"],
+    "example": "Sumulat siya ng tula para sa kaniyang ina."
+  },
+  {
+    "word": "Talinghaga",
+    "pronunciation": "ta-ling-HA-ga",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Masining na pagpapahayag na may ibang kahulugang nakapaloob.",
+    "synonyms": ["Pagwawangis", "Patalinghagang pananalita"],
+    "antonyms": ["Literal na pananalita"],
+    "example": "Ginamit niya ang talinghaga upang ilarawan ang pag-ibig."
+  },
+  {
+    "word": "Tindig",
+    "pronunciation": "TIN-dig",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Ayos o paraan ng pagtayo; maaari ring tumukoy sa paninindigan.",
+    "synonyms": ["Tayo", "Paninindigan", "Postura"],
+    "antonyms": ["Yuko", "Pag-urong"],
+    "example": "Matatag ang kaniyang tindig sa harap ng pagsubok."
+  },
+  {
+    "word": "Tikas",
+    "pronunciation": "TI-kas",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Kaaya-ayang tindig o anyo na nagpapakita ng kumpiyansa.",
+    "synonyms": ["Porma", "Tindig", "Ayos"],
+    "antonyms": ["Kuyom", "Kawalan ng kumpiyansa"],
+    "example": "Kapansin-pansin ang tikas ng sundalo."
+  },
+  {
+    "word": "Turing",
+    "pronunciation": "TU-ring",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Pagpapahalaga o pagtingin sa isang tao o bagay.",
+    "synonyms": ["Pagpapahalaga", "Pagkilala"],
+    "antonyms": ["Pagmamaliit", "Pagwawalang-bahala"],
+    "example": "Mahalaga ang turing niya sa pagkakaibigan."
+  },
+  {
+    "word": "Tumalima",
+    "pronunciation": "tu-ma-LI-ma",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Sumunod sa utos, tuntunin, o alituntunin.",
+    "synonyms": ["Sumunod", "Makiayon", "Sundin"],
+    "antonyms": ["Sumuway", "Lumabag"],
+    "example": "Tumalima ang mga mag-aaral sa mga alituntunin."
+  },
+  {
+    "word": "Tugon",
+    "pronunciation": "TU-gon",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Sagot o reaksiyon sa isang tanong, pahayag, o pangyayari.",
+    "synonyms": ["Sagot", "Pagtugon", "Reaksiyon"],
+    "antonyms": ["Kawalan ng tugon", "Pananahimik"],
+    "example": "Naghintay siya ng tugon mula sa kaniyang guro."
+  },
+  {
+    "word": "Tampisaw",
+    "pronunciation": "tam-PI-saw",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Maglaro o magpagalaw-galaw sa tubig.",
+    "synonyms": ["Maglaro sa tubig", "Magpaligo"],
+    "antonyms": ["Manatiling tuyo"],
+    "example": "Nagtampisaw ang mga bata sa mababaw na tubig."
+  },
+  {
+    "word": "Tanikala",
+    "pronunciation": "ta-ni-KA-la",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Kadenang sumasagisag din sa pagkakagapos o kawalan ng kalayaan.",
+    "synonyms": ["Kadena", "Gapos", "Kawing"],
+    "antonyms": ["Kalayaan", "Paglaya"],
+    "example": "Ninais niyang makawala sa tanikala ng pang-aapi."
+  },
+  {
+    "word": "Tangi",
+    "pronunciation": "TA-ngi",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Natatangi o naiiba sa karaniwan.",
+    "synonyms": ["Bukod-tangi", "Natatangi", "Bukod"],
+    "antonyms": ["Karaniwan", "Pangkaraniwan"],
+    "example": "Tangi ang kaniyang talento sa pagguhit."
+  },
+  {
+    "word": "Tanyag",
+    "pronunciation": "TAN-yag",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Kilala at hinahangaan ng maraming tao.",
+    "synonyms": ["Bantog", "Sikat"],
+    "antonyms": ["Di-kilala"],
+    "example": "Isa siyang tanyag na makata."
+  }
+]
+}
+

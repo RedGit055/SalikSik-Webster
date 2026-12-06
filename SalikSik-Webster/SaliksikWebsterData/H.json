@@ -1,0 +1,576 @@
+
+{
+  "letter": "H",
+  "words": [
+    {
+      "word": "Habag",
+      "pronunciation": "ha-bag",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Damdamin ng awa at malasakit sa taong nahihirapan o nagdurusa.",
+      "synonyms": ["Awa", "Habag-kalinga", "Pagkahabag"],
+      "antonyms": ["Kalupitan", "Kawalang-awa"],
+      "example": "Nagpakita siya ng habag sa mga nangangailangan."
+    },
+    {
+      "word": "Habagat",
+      "pronunciation": "ha-ba-gat",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Timog-kanlurang hanging nagdadala ng mamasa-masa at maulang panahon sa Pilipinas.",
+      "synonyms": ["Hanging habagat", "Timog-kanlurang monsoon"],
+      "antonyms": ["Amihan"],
+      "example": "Nagdala ng malakas na ulan ang habagat."
+    },
+    {
+      "word": "Habi",
+      "pronunciation": "ha-bi",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagkakaugnay-ugnay ng mga sinulid upang makabuo ng tela.",
+      "synonyms": ["Paghahabi", "Hinabing tela"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Masalimuot ang habi ng telang ginawa niya."
+    },
+    {
+      "word": "Habagatín",
+      "pronunciation": "ha-ba-ga-tin",
+      "part_of_speech": "Pang-uri",
+      "meaning": "May kaugnayan sa habagat o sa hanging nagmumula sa timog-kanluran.",
+      "synonyms": ["Timog-kanluranin"],
+      "antonyms": ["Amihanin"],
+      "example": "Habagatin ang hanging nararamdaman tuwing tag-ulan."
+    },
+    {
+      "word": "Habol",
+      "pronunciation": "ha-bol",
+      "part_of_speech": "Pangngalan / Pandiwa",
+      "meaning": "Pagsunod o pagtatangkang maabutan ang isang tao o bagay.",
+      "synonyms": ["Paghahabol", "Pagsunod", "Paghabol"],
+      "antonyms": ["Pag-iwan", "Paglayo"],
+      "example": "Mabilis ang kaniyang habol sa tumatakbong aso."
+    },
+    {
+      "word": "Hagdan",
+      "pronunciation": "hag-dan",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Sunod-sunod na baytang na ginagamit sa pag-akyat o pagbaba.",
+      "synonyms": ["Baytang", "Hagdanan"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Dahan-dahan siyang umakyat sa hagdan."
+    },
+    {
+      "word": "Hagibis",
+      "pronunciation": "ha-gi-bis",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Napakabilis na pagdaan o paggalaw ng isang bagay.",
+      "synonyms": ["Pagbulusok", "Paglipad nang mabilis"],
+      "antonyms": ["Bagal", "Kabagalan"],
+      "example": "Sa hagibis ng sasakyan, halos hindi niya ito namalayan."
+    },
+    {
+      "word": "Hagupit",
+      "pronunciation": "ha-gu-pit",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Malakas na palo o hampas; maaari ring tumukoy sa matinding epekto ng isang pangyayari.",
+      "synonyms": ["Hampas", "Palo", "Dagok"],
+      "antonyms": ["Haplos", "Dampi"],
+      "example": "Matindi ang hagupit ng bagyo sa kanilang lalawigan."
+    },
+    {
+      "word": "Haka",
+      "pronunciation": "ha-ka",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Palagay o palagay na nabuo nang walang sapat na katiyakan.",
+      "synonyms": ["Hinala", "Palagay", "Palagay lamang"],
+      "antonyms": ["Katiyakan", "Katotohanan"],
+      "example": "Haka lamang niya ang dahilan ng biglaang pag-alis."
+    },
+    {
+      "word": "Hakbang",
+      "pronunciation": "hak-bang",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Isang galaw ng paa sa paglakad; maaari ring tumukoy sa paraang ginagawa upang makamit ang isang layunin.",
+      "synonyms": ["Lakad", "Kilos", "Paraan"],
+      "antonyms": ["Pagtigil", "Kawalang-kilos"],
+      "example": "Bawat hakbang ay naglalapit sa kaniya sa kaniyang pangarap."
+    },
+    {
+      "word": "Hala",
+      "pronunciation": "ha-la",
+      "part_of_speech": "Pandamdam",
+      "meaning": "Salitang nagpapahayag ng pagkagulat, pagkabahala, o pagbibigay-babala.",
+      "synonyms": ["Naku", "Ay", "Aba"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Hala, naiwan pala natin ang mga gamit!"
+    },
+    {
+      "word": "Halakhak",
+      "pronunciation": "ha-lak-hak",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Malakas at masiglang pagtawa.",
+      "synonyms": ["Tawa", "Hagalpak", "Halakhakan"],
+      "antonyms": ["Hibik", "Pag-iyak"],
+      "example": "Umalingawngaw ang halakhak sa buong silid."
+    },
+    {
+      "word": "Halaman",
+      "pronunciation": "ha-la-man",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Buhay na organismo na karaniwang tumutubo sa lupa o tubig at gumagawa ng sariling pagkain.",
+      "synonyms": ["Pananim", "Luntian"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Diniligan niya ang mga halaman sa hardin."
+    },
+    {
+      "word": "Halamang-singaw",
+      "pronunciation": "ha-la-mang-si-ngaw",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Organismong kabilang sa pangkat ng fungi na maaaring tumubo sa lupa, pagkain, o iba pang materyal.",
+      "synonyms": ["Kabute", "Fungi"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "May halamang-singaw na tumubo sa mamasa-masang kahoy."
+    },
+    {
+      "word": "Halamuyak",
+      "pronunciation": "ha-li-mu-yak",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kaaya-aya at mabangong amoy.",
+      "synonyms": ["Samyo", "Pabango", "Mabangong amoy"],
+      "antonyms": ["Baho", "Mabahong amoy"],
+      "example": "Kumalat sa silid ang halimuyak ng mga bulaklak."
+    },
+    {
+      "word": "Halina",
+      "pronunciation": "ha-li-na",
+      "part_of_speech": "Pandamdam",
+      "meaning": "Salitang ginagamit upang mag-anyaya o mag-udyok sa isang tao na sumama.",
+      "synonyms": ["Tara", "Yaya", "Anyaya"],
+      "antonyms": ["Pagtaboy", "Paglayo"],
+      "example": "Halina at ating tuklasin ang bagong lugar."
+    },
+    {
+      "word": "Halimaw",
+      "pronunciation": "ha-li-maw",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Nilalang na inilalarawang nakatatakot o kakaiba; maaari ring gamitin sa paglalarawan ng taong napakalupit.",
+      "synonyms": ["Halimaw na nilalang", "Mabangis na nilalang"],
+      "antonyms": ["Anghel", "Mabait na nilalang"],
+      "example": "Isang halimaw ang inilalarawan sa kanilang kuwento."
+    },
+    {
+      "word": "Hamak",
+      "pronunciation": "ha-mak",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Mababa ang tingin o pagpapahalaga; maaari ring mangahulugang payak o hindi maringal.",
+      "synonyms": ["Mababa", "Maliit", "Payak"],
+      "antonyms": ["Marangal", "Dakila", "Marilag"],
+      "example": "Hindi dapat hamakin ang isang taong payak ang pamumuhay."
+    },
+    {
+      "word": "Hamog",
+      "pronunciation": "ha-mog",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Maliliit na patak ng tubig na namumuo sa mga halaman at bagay dahil sa paglamig ng hangin.",
+      "synonyms": ["Hamog sa umaga", "Dew"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Kumikinang ang hamog sa mga dahon pagsikat ng araw."
+    },
+    {
+      "word": "Hampas",
+      "pronunciation": "ham-pas",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Malakas na pagtama o palo ng isang bagay sa ibabaw ng iba.",
+      "synonyms": ["Palo", "Hagupit", "Dagok"],
+      "antonyms": ["Dampi", "Haplos"],
+      "example": "Narinig nila ang hampas ng alon sa dalampasigan."
+    },
+    {
+      "word": "Handog",
+      "pronunciation": "han-dog",
+      "part_of_speech": "Pangngalan / Pandiwa",
+      "meaning": "Bagay o serbisyong kusang ibinibigay bilang tanda ng pagmamahal, paggalang, o pasasalamat.",
+      "synonyms": ["Alay", "Kaloob", "Regalo"],
+      "antonyms": ["Bawi", "Pagkakait"],
+      "example": "Ang kaniyang awit ay handog para sa mga magulang."
+    },
+    {
+      "word": "Hangad",
+      "pronunciation": "ha-ngad",
+      "part_of_speech": "Pangngalan / Pandiwa",
+      "meaning": "Ninanais o pinagsisikapang makamit.",
+      "synonyms": ["Nais", "Pangarap", "Minimithi"],
+      "antonyms": ["Tinatanggihan", "Iniiwasan"],
+      "example": "Kapayapaan ang tanging hangad ng mga mamamayan."
+    },
+    {
+      "word": "Hangarin",
+      "pronunciation": "ha-nga-rin",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Layunin o bagay na nais makamit sa pamamagitan ng pagsisikap.",
+      "synonyms": ["Layunin", "Adhikain", "Mithiin"],
+      "antonyms": ["Kawalan ng layunin"],
+      "example": "Mataas ang kaniyang hangarin para sa kinabukasan."
+    },
+    {
+      "word": "Hangal",
+      "pronunciation": "ha-ngal",
+      "part_of_speech": "Pang-uri / Pangngalan",
+      "meaning": "Taong kulang sa wastong pag-iisip o gumagawa ng hindi pinag-isipang kilos.",
+      "synonyms": ["Mangmang", "Hangal na tao", "Walang-ingat"],
+      "antonyms": ["Matalino", "Marunong", "Maingat"],
+      "example": "Hangal ang pasiyang ginawa nang hindi muna nagsuri."
+    },
+    {
+      "word": "Hangin",
+      "pronunciation": "ha-ngin",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Halo ng mga gas na bumabalot sa mundo at mahalaga sa paghinga.",
+      "synonyms": ["Himpapawid", "Simoy"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Presko ang hangin tuwing umaga."
+    },
+    {
+      "word": "Hapis",
+      "pronunciation": "ha-pis",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Matinding kalungkutan o dalamhati dahil sa pagkawala o kabiguan.",
+      "synonyms": ["Pighati", "Lumbay", "Dalamhati"],
+      "antonyms": ["Galak", "Tuwa", "Kasiyahan"],
+      "example": "Hindi maikubli ang hapis sa kaniyang mukha."
+    },
+    {
+      "word": "Harang",
+      "pronunciation": "ha-rang",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Bagay na inilalagay upang humadlang o pumigil sa pagdaan.",
+      "synonyms": ["Hadlang", "Sagabal", "Pangharang"],
+      "antonyms": ["Daan", "Lagusan"],
+      "example": "Inalis nila ang harang sa makipot na daan."
+    },
+    {
+      "word": "Haraya",
+      "pronunciation": "ha-ra-ya",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Guniguni o malikhaing larawan at kaisipang nabubuo sa isip.",
+      "synonyms": ["Guniguni", "Imahinasyon", "Pangarap"],
+      "antonyms": ["Katotohanan", "Realidad"],
+      "example": "Mula sa kaniyang haraya nagmula ang kuwento."
+    },
+    {
+      "word": "Harap",
+      "pronunciation": "ha-rap",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Bahaging nakaharap o nasa unahan ng isang bagay.",
+      "synonyms": ["Unahan", "Mukha", "Pangharap"],
+      "antonyms": ["Likod", "Hulihan"],
+      "example": "Nasa harap ng paaralan ang malaking puno."
+    },
+    {
+      "word": "Hasik",
+      "pronunciation": "ha-sik",
+      "part_of_speech": "Pangngalan / Pandiwa",
+      "meaning": "Pagkalat o paghahasik ng mga binhi; maaari ring tumukoy sa pagpapalaganap ng ideya o damdamin.",
+      "synonyms": ["Paghahasik", "Pagkakalat", "Pagpapalaganap"],
+      "antonyms": ["Pagtipon", "Pag-ipon"],
+      "example": "Ang kabutihang kaniyang inihasik ay nagbunga ng pagkakaisa."
+    },
+    {
+      "word": "Hatak",
+      "pronunciation": "ha-tak",
+      "part_of_speech": "Pangngalan / Pandiwa",
+      "meaning": "Puwersang ginagamit upang hilahin o ilapit ang isang bagay.",
+      "synonyms": ["Hila", "Paghila", "Hatak-puwersa"],
+      "antonyms": ["Tulak", "Pagtulak"],
+      "example": "Malakas ang hatak ng lubid."
+    },
+    {
+      "word": "Hatol",
+      "pronunciation": "ha-tol",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pasya o paghuhusgang ibinibigay matapos suriin ang isang usapin.",
+      "synonyms": ["Pasya", "Hukom", "Paghuhusga"],
+      "antonyms": ["Pag-aalinlangan", "Kawalan ng pasya"],
+      "example": "Tinanggap niya ang hatol ng hukuman."
+    },
+    {
+      "word": "Hawak",
+      "pronunciation": "ha-wak",
+      "part_of_speech": "Pangngalan / Pandiwa",
+      "meaning": "Pagkapit o pagkapigil sa isang bagay gamit ang kamay.",
+      "synonyms": ["Kapit", "Hawak-kamay", "Pagkakahawak"],
+      "antonyms": ["Bitaw", "Pagkawala"],
+      "example": "Mahigpit ang hawak niya sa aklat."
+    },
+    {
+      "word": "Hawi",
+      "pronunciation": "ha-wi",
+      "part_of_speech": "Pangngalan / Pandiwa",
+      "meaning": "Pagtabi o pagtulak sa isang bagay upang magkaroon ng daanan o makita ang nasa likod nito.",
+      "synonyms": ["Tabi", "Alis", "Paghawi"],
+      "antonyms": ["Harang", "Pagsasara"],
+      "example": "Hawiin mo ang mga sanga upang makadaan tayo."
+    },
+    {
+      "word": "Hayag",
+      "pronunciation": "ha-yag",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Malinaw na nakikita, nalalaman, o hindi itinatago.",
+      "synonyms": ["Lantad", "Bukas", "Maliwanag"],
+      "antonyms": ["Tago", "Lihim", "Lingid"],
+      "example": "Hayag ang kaniyang suporta sa proyekto."
+    },
+    {
+      "word": "Hibik",
+      "pronunciation": "hi-bik",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Mahina o pigil na pag-iyak na nagpapahayag ng matinding lungkot.",
+      "synonyms": ["Hikbi", "Daing", "Pag-ungol"],
+      "antonyms": ["Halakhak", "Tawa"],
+      "example": "Narinig ang mahinang hibik mula sa silid."
+    },
+    {
+      "word": "Hibla",
+      "pronunciation": "hib-la",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Manipis at mahahabang sinulid o bahagi na bumubuo sa tela, halaman, o iba pang materyal.",
+      "synonyms": ["Hiblang-sinulid", "Piyesa ng sinulid"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Matibay ang hibla ng abaka."
+    },
+    {
+      "word": "Higa",
+      "pronunciation": "hi-ga",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Paglalagay ng katawan sa posisyong nakadapa, nakatihaya, o nakatagilid.",
+      "synonyms": ["Paghiga", "Paghimlay"],
+      "antonyms": ["Tayo", "Upô"],
+      "example": "Gusto muna niyang higa matapos ang mahabang biyahe."
+    },
+    {
+      "word": "Higanti",
+      "pronunciation": "hi-gan-ti",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Paghahangad na gumanti sa taong nagdulot ng sakit o pinsala.",
+      "synonyms": ["Paghihiganti", "Pagganti"],
+      "antonyms": ["Pagpapatawad", "Pakikipagkasundo"],
+      "example": "Hindi paghihiganti ang sagot sa bawat pagkakasala."
+    },
+    {
+      "word": "Higpit",
+      "pronunciation": "hig-pit",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kalagayan ng pagiging mahigpit, sikip, o istrikto.",
+      "synonyms": ["Sikip", "Tensiyon", "Kahigpitan"],
+      "antonyms": ["Luwag", "Kaluwagan"],
+      "example": "Ramdam ang higpit ng pagkakatali sa lubid."
+    },
+    {
+      "word": "Hilig",
+      "pronunciation": "hi-lig",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Likas o nakasanayang pagkagusto sa isang gawain o bagay.",
+      "synonyms": ["Interes", "Paborito", "Pagkagusto"],
+      "antonyms": ["Pag-ayaw", "Kawalang-interes"],
+      "example": "Pagbabasa ang kaniyang pangunahing hilig."
+    },
+    {
+      "word": "Himagsik",
+      "pronunciation": "hi-mag-sik",
+      "part_of_speech": "Pangngalan / Pandiwa",
+      "meaning": "Pagtutol o pag-aaklas laban sa kapangyarihang itinuturing na mapaniil o hindi makatarungan.",
+      "synonyms": ["Paghihimagsik", "Pag-aaklas", "Paghihimagsikang bayan"],
+      "antonyms": ["Pagsunod", "Pagpapasakop"],
+      "example": "Ang himagsik ay naging bahagi ng kasaysayan ng bansa."
+    },
+    {
+      "word": "Himala",
+      "pronunciation": "hi-ma-la",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pangyayaring itinuturing na pambihira at hindi maipaliwanag sa karaniwang paraan.",
+      "synonyms": ["Milagro", "Pambihirang pangyayari"],
+      "antonyms": ["Karaniwang pangyayari"],
+      "example": "Itinuring nilang himala ang biglaang paggaling ng halaman."
+    },
+    {
+      "word": "Himay",
+      "pronunciation": "hi-may",
+      "part_of_speech": "Pangngalan / Pandiwa",
+      "meaning": "Paghihiwalay o pagsusuri sa maliliit na bahagi ng isang bagay.",
+      "synonyms": ["Paghihimay", "Pagsusuri", "Pagbubukod"],
+      "antonyms": ["Pagsasama", "Pagbubuo"],
+      "example": "Himayin natin ang bawat bahagi ng aralin."
+    },
+    {
+      "word": "Himig",
+      "pronunciation": "hi-mig",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Ayos o pagkakasunod-sunod ng mga tunog na bumubuo sa isang tugtugin o awit.",
+      "synonyms": ["Melodiya", "Tono", "Musika"],
+      "antonyms": ["Kaguluhan ng tunog"],
+      "example": "Pamilyar sa kaniya ang himig ng awitin."
+    },
+    {
+      "word": "Himlay",
+      "pronunciation": "him-lay",
+      "part_of_speech": "Pangngalan / Pandiwa",
+      "meaning": "Pagpapahinga o tahimik na paghiga; maaari ring tumukoy sa kalagayan ng isang yumao.",
+      "synonyms": ["Pahinga", "Paghiga", "Pamamahinga"],
+      "antonyms": ["Pagkilos", "Pagbangon"],
+      "example": "Naghimlay siya matapos ang buong araw na paggawa."
+    },
+    {
+      "word": "Himutok",
+      "pronunciation": "hi-mu-tok",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pahayag ng sama ng loob, hinanakit, o matinding pagkadismaya.",
+      "synonyms": ["Daing", "Reklamo", "Hinagpis"],
+      "antonyms": ["Kasiyahan", "Pasasalamat"],
+      "example": "Narinig ang kaniyang himutok tungkol sa kawalan ng katarungan."
+    },
+    {
+      "word": "Hinagap",
+      "pronunciation": "hi-na-gap",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagkakaunawa, palagay, o kaisipang nabubuo sa isip tungkol sa isang bagay.",
+      "synonyms": ["Palagay", "Haka", "Pagninilay"],
+      "antonyms": ["Katiyakan", "Katunayan"],
+      "example": "Nabuo sa kaniyang hinagap ang isang posibleng paliwanag."
+    },
+    {
+      "word": "Hinahon",
+      "pronunciation": "hi-na-hon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kalmado at maingat na pag-uugali o pagkilos sa kabila ng mahirap na sitwasyon.",
+      "synonyms": ["Kahinahunan", "Kalmado", "Kapanatagan"],
+      "antonyms": ["Padalus-dalos", "Pagkataranta"],
+      "example": "Hinahon ang kailangan sa pagharap sa suliranin."
+    },
+    {
+      "word": "Hinala",
+      "pronunciation": "hi-na-la",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagdududa o paniniwalang maaaring may naganap na bagay kahit wala pang sapat na patunay.",
+      "synonyms": ["Duda", "Paghihinala", "Haka"],
+      "antonyms": ["Katiyakan", "Pagtitiwala"],
+      "example": "Wala siyang sapat na batayan para sa kaniyang hinala."
+    },
+    {
+      "word": "Hinatol",
+      "pronunciation": "hi-na-tol",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Binigyan ng pasya o hatol matapos suriin ang isang usapin.",
+      "synonyms": ["Hinukuman", "Pinagpasyahan"],
+      "antonyms": ["Pinalaya sa paratang", "Pinawalang-sala"],
+      "example": "Hinatol ng hukom ang kaso matapos ang paglilitis."
+    },
+    {
+      "word": "Hinggil",
+      "pronunciation": "hing-gil",
+      "part_of_speech": "Pang-ukol",
+      "meaning": "Salitang ginagamit upang tukuyin ang paksang tinatalakay o pinag-uusapan.",
+      "synonyms": ["Tungkol sa", "Patungkol sa", "Ukol sa"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Nagbigay siya ng paliwanag hinggil sa kasaysayan."
+    },
+    {
+      "word": "Hingal",
+      "pronunciation": "hi-ngal",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Paghinga nang mabilis at mabigat, karaniwang dulot ng pagod o matinding pagkilos.",
+      "synonyms": ["Paghabol ng hininga", "Paghingal"],
+      "antonyms": ["Maayos na paghinga"],
+      "example": "Hingal na hingal siya matapos tumakbo."
+    },
+    {
+      "word": "Hiraya",
+      "pronunciation": "hi-ra-ya",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Masining na salita para sa pangarap, mithiin, o malikhaing larawan ng isip.",
+      "synonyms": ["Pangarap", "Mithiin", "Haraya"],
+      "antonyms": ["Pagkawalan ng pag-asa", "Kawalan ng mithiin"],
+      "example": "Nawa'y matupad ang hiraya ng bawat kabataan."
+    },
+    {
+      "word": "Hiyas",
+      "pronunciation": "hi-yas",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Mahalagang palamuti o batong may pambihirang ganda at halaga; maaari ring tumukoy sa taong lubhang pinahahalagahan.",
+      "synonyms": ["Mutya", "Alahas", "Yaman"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Itinuturing siyang hiyas ng kanilang pamayanan."
+    },
+    {
+      "word": "Hukay",
+      "pronunciation": "hu-kay",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Butas o bahaging inalisan ng lupa sa pamamagitan ng paghuhukay.",
+      "synonyms": ["Lungga", "Butas", "Lalim sa lupa"],
+      "antonyms": ["Tambak", "Bundok ng lupa"],
+      "example": "May malalim na hukay sa tabi ng puno."
+    },
+    {
+      "word": "Hukom",
+      "pronunciation": "hu-kom",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Taong may kapangyarihang magsuri at magbigay ng pasya sa mga kasong dinidinig ng hukuman.",
+      "synonyms": ["Mahistrado", "Tagahatol"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Pinakinggan ng hukom ang magkabilang panig."
+    },
+    {
+      "word": "Hukbo",
+      "pronunciation": "huk-bo",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Organisadong pangkat ng mga kawal na naglilingkod sa sandatahang lakas ng isang bansa.",
+      "synonyms": ["Sandatahang lakas", "Militar"],
+      "antonyms": ["Mamamayang sibilyan"],
+      "example": "Nagsagawa ng pagsasanay ang hukbo."
+    },
+    {
+      "word": "Hukay-hukay",
+      "pronunciation": "hu-kay-hu-kay",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Sunod-sunod o maraming maliliit na hukay sa isang lugar.",
+      "synonyms": ["Mga butas", "Mga hukay"],
+      "antonyms": ["Patag na lupa"],
+      "example": "Maraming hukay-hukay sa daang hindi pa naaayos."
+    },
+    {
+      "word": "Hulagpos",
+      "pronunciation": "hu-lag-pos",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Makawala mula sa pagkakahawak, pagkakatali, o anumang pumipigil.",
+      "synonyms": ["Kumawala", "Makaligtas", "Makawala"],
+      "antonyms": ["Mabihag", "Mahuli", "Maitali"],
+      "example": "Nakahulagpos ang ibon mula sa hawla."
+    },
+    {
+      "word": "Hulagway",
+      "pronunciation": "hu-lag-way",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Larawan o anyong nakikita; ginagamit sa ilang wikang Pilipino ngunit hindi karaniwang salitang Tagalog.",
+      "synonyms": ["Larawan", "Imahe"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Ang hulagway ay salitang ginagamit sa ibang wika sa Pilipinas."
+    },
+    {
+      "word": "Hulma",
+      "pronunciation": "hul-ma",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Hugis o anyong sinusundan sa paglikha o pagbuo ng isang bagay.",
+      "synonyms": ["Anyo", "Porma", "Modelo"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Sinundan niya ang hulma upang maging pantay ang mga ginawa."
+    },
+    {
+      "word": "Hunos-dili",
+      "pronunciation": "hu-nos-di-li",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kakayahang mag-isip nang mahinahon at gumamit ng wastong pagpapasya.",
+      "synonyms": ["Katwiran", "Kamalayan", "Wastong pag-iisip"],
+      "antonyms": ["Kawalan ng ulirat", "Pagkawala sa katinuan"],
+      "example": "Napanatili niya ang hunos-dili sa gitna ng kaguluhan."
+    }
+  ]
+}
+
+
+

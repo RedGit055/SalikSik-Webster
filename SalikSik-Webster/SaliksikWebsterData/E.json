@@ -1,0 +1,278 @@
+
+{
+  "letter": "E",
+  "words": [
+    {
+      "word": "Eba",
+      "pronunciation": "e-ba",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Ang unang babae ayon sa salaysay sa Bibliya.",
+      "synonyms": "Walang malapit na kasingkahulugan",
+      "antonyms": "Walang kasalungat",
+      "example": "Si Eba ang unang babae sa Bibliya."
+    },
+    {
+      "word": "Ebak",
+      "pronunciation": "e-bak",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Di-pormal na tawag sa dumi ng tao o hayop.",
+      "synonyms": "Dumi, tae",
+      "antonyms": "Walang kasalungat",
+      "example": "Nilinis niya ang ebak ng alagang hayop."
+    },
+    {
+      "word": "Ebakwasyon",
+      "pronunciation": "e-bak-wa-syon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Paglikas ng mga tao mula sa isang mapanganib na lugar.",
+      "synonyms": "Paglikas, paglilikas",
+      "antonyms": "Pananatili",
+      "example": "Nagkaroon ng ebakwasyon dahil sa baha."
+    },
+    {
+      "word": "Ebalwasyon",
+      "pronunciation": "e-bal-wa-syon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Masusing pagsusuri o pagtataya sa kalidad at halaga ng isang bagay.",
+      "synonyms": "Pagsusuri, pagtataya, pagtatasa",
+      "antonyms": "Walang tuwirang kasalungat",
+      "example": "Mahalaga ang ebalwasyon sa bawat proyekto."
+    },
+    {
+      "word": "Ebanghelyo",
+      "pronunciation": "e-bang-hel-yo",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Mabuting balita o mga aral ni Hesukristo na nakatala sa Bagong Tipan.",
+      "synonyms": "Mabuting balita, aral ni Kristo",
+      "antonyms": "Walang tuwirang kasalungat",
+      "example": "Binasa ng pari ang Ebanghelyo."
+    },
+    {
+      "word": "Ebaporasyon",
+      "pronunciation": "e-ba-po-ras-yon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Proseso ng pagsingaw ng likido at pagiging singaw nito.",
+      "synonyms": "Pagsingaw, pagsasalimbuyan",
+      "antonyms": "Kondensasyon",
+      "example": "Nangyayari ang ebaporasyon kapag umiinit ang tubig."
+    },
+    {
+      "word": "Ebidensiya",
+      "pronunciation": "e-bi-den-si-ya",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Impormasyon o bagay na nagpapatunay sa isang pangyayari o pahayag.",
+      "synonyms": "Katibayan, patunay, patotoo",
+      "antonyms": "Kasinungalingan, pagpapabulaan",
+      "example": "Nakita ng pulis ang mahalagang ebidensiya."
+    },
+    {
+      "word": "Ebidente",
+      "pronunciation": "e-bi-den-te",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Malinaw na nakikita o madaling mapatunayan.",
+      "synonyms": "Halata, lantad, malinaw",
+      "antonyms": "Malabo, tago",
+      "example": "Ebidente ang kanyang pagsisikap sa proyekto."
+    },
+    {
+      "word": "Ebolusyon",
+      "pronunciation": "e-bo-lu-syon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Unti-unting pagbabago o pag-unlad ng mga organismo sa paglipas ng maraming salinlahi.",
+      "synonyms": "Pagbabago, pag-unlad",
+      "antonyms": "Pagkapanatili",
+      "example": "Pinag-aaralan namin ang ebolusyon ng mga organismo."
+    },
+    {
+      "word": "Echos",
+      "pronunciation": "e-chos",
+      "part_of_speech": "Pangngalan / Pahayag",
+      "meaning": "Balbal na pananalitang tumutukoy sa walang kabuluhang usapan o biro.",
+      "synonyms": "Chorva, biro",
+      "antonyms": "Walang tuwirang kasalungat",
+      "example": "Echos lang ang sinabi niya kanina."
+    },
+    {
+      "word": "Edad",
+      "pronunciation": "e-dad",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Bilang ng mga taon mula nang ipanganak ang isang tao o bagay.",
+      "synonyms": "Gulang, taon",
+      "antonyms": "Walang kasalungat",
+      "example": "Hindi hadlang ang edad sa pag-aaral."
+    },
+    {
+      "word": "Edipisyo",
+      "pronunciation": "e-di-pis-yo",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Malaki o marangal na gusali.",
+      "synonyms": "Gusali, estruktura",
+      "antonyms": "Walang kasalungat",
+      "example": "Matibay ang itinayong edipisyo."
+    },
+    {
+      "word": "Edisyon",
+      "pronunciation": "e-dis-yon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Isang bersiyon o pagkakalathala ng aklat, pahayagan, o iba pang babasahin.",
+      "synonyms": "Bersiyon, labas",
+      "antonyms": "Walang tuwirang kasalungat",
+      "example": "Binili ko ang bagong edisyon ng aklat."
+    },
+    {
+      "word": "Edit",
+      "pronunciation": "e-dit",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagwawasto o pagbabago sa isang sulatin o nilalaman.",
+      "synonyms": "Rebisyon, pagwawasto",
+      "antonyms": "Pagpapanatili ng orihinal",
+      "example": "Kailangan pa ng edit ang aming sanaysay."
+    },
+    {
+      "word": "Editor",
+      "pronunciation": "e-di-tor",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Taong nagwawasto, nagsusuri, at naghahanda ng isang akda bago ilathala.",
+      "synonyms": "Patnugot",
+      "antonyms": "Walang kasalungat",
+      "example": "Sinuri ng editor ang artikulo."
+    },
+    {
+      "word": "Editoryal",
+      "pronunciation": "e-di-tor-yal",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Sulatin na nagpapahayag ng pananaw o paninindigan ng isang pahayagan tungkol sa isang isyu.",
+      "synonyms": "Pangulong-tudling, komentaryo",
+      "antonyms": "Walang tuwirang kasalungat",
+      "example": "Tinalakay ng editoryal ang suliranin sa edukasyon."
+    },
+    {
+      "word": "Edukado",
+      "pronunciation": "e-du-ka-do",
+      "part_of_speech": "Pang-uri",
+      "meaning": "May sapat na kaalaman, pinag-aralan, at mabuting asal.",
+      "synonyms": "Marunong, may pinag-aralan",
+      "antonyms": "Walang pinag-aralan",
+      "example": "Edukado siyang makitungo sa kapwa."
+    },
+    {
+      "word": "Edukador",
+      "pronunciation": "e-du-ka-dor",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Taong nagtuturo at gumagabay upang magkaroon ng kaalaman ang iba.",
+      "synonyms": "Guro, tagapagturo",
+      "antonyms": "Walang kasalungat",
+      "example": "Mahalaga ang papel ng edukador sa lipunan."
+    },
+    {
+      "word": "Edukasyon",
+      "pronunciation": "e-du-kas-yon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Proseso ng pagkatuto at paglinang ng kaalaman, kasanayan, at asal.",
+      "synonyms": "Pagtuturo, pag-aaral, karunungan",
+      "antonyms": "Kawalang-kaalaman",
+      "example": "Mahalaga ang edukasyon sa kinabukasan."
+    },
+    {
+      "word": "Egoismo",
+      "pronunciation": "e-go-is-mo",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pag-uugaling inuuna ang sariling kapakanan kaysa sa kapakanan ng iba.",
+      "synonyms": "Pagkamakasarili, pagkamakasarili sa sarili",
+      "antonyms": "Pagkamapagbigay, pagkamatulungin",
+      "example": "Ang egoismo ay maaaring makasira ng pagkakaibigan."
+    },
+    {
+      "word": "Egoista",
+      "pronunciation": "e-go-is-ta",
+      "part_of_speech": "Pangngalan / Pang-uri",
+      "meaning": "Taong labis na inuuna ang sariling interes.",
+      "synonyms": "Makasarili",
+      "antonyms": "Mapagbigay, matulungin",
+      "example": "Hindi naging egoista ang pinuno sa paghahati ng tulong."
+    },
+    {
+      "word": "Ehe",
+      "pronunciation": "e-he",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Baras o paikot na bahagi na nagsisilbing sentro ng ikot ng isang mekanismo.",
+      "synonyms": "Aksis, baras",
+      "antonyms": "Walang kasalungat",
+      "example": "Nasira ang ehe ng lumang makina."
+    },
+    {
+      "word": "Ehem",
+      "pronunciation": "e-hem",
+      "part_of_speech": "Pandamdam",
+      "meaning": "Tunog na parang pag-ubo upang makatawag ng pansin.",
+      "synonyms": "Pagpaparamdam, pagpapansin",
+      "antonyms": "Walang kasalungat",
+      "example": "Ehem! May nais akong sabihin."
+    },
+    {
+      "word": "Ehekusyon",
+      "pronunciation": "e-he-kus-yon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagpapatupad ng isang kautusan o hatol; maaari ring tumukoy sa pagpapataw ng parusang kamatayan.",
+      "synonyms": "Pagpapatupad, pagsasakatuparan",
+      "antonyms": "Pagpapawalang-bisa",
+      "example": "Tinalakay sa kasaysayan ang ehekusyon ng hatol."
+    },
+    {
+      "word": "Ehekutibo",
+      "pronunciation": "e-he-ku-ti-bo",
+      "part_of_speech": "Pangngalan / Pang-uri",
+      "meaning": "Tumutukoy sa sangay o taong may tungkuling magpatupad ng mga batas at mamahala.",
+      "synonyms": "Tagapagpaganap, pinunong tagapagpatupad",
+      "antonyms": "Walang tuwirang kasalungat",
+      "example": "Ang ehekutibo ang nagpapatupad ng mga batas."
+    },
+    {
+      "word": "Ehemoniya",
+      "pronunciation": "e-he-mo-ni-ya",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pamamayani o nangingibabaw na kapangyarihan ng isang pangkat o bansa sa iba.",
+      "synonyms": "Pangingibabaw, pamamayani",
+      "antonyms": "Pagkakapantay-pantay",
+      "example": "Tinalakay nila ang ehemoniya ng makapangyarihang bansa."
+    },
+    {
+      "word": "Ehemplo",
+      "pronunciation": "e-hem-plo",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Bagay o pangyayaring ginagamit upang magpaliwanag o magpakita ng isang kaisipan.",
+      "synonyms": "Halimbawa, uliran, modelo",
+      "antonyms": "Walang tuwirang kasalungat",
+      "example": "Nagbigay ang guro ng ehemplo upang luminaw ang aralin."
+    },
+    {
+      "word": "Ehersisyo",
+      "pronunciation": "e-her-sis-yo",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pisikal na gawain upang mapanatili o mapabuti ang kalusugan at lakas ng katawan.",
+      "synonyms": "Pagsasanay, pag-eehersisyo",
+      "antonyms": "Kawalan ng pagkilos",
+      "example": "Ang paglalakad ay isang simpleng ehersisyo."
+    },
+    {
+      "word": "Ehersito",
+      "pronunciation": "e-her-si-to",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Lumang katawagan sa hukbo o pangkat ng mga sundalo.",
+      "synonyms": "Hukbo, sandatahang lakas",
+      "antonyms": "Walang kasalungat",
+      "example": "Ang ehersito ay binubuo ng mga kawal."
+    },
+    {
+      "word": "Ewan",
+      "pronunciation": "e-wan",
+      "part_of_speech": "Pahayag",
+      "meaning": "Pananalitang nagpapakita ng hindi pagkaalam o kawalan ng katiyakan.",
+      "synonyms": "Aywan, hindi alam",
+      "antonyms": "Alam, tiyak",
+      "example": "Ewan ko kung kailan siya darating."
+    }
+  ]
+}
+
+

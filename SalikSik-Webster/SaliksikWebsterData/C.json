@@ -1,0 +1,330 @@
+{
+  "letter": "C",
+  "words": [
+  
+  {
+    "word": "Cañao",
+    "pronunciation": "KAN-ya-o",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Tradisyonal na seremonya o pagdiriwang ng ilang katutubong pamayanan sa Hilagang Luzon.",
+    "synonyms": ["Walang eksaktong kasingkahulugan"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Nagsagawa ng cañao ang pamayanan bilang bahagi ng kanilang tradisyon."
+  },
+  {
+    "word": "Calesa",
+    "pronunciation": "ka-LE-sa",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Sasakyang hinihila ng kabayo na karaniwang may dalawang gulong.",
+    "synonyms": ["Karwaheng hinihila ng kabayo"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Sumakay sila sa calesa habang naglilibot sa lumang bayan."
+  },
+  {
+    "word": "Calachuchi",
+    "pronunciation": "ka-la-KU-chi",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Uri ng halamang namumulaklak na may mabangong bulaklak.",
+    "synonyms": ["Kalatsutsi", "Plumeria"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Namumukadkad ang calachuchi sa aming bakuran."
+  },
+  {
+    "word": "Camachile",
+    "pronunciation": "ka-ma-CHI-le",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Punong namumunga ng matamis at maasim na bungang may malambot na sapal.",
+    "synonyms": ["Kamatsile"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Namitas kami ng hinog na camachile."
+  },
+  {
+    "word": "Camia",
+    "pronunciation": "KA-mya",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Uri ng halamang namumulaklak na kilala sa mabango at mapuputing bulaklak.",
+    "synonyms": ["Kamia"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Mabango ang bulaklak ng camia sa hardin."
+  },
+  {
+    "word": "Candaba",
+    "pronunciation": "kan-DA-ba",
+    "part_of_speech": "Pangngalang pantangi",
+    "meaning": "Pangalan ng isang bayan sa lalawigan ng Pampanga na kilala sa malawak na latian.",
+    "synonyms": ["Walang kasingkahulugan"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Dinadayo ang Candaba dahil sa mayamang likas na kapaligiran nito."
+  },
+  {
+    "word": "Carabao",
+    "pronunciation": "ka-ra-BA-o",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Halamang hayop na ginagamit sa pagsasaka at kilala bilang kalabaw sa Tagalog.",
+    "synonyms": ["Kalabaw"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Mahalaga ang carabao sa gawaing pansakahan."
+  },
+  {
+    "word": "Carinderia",
+    "pronunciation": "ka-rin-de-RYA",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Maliit na kainan na karaniwang nag-aalok ng lutong-bahay.",
+    "synonyms": ["Kainan", "Munting restawran"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Bumili kami ng tanghalian sa carinderia."
+  },
+  {
+    "word": "Cariñosa",
+    "pronunciation": "ka-ri-NYO-sa",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Tradisyonal na sayaw ng Pilipinas na nagpapakita ng malambing na panliligaw.",
+    "synonyms": ["Walang eksaktong kasingkahulugan"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Itinanghal ng mga mag-aaral ang Cariñosa sa programa."
+  },
+  {
+    "word": "Cogon",
+    "pronunciation": "KO-gon",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Uri ng damong tumutubo sa mga bukirin at ginagamit din bilang materyal sa bubong.",
+    "synonyms": ["Kogon"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Gumamit sila ng cogon sa paggawa ng bubong."
+  },
+  {
+    "word": "Comadre",
+    "pronunciation": "ko-MAD-re",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Babaeng ninang ng anak ng isang tao o kaugnay sa ugnayang binyagan.",
+    "synonyms": ["Ninang", "Kumare"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Dumalo ang kaniyang comadre sa pagdiriwang."
+  },
+  {
+    "word": "Compadre",
+    "pronunciation": "kom-PAD-re",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Lalaking ninong ng anak ng isang tao o kaugnay sa ugnayang binyagan.",
+    "synonyms": ["Ninong", "Kumpare"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Dumalaw ang kaniyang compadre noong Linggo."
+  },
+  {
+    "word": "Cabalen",
+    "pronunciation": "ka-BA-len",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Tawag sa kababayan o taong nagmula sa Pampanga.",
+    "synonyms": ["Kababayan"],
+    "antonyms": ["Dayuhan"],
+    "example": "Masayang sinalubong ng mga cabalen ang kanilang kababayan."
+  },
+  {
+    "word": "Cabinet",
+    "pronunciation": "KA-bi-net",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Isang lalagyan na may mga pinto o kahon na ginagamit sa pagtatago ng mga kagamitan.",
+    "synonyms": ["Aparador", "Lalagyan"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Inayos niya ang mga libro sa cabinet."
+  },
+  {
+    "word": "Cadena",
+    "pronunciation": "ka-DE-na",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Kadena o magkakaugnay na singsing na ginagamit sa pagkakabit o pagkakagapos.",
+    "synonyms": ["Kadena", "Tanikala"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Kinakalawang na ang cadena sa lumang tarangkahan."
+  },
+  {
+    "word": "Calamansi",
+    "pronunciation": "ka-la-MAN-si",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Maliit na bungang maasim na karaniwang ginagamit bilang pampalasa o inumin.",
+    "synonyms": ["Kalamansi"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Naglagay siya ng calamansi sa kaniyang inumin."
+  },
+  {
+    "word": "Caldereta",
+    "pronunciation": "kal-de-RE-ta",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Pagkaing Pilipino na karaniwang niluluto gamit ang karne at sarsa.",
+    "synonyms": ["Walang eksaktong kasingkahulugan"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Naghanda sila ng caldereta para sa handaan."
+  },
+  {
+    "word": "Candelaria",
+    "pronunciation": "kan-de-LAR-ya",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Tumutukoy sa pagdiriwang ng Kapistahan ng Candelaria o sa isang pangalang pantangi.",
+    "synonyms": ["Walang tuwirang kasingkahulugan"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Ipinagdiriwang nila ang Candelaria bilang bahagi ng kanilang tradisyon."
+  },
+  {
+    "word": "Candila",
+    "pronunciation": "kan-DI-la",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Isang uri ng kandila na nagbibigay-liwanag kapag sinindihan.",
+    "synonyms": ["Kandila", "Sulo"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Nagsindi siya ng candila nang mawalan ng kuryente."
+  },
+  {
+    "word": "Cangue",
+    "pronunciation": "KANG-ge",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Kagamitang pamparusa na dating ginagamit upang ikulong ang leeg o katawan ng isang tao.",
+    "synonyms": ["Pang-ipit na pamparusa"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Makikita sa museo ang sinaunang cangue."
+  },
+  {
+    "word": "Capiz",
+    "pronunciation": "ka-PIS",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Materyal mula sa kabibi na ginagamit sa paggawa ng dekorasyon at bintana.",
+    "synonyms": ["Kabibing Capiz"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Gumamit sila ng capiz sa dekorasyon ng bahay."
+  },
+  {
+    "word": "Carabao grass",
+    "pronunciation": "ka-ra-BA-o gras",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Uri ng damong karaniwang ginagamit bilang panakip sa lupa o damuhan.",
+    "synonyms": ["Kalabaw na damo"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Tinaniman nila ng carabao grass ang bakuran."
+  },
+  {
+    "word": "Caviteño",
+    "pronunciation": "ka-vi-TE-nyo",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Taong nagmula sa lalawigan ng Cavite.",
+    "synonyms": ["Kababayan mula sa Cavite"],
+    "antonyms": ["Hindi taga-Cavite"],
+    "example": "Ipinagmamalaki ng Caviteño ang kasaysayan ng kanilang lalawigan."
+  },
+  {
+    "word": "Centro",
+    "pronunciation": "SEN-tro",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Gitna o pangunahing bahagi ng isang lugar.",
+    "synonyms": ["Sentro", "Gitna"],
+    "antonyms": ["Gilid", "Paligid"],
+    "example": "Nagkita sila sa centro ng bayan."
+  },
+  {
+    "word": "Cafeteria",
+    "pronunciation": "ka-fe-TE-rya",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Lugar kung saan maaaring bumili at kumain ng pagkain.",
+    "synonyms": ["Kainan", "Kantina"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Bumili kami ng pagkain sa cafeteria."
+  },
+  {
+    "word": "Calendaryo",
+    "pronunciation": "ka-len-DAR-yo",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Talaan ng mga araw, linggo, at buwan sa isang taon.",
+    "synonyms": ["Kalendaryo"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Tiningnan niya ang calendaryo para malaman ang petsa."
+  },
+  {
+    "word": "Calibre",
+    "pronunciation": "ka-LI-bre",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Antas o kalidad ng kakayahan ng isang tao o bagay.",
+    "synonyms": ["Antas", "Uri"],
+    "antonyms": ["Kakulangan sa kalidad"],
+    "example": "Kahanga-hanga ang calibre ng kaniyang kakayahan."
+  },
+  {
+    "word": "Camino",
+    "pronunciation": "ka-MI-no",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Daan o landas.",
+    "synonyms": ["Daan", "Landas"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Sinundan nila ang camino patungo sa nayon."
+  },
+  {
+    "word": "Candado",
+    "pronunciation": "kan-DA-do",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Kagamitang ginagamit upang ikandado o isara ang isang bagay.",
+    "synonyms": ["Padlock", "Kandado"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Nilagyan niya ng candado ang baul."
+  },
+  {
+    "word": "Canopy",
+    "pronunciation": "KA-no-pi",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Pantakip na nagsisilbing proteksiyon laban sa araw o ulan.",
+    "synonyms": ["Silong", "Pantabing"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Naglagay sila ng canopy sa labas ng bahay."
+  },
+  {
+    "word": "Caravan",
+    "pronunciation": "KA-ra-van",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Pangkat ng mga taong magkakasamang naglalakbay.",
+    "synonyms": ["Pangkat ng manlalakbay"],
+    "antonyms": ["Nag-iisang manlalakbay"],
+    "example": "Dumaan sa bayan ang caravan ng mga turista."
+  },
+  {
+    "word": "Caricature",
+    "pronunciation": "KA-ri-ka-tyur",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Larawang nagpapalaki o nagpapatawa sa mga katangian ng isang tao.",
+    "synonyms": ["Karikatura", "Guhit-patawa"],
+    "antonyms": ["Makatotohanang larawan"],
+    "example": "Gumuhit siya ng caricature ng kaniyang guro."
+  },
+  {
+    "word": "Cartolina",
+    "pronunciation": "kar-to-LI-na",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Makapal na papel na ginagamit sa mga proyekto at presentasyon.",
+    "synonyms": ["Makapal na papel", "Poster paper"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Gumamit kami ng cartolina sa aming proyekto."
+  },
+  {
+    "word": "Census",
+    "pronunciation": "SEN-sus",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Opisyal na pagbibilang at pangangalap ng impormasyon tungkol sa populasyon.",
+    "synonyms": ["Sensus", "Pagbibilang ng populasyon"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Isinasagawa ang census upang malaman ang dami ng mamamayan."
+  },
+  {
+    "word": "Ceremonya",
+    "pronunciation": "se-re-MON-ya",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Pormal na pagtitipon o gawaing isinasagawa bilang bahagi ng isang mahalagang okasyon.",
+    "synonyms": ["Seremonya", "Ritwal"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Dumalo ang mga mag-aaral sa ceremonya ng pagtatapos."
+  },
+  {
+    "word": "Cirkulo",
+    "pronunciation": "sir-KU-lo",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Hugis na bilog o pangkat ng mga taong magkakaugnay.",
+    "synonyms": ["Bilog", "Pangkat"],
+    "antonyms": ["Tuwid na linya"],
+    "example": "Bumuo kami ng cirkulo habang nag-uusap."
+  }
+  ]
+}

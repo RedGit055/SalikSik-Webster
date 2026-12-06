@@ -1,0 +1,430 @@
+{
+  "letter": "G",
+  "words": [
+    {
+      "word": "Gabay",
+      "pronunciation": "ga-bay",
+      "part_of_speech": "Pangngalan / Pandiwa",
+      "meaning": "Tulong, direksiyon, o patnubay na ginagamit upang malaman ang tamang landas o gagawin.",
+      "synonyms": ["Patnubay", "Patnugot", "Giya"],
+      "antonyms": ["Pagkaligaw", "Pagkalito"],
+      "example": "Naging gabay niya ang mga payo ng kaniyang magulang."
+    },
+    {
+      "word": "Gabi",
+      "pronunciation": "ga-bi",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Panahon mula sa paglubog ng araw hanggang sa pagsikat nito kinabukasan.",
+      "synonyms": ["Madaling-araw", "Panahon ng dilim"],
+      "antonyms": ["Umaga", "Umaga't tanghali"],
+      "example": "Tahimik ang paligid tuwing gabi."
+    },
+    {
+      "word": "Galing",
+      "pronunciation": "ga-ling",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kakayahan o kahusayan sa paggawa ng isang bagay.",
+      "synonyms": ["Husay", "Kasanayan", "Kakayahan"],
+      "antonyms": ["Kawalang-kasanayan", "Kahinaan"],
+      "example": "Hinangaan ng lahat ang galing niya sa pagguhit."
+    },
+    {
+      "word": "Galit",
+      "pronunciation": "ga-lit",
+      "part_of_speech": "Pangngalan / Pang-uri",
+      "meaning": "Matinding damdamin ng pagkainis o pagkayamot dahil sa isang pangyayari o kilos.",
+      "synonyms": ["Poot", "Paghihinanakit", "Pagkamuhi"],
+      "antonyms": ["Pagmamahal", "Kalmado", "Kapanatagan"],
+      "example": "Pinili niyang pigilan ang kaniyang galit."
+    },
+    {
+      "word": "Galak",
+      "pronunciation": "ga-lak",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Matinding saya o tuwang nararamdaman dahil sa isang magandang pangyayari.",
+      "synonyms": ["Tuwa", "Kagalakan", "Kasiyahan"],
+      "antonyms": ["Lumbay", "Pighati", "Kalungkutan"],
+      "example": "Napuno ng galak ang kaniyang puso nang makita ang pamilya."
+    },
+    {
+      "word": "Galang",
+      "pronunciation": "ga-lang",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagkilala sa halaga, karapatan, at dignidad ng ibang tao.",
+      "synonyms": ["Paggalang", "Pagpapahalaga", "Pagrespeto"],
+      "antonyms": ["Kawalang-galang", "Pang-iinsulto"],
+      "example": "Ipakita ang galang sa lahat ng tao."
+    },
+    {
+      "word": "Galaw",
+      "pronunciation": "ga-law",
+      "part_of_speech": "Pangngalan / Pandiwa",
+      "meaning": "Pagbabago ng posisyon o kilos ng isang tao o bagay.",
+      "synonyms": ["Kilos", "Pagkilos", "Pag-usad"],
+      "antonyms": ["Pagtigil", "Kawalang-kilos"],
+      "example": "Mabilis ang galaw ng kaniyang mga kamay."
+    },
+    {
+      "word": "Gala",
+      "pronunciation": "ga-la",
+      "part_of_speech": "Pangngalan / Pandiwa",
+      "meaning": "Pagpunta sa iba't ibang lugar para mamasyal o maglibang.",
+      "synonyms": ["Pasyal", "Pamamasyal", "Paglilibot"],
+      "antonyms": ["Pananatili", "Pagkukulong sa bahay"],
+      "example": "Mahilig silang gumala tuwing bakasyon."
+    },
+    {
+      "word": "Galos",
+      "pronunciation": "ga-los",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Mababaw na sugat o marka sa balat na dulot ng pagkikiskisan o pagkakagasgas.",
+      "synonyms": ["Gasgas", "Kaskas"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "May maliit na galos siya sa tuhod."
+    },
+    {
+      "word": "Gambala",
+      "pronunciation": "gam-ba-la",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Anumang kilos o pangyayaring nakaaabala sa katahimikan o maayos na daloy ng isang gawain.",
+      "synonyms": ["Abala", "Istorbo", "Pagkaantala"],
+      "antonyms": ["Katiwasayan", "Katahimikan"],
+      "example": "Nagdulot ng gambala ang biglaang ingay sa silid."
+    },
+    {
+      "word": "Gamit",
+      "pronunciation": "ga-mit",
+      "part_of_speech": "Pangngalan / Pandiwa",
+      "meaning": "Bagay na ginagamit sa paggawa ng isang gawain o pagtupad sa pangangailangan.",
+      "synonyms": ["Kagamitan", "Kasangkapan", "Kasangkapanin"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Ihanda ang lahat ng gamit bago magsimula."
+    },
+    {
+      "word": "Gampanin",
+      "pronunciation": "gam-pa-nin",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Tungkulin o pananagutang kailangang tuparin ng isang tao.",
+      "synonyms": ["Tungkulin", "Pananagutan", "Responsibilidad"],
+      "antonyms": ["Pagpapabaya", "Pag-iwas sa tungkulin"],
+      "example": "Mahalaga ang kaniyang gampanin sa kanilang pangkat."
+    },
+    {
+      "word": "Gana",
+      "pronunciation": "ga-na",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagkakaroon ng interes, sigla, o kagustuhang gawin ang isang bagay.",
+      "synonyms": ["Sigla", "Interes", "Lakas ng loob"],
+      "antonyms": ["Kawalan ng gana", "Kawalang-interes"],
+      "example": "Bumalik ang kaniyang gana sa pag-aaral."
+    },
+    {
+      "word": "Ganda",
+      "pronunciation": "gan-da",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Katangiang kaaya-aya sa paningin, pandinig, o damdamin.",
+      "synonyms": ["Kagandahan", "Kariktan", "Alindog"],
+      "antonyms": ["Kapangitan"],
+      "example": "Hinangaan nila ang ganda ng tanawin."
+    },
+    {
+      "word": "Ganap",
+      "pronunciation": "ga-nap",
+      "part_of_speech": "Pang-uri / Pangngalan",
+      "meaning": "Lubos, buo, o natupad na; maaari ring tumukoy sa isang pangyayari o kaganapan.",
+      "synonyms": ["Ganap na buo", "Lubos", "Kaganapan"],
+      "antonyms": ["Bahagya", "Hindi kumpleto"],
+      "example": "Naging ganap ang kaniyang pangarap matapos ang maraming pagsisikap."
+    },
+    {
+      "word": "Ganid",
+      "pronunciation": "ga-nid",
+      "part_of_speech": "Pang-uri / Pangngalan",
+      "meaning": "Taong labis ang paghahangad na magkaroon ng kayamanan o kapakinabangan kahit makapinsala sa iba.",
+      "synonyms": ["Sakim", "Makasarili", "Matakaw"],
+      "antonyms": ["Mapagbigay", "Bukal sa loob"],
+      "example": "Hindi mabuti ang pagiging ganid sa kayamanan."
+    },
+    {
+      "word": "Gantimpala",
+      "pronunciation": "gan-tim-pa-la",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Premyo o pagkilalang ibinibigay bilang kapalit ng mahusay na gawain o tagumpay.",
+      "synonyms": ["Premyo", "Pabuya", "Parangal"],
+      "antonyms": ["Parusa", "Kaparusahan"],
+      "example": "Nakatanggap siya ng gantimpala dahil sa kaniyang pagsisikap."
+    },
+    {
+      "word": "Gapang",
+      "pronunciation": "ga-pang",
+      "part_of_speech": "Pangngalan / Pandiwa",
+      "meaning": "Pag-usad gamit ang mga kamay at tuhod o mabagal na paggalaw na malapit sa lupa.",
+      "synonyms": ["Paggapang", "Pag-usad nang nakadapa"],
+      "antonyms": ["Pagtayo", "Paglakad nang tuwid"],
+      "example": "Dahan-dahang gumapang ang bata patungo sa laruan."
+    },
+    {
+      "word": "Gapos",
+      "pronunciation": "ga-pos",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Tali o anumang bagay na pumipigil sa malayang pagkilos; maaari ring sumagisag sa pagkaalipin.",
+      "synonyms": ["Tanikala", "Tali", "Gapusan"],
+      "antonyms": ["Kalayaan", "Kasarinlan"],
+      "example": "Nais ng mga mamamayan na makawala sa gapos ng pang-aapi."
+    },
+    {
+      "word": "Garalgal",
+      "pronunciation": "ga-ral-gal",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Paos, magaspang, o hindi malinaw na tunog ng boses.",
+      "synonyms": ["Paos", "Gasgas ang tinig", "Paos na tinig"],
+      "antonyms": ["Malinaw ang tinig", "Malumanay"],
+      "example": "Naging garalgal ang kaniyang boses matapos ang mahabang pagsasalita."
+    },
+    {
+      "word": "Gasgas",
+      "pronunciation": "gas-gas",
+      "part_of_speech": "Pangngalan / Pang-uri",
+      "meaning": "Mababaw na pinsala sa ibabaw ng isang bagay dahil sa pagkikiskisan; maaari ring mangahulugang paulit-ulit at hindi na bago.",
+      "synonyms": ["Galos", "Kaskas", "Kupas na pahayag"],
+      "antonyms": ["Makintab", "Walang sira"],
+      "example": "May gasgas ang ibabaw ng lumang mesa."
+    },
+    {
+      "word": "Gaspang",
+      "pronunciation": "gas-pang",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kalagayan ng isang bagay na hindi makinis o pantay ang ibabaw.",
+      "synonyms": ["Kagaspangan", "Magaspang na anyo"],
+      "antonyms": ["Kinis", "Kakinisan"],
+      "example": "Kapansin-pansin ang gaspang ng kahoy."
+    },
+    {
+      "word": "Gastos",
+      "pronunciation": "gas-tos",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Halagang ibinabayad o ginugugol para sa isang pangangailangan o gawain.",
+      "synonyms": ["Gugol", "Bayarin", "Kabayaran"],
+      "antonyms": ["Kita", "Ipon"],
+      "example": "Binawasan nila ang gastos upang makatipid."
+    },
+    {
+      "word": "Gatong",
+      "pronunciation": "ga-tong",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kahoy o anumang materyal na ginagamit upang panatilihing nag-aapoy ang apoy; maaari ring tumukoy sa taong nagpapalala ng alitan.",
+      "synonyms": ["Panggatong", "Pampaliyab"],
+      "antonyms": ["Pamatay-apoy"],
+      "example": "Nag-ipon sila ng gatong para sa pagluluto."
+    },
+    {
+      "word": "Gahol",
+      "pronunciation": "ga-hol",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Kapos o kulang sa oras o iba pang kinakailangan.",
+      "synonyms": ["Kapos", "Kulang", "Salat"],
+      "antonyms": ["Sapat", "Masagana"],
+      "example": "Gahol sila sa oras kaya nagmadali silang tapusin ang gawain."
+    },
+    {
+      "word": "Gahaman",
+      "pronunciation": "ga-ha-man",
+      "part_of_speech": "Pang-uri / Pangngalan",
+      "meaning": "Taong labis ang pagnanasa sa pera, kapangyarihan, o pag-aari.",
+      "synonyms": ["Ganid", "Sakim", "Matakaw"],
+      "antonyms": ["Mapagbigay", "Mapagkawanggawa"],
+      "example": "Hindi dapat maging gahaman sa mga bagay na hindi naman kailangan."
+    },
+    {
+      "word": "Gawad",
+      "pronunciation": "ga-wad",
+      "part_of_speech": "Pangngalan / Pandiwa",
+      "meaning": "Pagbibigay ng parangal, pagkilala, o gantimpala sa isang tao.",
+      "synonyms": ["Parangal", "Pagkilala", "Gantimpala"],
+      "antonyms": ["Pagkakait", "Pag-aalis ng pagkilala"],
+      "example": "Ginawaran siya ng parangal dahil sa kaniyang natatanging ambag."
+    },
+    {
+      "word": "Gawa",
+      "pronunciation": "ga-wa",
+      "part_of_speech": "Pangngalan / Pandiwa",
+      "meaning": "Bagay na nilikha o isinagawa sa pamamagitan ng kilos, kakayahan, o pagsisikap.",
+      "synonyms": ["Likha", "Katha", "Pagkilos"],
+      "antonyms": ["Pagpapabaya", "Hindi paggawa"],
+      "example": "Ipinagmamalaki niya ang kaniyang sariling gawa."
+    },
+    {
+      "word": "Gawi",
+      "pronunciation": "ga-wi",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Nakasanayang paraan ng pagkilos o pag-uugali.",
+      "synonyms": ["Kaugalian", "Nakagawian", "Asal"],
+      "antonyms": ["Pagbabago ng asal"],
+      "example": "Magandang gawi ang paggalang sa nakatatanda."
+    },
+    {
+      "word": "Gilas",
+      "pronunciation": "gi-las",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kahusayan, liksi, o kahanga-hangang paraan ng pagkilos.",
+      "synonyms": ["Husay", "Liksi", "Galing"],
+      "antonyms": ["Kawalang-kasanayan", "Kakulangan sa husay"],
+      "example": "Ipinakita ng manlalaro ang kaniyang gilas sa paligsahan."
+    },
+    {
+      "word": "Giliw",
+      "pronunciation": "gi-liw",
+      "part_of_speech": "Pangngalan / Pang-uri",
+      "meaning": "Taong minamahal o pinahahalagahan; maaari ring tumukoy sa damdamin ng pagmamahal.",
+      "synonyms": ["Sinta", "Irog", "Mahal"],
+      "antonyms": ["Kaaway", "Kinamumuhian"],
+      "example": "Tinawag niya ang kaniyang anak na aking giliw."
+    },
+    {
+      "word": "Ginhawa",
+      "pronunciation": "gin-ha-wa",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kalagayan ng pagiging magaan, panatag, at malaya sa hirap o alalahanin.",
+      "synonyms": ["Kaginhawahan", "Kapanatagan", "Kagaanan"],
+      "antonyms": ["Hirap", "Paghihirap", "Pasanin"],
+      "example": "Nagdulot ng ginhawa ang kaniyang tulong sa pamilya."
+    },
+    {
+      "word": "Giting",
+      "pronunciation": "gi-ting",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Tapang at katatagan ng loob sa pagharap sa panganib o pagsubok.",
+      "synonyms": ["Kagitingan", "Katapangan", "Lakas ng loob"],
+      "antonyms": ["Kaduwagan", "Karuwagan"],
+      "example": "Ipinakita ng mga bayani ang kanilang giting."
+    },
+    {
+      "word": "Gitna",
+      "pronunciation": "git-na",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Bahaging nasa pagitan ng dalawang dulo o magkabilang panig.",
+      "synonyms": ["Sentro", "Kalagitnaan", "Pusod"],
+      "antonyms": ["Gilid", "Dulo", "Hangganan"],
+      "example": "Umupo siya sa gitna ng dalawang magkakaibigan."
+    },
+    {
+      "word": "Gubat",
+      "pronunciation": "gu-bat",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Malawak na lugar na hitik sa mga puno, halaman, at hayop.",
+      "synonyms": ["Kagubatan", "Kakahuyan"],
+      "antonyms": ["Kapatagan", "Disyerto"],
+      "example": "Maraming ibon ang naninirahan sa gubat."
+    },
+    {
+      "word": "Guhit",
+      "pronunciation": "gu-hit",
+      "part_of_speech": "Pangngalan / Pandiwa",
+      "meaning": "Markang nalilikha sa pamamagitan ng pagguhit o pagdaan ng isang bagay sa ibabaw.",
+      "synonyms": ["Linya", "Drowing", "Dibuho"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Maingat niyang ginawa ang bawat guhit sa papel."
+    },
+    {
+      "word": "Gulat",
+      "pronunciation": "gu-lat",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Biglaan at matinding reaksiyon sa isang hindi inaasahang pangyayari.",
+      "synonyms": ["Pagkabigla", "Pagkagulat", "Pagkagitla"],
+      "antonyms": ["Kapanatagan", "Pagiging handa"],
+      "example": "Napatalon siya sa gulat nang biglang may kumatok."
+    },
+    {
+      "word": "Gulong",
+      "pronunciation": "gu-long",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Bilog na bahagi ng sasakyan o makina na umiikot upang mapadali ang pag-usad.",
+      "synonyms": ["Ruweda", "Roda"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Nasira ang gulong ng bisikleta."
+    },
+    {
+      "word": "Gupit",
+      "pronunciation": "gu-pit",
+      "part_of_speech": "Pangngalan / Pandiwa",
+      "meaning": "Pagputol o pagbabawas ng haba ng buhok, tela, papel, o iba pang bagay.",
+      "synonyms": ["Tabas", "Putol", "Pagtabas"],
+      "antonyms": ["Pagpahaba"],
+      "example": "Nagpagupit siya ng buhok bago magsimula ang klase."
+    },
+    {
+      "word": "Gutom",
+      "pronunciation": "gu-tom",
+      "part_of_speech": "Pangngalan / Pang-uri",
+      "meaning": "Pangangailangan ng katawan sa pagkain.",
+      "synonyms": ["Pagkagutom", "Pagkalam"],
+      "antonyms": ["Kabundatan", "Pagkabundat"],
+      "example": "Nakaramdam siya ng gutom matapos ang mahabang paglalakad."
+    },
+    {
+      "word": "Gunita",
+      "pronunciation": "gu-ni-ta",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Alaala o pagbabalik sa isip ng isang tao, pangyayari, o karanasan.",
+      "synonyms": ["Alaala", "Pag-alaala", "Paggunita"],
+      "antonyms": ["Pagkalimot", "Limot"],
+      "example": "Mananatili sa kaniyang gunita ang masasayang araw ng kabataan."
+    },
+    {
+      "word": "Guniguni",
+      "pronunciation": "gu-ni-gu-ni",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Larawang nabubuo sa isip na maaaring hindi tunay o bunga lamang ng imahinasyon.",
+      "synonyms": ["Imahinasyon", "Guni-guni", "Kathang-isip"],
+      "antonyms": ["Katotohanan", "Realidad"],
+      "example": "Ang kaniyang nakita ay maaaring guniguni lamang."
+    },
+    {
+      "word": "Gunamgunam",
+      "pronunciation": "gu-nam-gu-nam",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Malalim at paulit-ulit na pag-iisip o pagbubulay-bulay tungkol sa isang bagay.",
+      "synonyms": ["Pagmumuni-muni", "Pagninilay", "Pagbubulay-bulay"],
+      "antonyms": ["Kawalan ng pag-iisip", "Pagwawalang-bahala"],
+      "example": "Naupo siya sa tabi ng bintana sa gitna ng gunamgunam."
+    },
+    {
+      "word": "Gusali",
+      "pronunciation": "gu-sa-li",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Istrukturang itinayo upang magsilbing tirahan, tanggapan, paaralan, o iba pang pasilidad.",
+      "synonyms": ["B gusali", "Istruktura", "Edipisyo"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Matayog ang gusali sa gitna ng lungsod."
+    },
+    {
+      "word": "Guro",
+      "pronunciation": "gu-ro",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Taong nagtuturo at gumagabay sa pagkatuto ng mga mag-aaral.",
+      "synonyms": ["Titser", "Tagapagturo", "Maestro"],
+      "antonyms": ["Mag-aaral"],
+      "example": "Nagbigay ng malinaw na paliwanag ang guro."
+    },
+    {
+      "word": "Gulo",
+      "pronunciation": "gu-lo",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kalagayan ng kawalan ng kaayusan, pagkakasundo, o katahimikan.",
+      "synonyms": ["Kaguluhan", "Alitan", "Kalituhan"],
+      "antonyms": ["Kaayusan", "Kapayapaan", "Katiwasayan"],
+      "example": "Sinikap nilang ayusin ang gulo sa kanilang samahan."
+    },
+    {
+      "word": "Gusot",
+      "pronunciation": "gu-sot",
+      "part_of_speech": "Pangngalan / Pang-uri",
+      "meaning": "Tupi o lukot sa tela o papel; maaari ring tumukoy sa suliraning mahirap ayusin.",
+      "synonyms": ["Lukot", "Tupi", "Suliranin"],
+      "antonyms": ["Kinis", "Katuwirán"],
+      "example": "May gusot ang kaniyang uniporme."
+    }
+  ]
+}
+
+

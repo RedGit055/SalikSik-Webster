@@ -1,0 +1,232 @@
+
+{
+  "letter": "M",
+  "words": [
+    {
+      "word": "Marahuyo",
+      "pronunciation": "ma-ra-hu-yo",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Mahumaling o mabighani dahil sa kagandahan o kapangyarihan ng isang bagay.",
+      "synonyms": ["Mabighani", "Mahumaling", "Maak it"],
+      "antonyms": ["Mawalan ng interes", "Umayaw"],
+      "example": "Marahuyo ka sa ganda ng tanawing iyon."
+    },
+    {
+      "word": "Marilag",
+      "pronunciation": "ma-ri-lag",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Napakaganda, kaakit-akit, at kahanga-hanga.",
+      "synonyms": ["Marikit", "Maganda", "Kaakit-akit"],
+      "antonyms": ["Pangit", "Hindi kaaya-aya"],
+      "example": "Marilag ang tanawin sa tuktok ng bundok."
+    },
+    {
+      "word": "Marubdob",
+      "pronunciation": "ma-rub-dob",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Matindi at taimtim na nadarama, lalo na sa damdamin.",
+      "synonyms": ["Matindi", "Taos-puso", "Masidhi"],
+      "antonyms": ["Mababaw", "Mahina", "Walang sigla"],
+      "example": "Marubdob ang kaniyang pagmamahal sa bayan."
+    },
+    {
+      "word": "Marahil",
+      "pronunciation": "ma-ra-hil",
+      "part_of_speech": "Pang-abay",
+      "meaning": "Salitang nagpapahayag ng posibilidad o pag-aakala.",
+      "synonyms": ["Marahil nga", "Baka", "Posible"],
+      "antonyms": ["Tiyak", "Sigurado"],
+      "example": "Marahil ay darating siya bukas."
+    },
+    {
+      "word": "Mabanaag",
+      "pronunciation": "ma-ba-na-ag",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Bahagyang makita o mapansin ang isang bagay.",
+      "synonyms": ["Masulyapan", "Masilayan", "Mapansin"],
+      "antonyms": ["Mawala sa paningin", "Malimutan"],
+      "example": "Mabanaag sa kaniyang mukha ang tuwa."
+    },
+    {
+      "word": "Mabalisa",
+      "pronunciation": "ma-ba-li-sa",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Makaramdam ng pagkabalisa o kawalan ng kapanatagan.",
+      "synonyms": ["Mabalisa", "Mabagabag", "Mabalisa ang loob"],
+      "antonyms": ["Mapanatag", "Mapayapa"],
+      "example": "Huwag kang mabalisa sa maliit na pagkakamali."
+    },
+    {
+      "word": "Mabini",
+      "pronunciation": "ma-bi-ni",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Mahinhin, maayos, at maingat kumilos o magsalita.",
+      "synonyms": ["Mahinhin", "Maamo", "Disente"],
+      "antonyms": ["Magaspang", "Palaaway"],
+      "example": "Mabini siyang makitungo sa matatanda."
+    },
+    {
+      "word": "Makisig",
+      "pronunciation": "ma-ki-sig",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Kaaya-aya at kahanga-hanga ang tindig o anyo.",
+      "synonyms": ["Marikit", "Marangal ang tindig", "Kaaya-aya"],
+      "antonyms": ["Hindi kaaya-aya", "Alanganin ang tindig"],
+      "example": "Makisig ang kaniyang tindig sa entablado."
+    },
+    {
+      "word": "Malaon",
+      "pronunciation": "ma-la-on",
+      "part_of_speech": "Pang-uri / Pang-abay",
+      "meaning": "Matagal na panahon o nagtagal.",
+      "synonyms": ["Matagal", "Mahabang panahon", "Pangmatagalan"],
+      "antonyms": ["Panandalian", "Maikli"],
+      "example": "Malaon na silang magkakilala."
+    },
+    {
+      "word": "Malirip",
+      "pronunciation": "ma-li-rip",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Maunawaan o maunawaan nang malalim ang isang bagay.",
+      "synonyms": ["Maunawaan", "Mabatid", "Maisip"],
+      "antonyms": ["Hindi maunawaan", "Malito"],
+      "example": "Hindi madaling malirip ang tunay na kahulugan ng tula."
+    },
+    {
+      "word": "Malumanay",
+      "pronunciation": "ma-lu-ma-nay",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Mahinahon, banayad, at hindi marahas.",
+      "synonyms": ["Mahinahon", "Banayad", "Maamo"],
+      "antonyms": ["Marahas", "Mabagsik", "Magaspang"],
+      "example": "Malumanay ang kaniyang pananalita."
+    },
+    {
+      "word": "Mapanglaw",
+      "pronunciation": "ma-pang-law",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Malungkot, malumbay, o walang sigla.",
+      "synonyms": ["Malungkot", "Malumbay", "Mapanglawin"],
+      "antonyms": ["Masaya", "Masigla", "Maalab ang diwa"],
+      "example": "Mapanglaw ang paligid matapos ang ulan."
+    },
+    {
+      "word": "Mapagkandili",
+      "pronunciation": "ma-pag-kan-di-li",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Mahilig mag-aruga at magmalasakit sa kapwa.",
+      "synonyms": ["Mapag-aruga", "Mapagkalinga", "Maasikaso"],
+      "antonyms": ["Mapagpabaya", "Walang malasakit"],
+      "example": "Mapagkandili ang kaniyang ina sa kanilang pamilya."
+    },
+    {
+      "word": "Mapagkumbaba",
+      "pronunciation": "ma-pag-kum-ba-ba",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Hindi mayabang at marunong magpakumbaba.",
+      "synonyms": ["Maalalahanin", "Mahinhin", "Hindi mapagmataas"],
+      "antonyms": ["Mayabang", "Palalo", "Mapagmataas"],
+      "example": "Nananatili siyang mapagkumbaba sa kabila ng tagumpay."
+    },
+    {
+      "word": "Mapanglaw",
+      "pronunciation": "ma-pang-law",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Nagpapahiwatig ng lungkot o kawalan ng kasiyahan.",
+      "synonyms": ["Malumbay", "Malungkot", "Matamlay"],
+      "antonyms": ["Masigla", "Masaya", "Makulay"],
+      "example": "Mapanglaw ang kaniyang mga mata habang nag-iisa."
+    },
+    {
+      "word": "Maramdamin",
+      "pronunciation": "ma-ram-da-min",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Madaling makaramdam o maantig ang damdamin.",
+      "synonyms": ["Sensitibo", "Madaling masaktan", "Emosyonal"],
+      "antonyms": ["Matatag ang damdamin", "Hindi madaling maantig"],
+      "example": "Maramdamin siya kaya maingat siyang pumili ng salita."
+    },
+    {
+      "word": "Masalimuot",
+      "pronunciation": "ma-sa-li-mu-ot",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Mahirap unawain dahil sa dami ng bahagi o komplikasyon.",
+      "synonyms": ["Komplikado", "Magulo", "Mahirap"],
+      "antonyms": ["Payak", "Simple", "Madali"],
+      "example": "Masalimuot ang suliraning kanilang kinakaharap."
+    },
+    {
+      "word": "Masidhi",
+      "pronunciation": "ma-sid-hi",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Lubhang matindi o malalim ang damdamin, hangarin, o pagnanais.",
+      "synonyms": ["Matindi", "Marubdob", "Taos"],
+      "antonyms": ["Mahina", "Mababaw", "Banayad"],
+      "example": "Masidhi ang kaniyang hangaring makatulong."
+    },
+    {
+      "word": "Mithi",
+      "pronunciation": "mit-hi",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pangarap o ninanais na makamit.",
+      "synonyms": ["Hangarin", "Pangarap", "Adhikain"],
+      "antonyms": ["Pagsuko", "Kawalan ng layunin"],
+      "example": "Mithi niyang makapag-aral sa ibang bansa."
+    },
+    {
+      "word": "Mithiin",
+      "pronunciation": "mit-hi-in",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Isang layunin o hangaring pinagsisikapang matupad.",
+      "synonyms": ["Adhikain", "Layunin", "Pangarap"],
+      "antonyms": ["Kawalan ng layunin", "Pagsuko"],
+      "example": "Ang makatulong sa bayan ang kaniyang mithiin."
+    },
+    {
+      "word": "Muni-muni",
+      "pronunciation": "mu-ni-mu-ni",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Tahimik at malalim na pag-iisip o pagbubulay-bulay.",
+      "synonyms": ["Pagninilay", "Pagbubulay-bulay", "Pag-iisip"],
+      "antonyms": ["Pagwawalang-isip", "Pagiging padalos-dalos"],
+      "example": "Naglaan siya ng oras sa muni-muni."
+    },
+    {
+      "word": "Marubdobin",
+      "pronunciation": "ma-rub-do-bin",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Walang matibay na batayan bilang karaniwang pandiwa; hindi isinasama sa talaan.",
+      "synonyms": "Walang kasingkahulugan",
+      "antonyms": "Walang kasalungat",
+      "example": "Hindi ginagamit bilang pamantayang salita."
+    },
+    {
+      "word": "Malaya",
+      "pronunciation": "ma-la-ya",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Walang pumipigil o gumagapos sa kilos at pagpapasya.",
+      "synonyms": ["Malaya sa pagpili", "May kalayaan", "Pinalaya"],
+      "antonyms": ["Bihag", "Alipin", "Gapos"],
+      "example": "Malaya siyang pumili ng landas na tatahakin."
+    },
+    {
+      "word": "Masinop",
+      "pronunciation": "ma-si-nop",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Maingat, matipid, at maayos sa paggamit o pangangalaga ng mga bagay.",
+      "synonyms": ["Matipid", "Maingat", "Maayos"],
+      "antonyms": ["Waldas", "Pabaya", "Magastos"],
+      "example": "Masinop siya sa paggamit ng kaniyang baon."
+    },
+    {
+      "word": "Marikit",
+      "pronunciation": "ma-ri-kit",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Maganda at kaaya-aya sa paningin.",
+      "synonyms": ["Marilag", "Maganda", "Kaakit-akit"],
+      "antonyms": ["Pangit", "Hindi kaaya-aya"],
+      "example": "Marikit ang mga bulaklak sa hardin."
+    }
+  ]
+}
+

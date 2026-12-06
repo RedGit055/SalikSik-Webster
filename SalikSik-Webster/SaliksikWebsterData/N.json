@@ -1,0 +1,187 @@
+
+{
+  "letter": "N",
+  "words": [
+    {
+      "word": "Nababatid",
+      "pronunciation": "na-ba-ba-tid",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Nalalaman o nauunawaan ang isang impormasyon.",
+      "synonyms": ["Nalalaman", "Nauunawaan", "Nakikilala"],
+      "antonyms": ["Hindi nalalaman", "Hindi nauunawaan"],
+      "example": "Nababatid niya ang tunay na dahilan ng pangyayari."
+    },
+    {
+      "word": "Nag-aalab",
+      "pronunciation": "nag-a-a-lab",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Matinding nagliliyab; maaari ring tumukoy sa matinding damdamin.",
+      "synonyms": ["Nag-aapoy", "Naglalagablab", "Nag-aalab ang damdamin"],
+      "antonyms": ["Naghihina", "Napapawi"],
+      "example": "Nag-aalab ang kaniyang pagmamahal sa bayan."
+    },
+    {
+      "word": "Naglalaho",
+      "pronunciation": "nag-la-la-ho",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Unti-unting nawawala o hindi na nakikita.",
+      "synonyms": ["Nawawala", "Nagmamaliw", "Napapawi"],
+      "antonyms": ["Lumilitaw", "Nagpapakita"],
+      "example": "Naglalaho ang hamog habang sumisikat ang araw."
+    },
+    {
+      "word": "Naghihinagpis",
+      "pronunciation": "nag-hi-hi-nag-pis",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Nakadarama ng matinding kalungkutan o dalamhati.",
+      "synonyms": ["Nagdadalamhati", "Nagluluksa", "Nalulungkot"],
+      "antonyms": ["Nagagalak", "Natutuwa"],
+      "example": "Naghihinagpis ang pamilya sa kanilang pagkawala."
+    },
+    {
+      "word": "Naghihimutok",
+      "pronunciation": "nag-hi-hi-mu-tok",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Nagpapahayag ng sama ng loob, hinanakit, o matinding reklamo.",
+      "synonyms": ["Nagrereklamo", "Naghihinanakit", "Nagdadalamhati"],
+      "antonyms": ["Nagpapasalamat", "Nasiyahan"],
+      "example": "Naghihimutok siya dahil sa hindi makatarungang pasiya."
+    },
+    {
+      "word": "Nagkakaisa",
+      "pronunciation": "nag-ka-ka-i-sa",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Nagkakaroon ng pagkakasundo at sama-samang pagkilos.",
+      "synonyms": ["Nagtutulungan", "Nagkakasundo", "Nagsasanib-puwersa"],
+      "antonyms": ["Nagkakawatak-watak", "Nag-aaway"],
+      "example": "Nagkakaisa ang mga mamamayan para sa kapayapaan."
+    },
+    {
+      "word": "Nakagisnan",
+      "pronunciation": "na-ka-gis-nan",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Nakasanayan o nakamulatan mula pagkabata o sa isang pamayanan.",
+      "synonyms": ["Nakasanayan", "Natutuhan mula pagkabata", "Nakamulatan"],
+      "antonyms": ["Bago sa paningin", "Hindi nakasanayan"],
+      "example": "Paggalang sa matatanda ang kaugaliang nakagisnan niya."
+    },
+    {
+      "word": "Nakalulunos",
+      "pronunciation": "na-ka-lu-lu-nos",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Lubhang nakaaawa at nakapagdudulot ng matinding lungkot.",
+      "synonyms": ["Kalunos-lunos", "Nakaaawa", "Kaawa-awa"],
+      "antonyms": ["Kahanga-hanga", "Nakagagalak"],
+      "example": "Nakalulunos ang sinapit ng mga nasalanta."
+    },
+    {
+      "word": "Nangungulila",
+      "pronunciation": "na-ngu-ngu-li-la",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Nakadarama ng pananabik o lungkot dahil sa pagkawala o pagkakalayo sa isang minamahal.",
+      "synonyms": ["Nananabik", "Naghahangad na makasama", "Nalulungkot"],
+      "antonyms": ["Nasasabik na kasama", "Masaya sa piling"],
+      "example": "Nangungulila siya sa kaniyang pamilya."
+    },
+    {
+      "word": "Nasasambit",
+      "pronunciation": "na-sa-sam-bit",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Nabibigkas o nasasabi sa pamamagitan ng salita.",
+      "synonyms": ["Nasasabi", "Nabibigkas", "Naisasambit"],
+      "antonyms": ["Naitatago", "Hindi masabi"],
+      "example": "Hindi niya nasasambit ang tunay niyang nararamdaman."
+    },
+    {
+      "word": "Ninanais",
+      "pronunciation": "ni-na-na-is",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Gustong makamit, makuha, o mangyari.",
+      "synonyms": ["Minimithi", "Hangad", "Nais"],
+      "antonyms": ["Tinatanggihan", "Iniiwasan"],
+      "example": "Ninanais niyang magkaroon ng payapang buhay."
+    },
+    {
+      "word": "Ninuno",
+      "pronunciation": "ni-nu-no",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Taong pinagmulan ng isang angkan o lahi mula sa mga naunang salinlahi.",
+      "synonyms": ["Pandayuhan", "Pinagmulan ng angkan", "Kanunu-nunuan"],
+      "antonyms": ["Inapo", "Inanak", "Salinlahi"],
+      "example": "Ipinagmamalaki natin ang mga pamana ng ating mga ninuno."
+    },
+    {
+      "word": "Ningas",
+      "pronunciation": "ni-ngas",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Apoy o alab; maaari ring tumukoy sa panandaliang sigasig.",
+      "synonyms": ["Alab", "Liyab", "Siklab"],
+      "antonyms": ["Baga", "Abo", "Pagkapawi ng apoy"],
+      "example": "Naging ningas lamang ang kaniyang sigasig sa proyekto."
+    },
+    {
+      "word": "Ningning",
+      "pronunciation": "ning-ning",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Matingkad na kislap o liwanag.",
+      "synonyms": ["Kinang", "Kislap", "Luningning"],
+      "antonyms": ["Kadiliman", "Kawalan ng liwanag"],
+      "example": "Kapansin-pansin ang ningning ng mga bituin."
+    },
+    {
+      "word": "Niyuyurakan",
+      "pronunciation": "ni-yu-yu-ra-kan",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Tinatrato nang walang paggalang o niyuyurakan ang dangal at karapatan.",
+      "synonyms": ["Hinahamak", "Inaapi", "Ibinababa ang dangal"],
+      "antonyms": ["Iginagalang", "Pinahahalagahan"],
+      "example": "Hindi dapat niyuyurakan ang karapatan ng sinuman."
+    },
+    {
+      "word": "Natatangi",
+      "pronunciation": "na-ta-tang-i",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Naiiba sa iba dahil sa natatanging katangian o kahalagahan.",
+      "synonyms": ["Bukod-tangi", "Naiiba", "Bukod sa lahat"],
+      "antonyms": ["Karaniwan", "Pangkaraniwan"],
+      "example": "Natatangi ang kaniyang ambag sa pamayanan."
+    },
+    {
+      "word": "Nauukol",
+      "pronunciation": "na-u-u-kol",
+      "part_of_speech": "Pandiwa / Pang-uri",
+      "meaning": "Tumutukoy o may kaugnayan sa isang bagay o tao.",
+      "synonyms": ["May kinalaman", "Nauugnay", "Tumutukoy"],
+      "antonyms": ["Walang kaugnayan", "Hindi saklaw"],
+      "example": "Ang tuntuning ito ay nauukol sa lahat ng mag-aaral."
+    },
+    {
+      "word": "Nagpupunyagi",
+      "pronunciation": "nag-pu-pu-nya-gi",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Masigasig na nagsisikap upang makamit ang isang layunin sa kabila ng mga pagsubok.",
+      "synonyms": ["Nagsisikap", "Nagpupursigi", "Nagsusumikap"],
+      "antonyms": ["Sumusuko", "Nanghihina ang loob"],
+      "example": "Nagpupunyagi siya upang matupad ang kaniyang pangarap."
+    },
+    {
+      "word": "Ninilay",
+      "pronunciation": "ni-ni-lay",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Pinag-iisipan o binubulay-bulay nang malalim.",
+      "synonyms": ["Pinagninilayan", "Binubulay-bulay", "Pinag-iisipan"],
+      "antonyms": ["Ipinagwawalang-bahala", "Hindi pinag-iisipan"],
+      "example": "Ninilay niya ang mga aral na natutuhan."
+    },
+    {
+      "word": "Nauupos",
+      "pronunciation": "na-u-u-pos",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Unti-unting nauubos o nawawala, gaya ng kandilang nasusunog.",
+      "synonyms": ["Nauubos", "Nauubuan", "Napapawi"],
+      "antonyms": ["Nadadagdagan", "Napupunan"],
+      "example": "Nauupos ang kandila habang lumilipas ang gabi."
+    }
+  ]
+}
+

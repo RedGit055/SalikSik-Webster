@@ -1,0 +1,664 @@
+{
+  "letter": "D",
+  "words": [
+    {
+      "word": "Daan",
+      "pronunciation": "da-an",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Landas o lugar na dinaraanan upang makarating sa isang pook.",
+      "synonyms": "Lansangan, landas, kalsada",
+      "antonyms": "Walang tuwirang kasalungat",
+      "example": "Malinis ang daan patungo sa paaralan."
+    },
+    {
+      "word": "Dagat",
+      "pronunciation": "da-gat",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Malawak na anyong tubig-alat na bahagi ng karagatan.",
+      "synonyms": "Karagatan, laot",
+      "antonyms": "Walang tuwirang kasalungat",
+      "example": "Payapa ang dagat tuwing umaga."
+    },
+    {
+      "word": "Dagitab",
+      "pronunciation": "da-gi-tab",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Maliit at mabilis na kislap ng apoy o kuryente.",
+      "synonyms": "Kislap, silahis",
+      "antonyms": "Dilim",
+      "example": "May dagitab na nakita sa kawad."
+    },
+    {
+      "word": "Dagok",
+      "pronunciation": "da-gok",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Mabigat na pagsubok o hindi inaasahang kapahamakan.",
+      "synonyms": "Sakuna, dagok ng kapalaran, pagsubok",
+      "antonyms": "Tagumpay, ginhawa",
+      "example": "Isang malaking dagok sa pamilya ang kanilang pagkawala."
+    },
+    {
+      "word": "Dagta",
+      "pronunciation": "dag-ta",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Malagkit na katas na nagmumula sa ilang halaman o puno.",
+      "synonyms": "Malagkit na katas, dagta ng puno",
+      "antonyms": "Walang tuwirang kasalungat",
+      "example": "Dumikit sa aking kamay ang dagta ng puno."
+    },
+    {
+      "word": "Dahas",
+      "pronunciation": "da-has",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Paggamit ng puwersa o pananakit upang mapasunod ang iba.",
+      "synonyms": "Karahasan, kalupitan, puwersa",
+      "antonyms": "Kapayapaan, kabaitan",
+      "example": "Hindi dapat pairalin ang dahas sa paglutas ng alitan."
+    },
+    {
+      "word": "Dahon",
+      "pronunciation": "da-hon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Bahagi ng halaman na karaniwang tumutulong sa paggawa ng pagkain nito.",
+      "synonyms": "Luntiang bahagi ng halaman",
+      "antonyms": "Walang tuwirang kasalungat",
+      "example": "Nalagas ang mga dahon ng puno."
+    },
+    {
+      "word": "Daing",
+      "pronunciation": "da-ing",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagpapahayag ng sakit, lungkot, o paghihirap sa pamamagitan ng panaghoy.",
+      "synonyms": "Himutok, panaghoy, reklamo",
+      "antonyms": "Papuri, pasasalamat",
+      "example": "Narinig ang daing ng matandang lalaki."
+    },
+    {
+      "word": "Dakila",
+      "pronunciation": "da-ki-la",
+      "part_of_speech": "Pang-uri",
+      "meaning": "May mataas na karangalan, kabutihan, o kahalagahan.",
+      "synonyms": "Marangal, bantog, tanyag",
+      "antonyms": "Hamâ, karaniwan",
+      "example": "Dakila ang taong inuuna ang kapakanan ng iba."
+    },
+    {
+      "word": "Dakip",
+      "pronunciation": "da-kip",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagkuha o pag-aresto sa isang tao.",
+      "synonyms": "Huli, aresto, pagdakma",
+      "antonyms": "Pagpapalaya, paglaya",
+      "example": "Naganap ang dakip matapos ang imbestigasyon."
+    },
+    {
+      "word": "Dakot",
+      "pronunciation": "da-kot",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Dami ng bagay na kayang hawakan sa isang palad.",
+      "synonyms": "Kurot, kaunting dami",
+      "antonyms": "Walang tuwirang kasalungat",
+      "example": "Isang dakot na bigas ang inilagay niya sa mangkok."
+    },
+    {
+      "word": "Dalaga",
+      "pronunciation": "da-la-ga",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Babaeng nasa hustong gulang na hindi pa nag-aasawa.",
+      "synonyms": "Binibini, mutya",
+      "antonyms": "Walang tuwirang kasalungat",
+      "example": "Ang dalaga ay mahusay umawit."
+    },
+    {
+      "word": "Dalangin",
+      "pronunciation": "da-la-ngin",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Taos-pusong pakiusap o panalangin sa Maykapal.",
+      "synonyms": "Panalangin, pagsusumamo, pakiusap",
+      "antonyms": "Walang tuwirang kasalungat",
+      "example": "Kaligtasan ng pamilya ang kaniyang dalangin."
+    },
+    {
+      "word": "Dalanghita",
+      "pronunciation": "da-lang-hi-ta",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Uri ng maliit na prutas na kahawig ng kahel at may maasim-asim na lasa.",
+      "synonyms": "Munting kahel",
+      "antonyms": "Walang tuwirang kasalungat",
+      "example": "Bumili kami ng sariwang dalanghita sa palengke."
+    },
+    {
+      "word": "Dalaw",
+      "pronunciation": "da-law",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagpunta sa isang tao o lugar upang makipagkita.",
+      "synonyms": "Bista, pagbisita, pagdalaw",
+      "antonyms": "Pag-alis",
+      "example": "Masaya ang kaniyang dalaw sa aming tahanan."
+    },
+    {
+      "word": "Dalisay",
+      "pronunciation": "da-li-say",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Walang bahid ng karumihan; wagas at malinis.",
+      "synonyms": "Busilak, wagas, malinis",
+      "antonyms": "Marumi, marungis, huwad",
+      "example": "Dalisay ang pagmamahal ng isang ina."
+    },
+    {
+      "word": "Dalita",
+      "pronunciation": "da-li-ta",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kalagayan ng matinding kahirapan o kasalatan sa buhay.",
+      "synonyms": "Kahirapan, karalitaan, hikahos",
+      "antonyms": "Kasaganaan, karangyaan",
+      "example": "Naranasan ng pamilya ang dalita noong kanilang kabataan."
+    },
+    {
+      "word": "Dalamhati",
+      "pronunciation": "da-lam-ha-ti",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Matindi at malalim na kalungkutan dahil sa pagkawala o paghihirap.",
+      "synonyms": "Pighati, lumbay, hinagpis",
+      "antonyms": "Tuwa, ligaya, galak",
+      "example": "Hindi maikubli ang kaniyang dalamhati."
+    },
+    {
+      "word": "Dalumat",
+      "pronunciation": "da-lu-mat",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Malalim na pag-iisip o pag-unawa sa isang konsepto o kaisipan.",
+      "synonyms": "Kaisipan, konsepto, pagninilay",
+      "antonyms": "Kawalan ng pag-unawa",
+      "example": "Mahalaga ang dalumat sa pag-aaral ng pilosopiya."
+    },
+    {
+      "word": "Dalubhasa",
+      "pronunciation": "da-lub-ha-sa",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Taong may malawak at malalim na kaalaman sa isang larangan.",
+      "synonyms": "Eksperto, dalubguro, espesyalista",
+      "antonyms": "Baguhan, walang karanasan",
+      "example": "Dalubhasa siya sa kasaysayan ng Pilipinas."
+    },
+    {
+      "word": "Daluyong",
+      "pronunciation": "da-lu-yong",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Malakas at mataas na alon sa dagat.",
+      "synonyms": "Malaking alon, hampas ng alon",
+      "antonyms": "Payapang tubig",
+      "example": "Nagbabala ang mga mangingisda dahil sa daluyong."
+    },
+    {
+      "word": "Damdamin",
+      "pronunciation": "dam-da-min",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Panloob na pakiramdam o emosyon ng isang tao.",
+      "synonyms": "Emosyon, pakiramdam, saloobin",
+      "antonyms": "Kawalan ng pakiramdam",
+      "example": "Mahalagang igalang ang damdamin ng bawat isa."
+    },
+    {
+      "word": "Dami",
+      "pronunciation": "da-mi",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Bilang o sukat ng mga bagay o tao.",
+      "synonyms": "Karami, bilang, sukat",
+      "antonyms": "Kakaunti, kaunti",
+      "example": "Hindi ko inaasahan ang dami ng mga dumalo."
+    },
+    {
+      "word": "Damo",
+      "pronunciation": "da-mo",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Mababang halamang karaniwang tumutubo sa lupa.",
+      "synonyms": "Damulag, halamang-ligaw",
+      "antonyms": "Walang tuwirang kasalungat",
+      "example": "Mataas na ang damo sa aming bakuran."
+    },
+    {
+      "word": "Dampi",
+      "pronunciation": "dam-pi",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Banayad o marahang pagdikit sa isang bagay.",
+      "synonyms": "Haplos, bahagyang hawak, salat",
+      "antonyms": "Malakas na tulak",
+      "example": "Ramdam ko ang dampi ng malamig na hangin."
+    },
+    {
+      "word": "Dampot",
+      "pronunciation": "dam-pot",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagkuha o pag-angat ng isang bagay gamit ang kamay.",
+      "synonyms": "Pulot, kuha, angat",
+      "antonyms": "Bitaw, hulog",
+      "example": "Isang dampot ng buhangin ang kinuha niya."
+    },
+    {
+      "word": "Danak",
+      "pronunciation": "da-nak",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Maraming likido na umaagos o bumubuhos nang tuluy-tuloy.",
+      "synonyms": "Daloy, agos, pagbuhos",
+      "antonyms": "Pagkatuyo, pagtigil ng agos",
+      "example": "Danak ang tubig mula sa sirang tubo."
+    },
+    {
+      "word": "Dangal",
+      "pronunciation": "da-ngal",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagpapahalaga sa sariling pagkatao at mabuting reputasyon.",
+      "synonyms": "Karangalan, puri, integridad",
+      "antonyms": "Kahihiyan, kasiraan",
+      "example": "Iniingatan niya ang dangal ng kanilang pamilya."
+    },
+    {
+      "word": "Dangkal",
+      "pronunciation": "dang-kal",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Sukat ng haba mula sa dulo ng hinlalaki hanggang sa dulo ng hinliliit kapag nakabuka ang kamay.",
+      "synonyms": "Sukat ng palad, dipa ng kamay",
+      "antonyms": "Walang tuwirang kasalungat",
+      "example": "Isang dangkal ang lapad ng kahoy."
+    },
+    {
+      "word": "Dantay",
+      "pronunciation": "dan-tay",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Bahagyang pagsandal o pagpatong sa isang bagay.",
+      "synonyms": "Sandig, salalay",
+      "antonyms": "Paglayo, pag-alis",
+      "example": "Nasa dantay ng dingding ang kaniyang kamay."
+    },
+    {
+      "word": "Dapithapon",
+      "pronunciation": "da-pit-ha-pon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Panahon ng araw bago tuluyang dumilim.",
+      "synonyms": "Takipsilim, paglubog ng araw",
+      "antonyms": "Bukang-liwayway, madaling-araw",
+      "example": "Napakaganda ng langit tuwing dapithapon."
+    },
+    {
+      "word": "Dapo",
+      "pronunciation": "da-po",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Uri ng halamang tumutubo sa sanga o katawan ng ibang halaman.",
+      "synonyms": "Epipitikong halaman",
+      "antonyms": "Walang tuwirang kasalungat",
+      "example": "May halamang dapo sa sanga ng punong mangga."
+    },
+    {
+      "word": "Daplis",
+      "pronunciation": "dap-lis",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Mababaw o bahagyang tama sa ibabaw ng isang bagay.",
+      "synonyms": "Gasgas, bahagyang tama, kaskas",
+      "antonyms": "Malalim na tama",
+      "example": "Daplis lamang ang natamong gasgas ng mesa."
+    },
+    {
+      "word": "Dapa",
+      "pronunciation": "da-pa",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Posisyon ng katawan na nakaharap o nakadikit ang harapan sa lupa.",
+      "synonyms": "Padapa, nakatihaya ang likod",
+      "antonyms": "Tayo, nakatayo",
+      "example": "Nadapa siya habang naglalaro."
+    },
+    {
+      "word": "Darak",
+      "pronunciation": "da-rak",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pinong balat o ipa ng bigas na naihihiwalay sa paggiling.",
+      "synonyms": "Ipa, pinong balat ng palay",
+      "antonyms": "Bigas na nalinis",
+      "example": "Ginagamit ang darak bilang pagkain ng ilang hayop."
+    },
+    {
+      "word": "Dangal-dangal",
+      "pronunciation": "da-ngal-da-ngal",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagtatangkang magpakita ng mataas na pagkatao o karangalan.",
+      "synonyms": "Pagpapakitang-tao, pagkukunwaring marangal",
+      "antonyms": "Pagpapakumbaba, pagiging totoo",
+      "example": "Hindi sapat ang dangal-dangal kung walang mabuting gawa."
+    },
+    {
+      "word": "Dawag",
+      "pronunciation": "da-wag",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Siksik at magulong tumutubong mga halamang ligaw o palumpong.",
+      "synonyms": "Sukal, masukal na halaman",
+      "antonyms": "Malinis na kaparangan",
+      "example": "Mahirap dumaan sa dawag sa gilid ng gubat."
+    },
+    {
+      "word": "Dayo",
+      "pronunciation": "da-yo",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Taong nagmula sa ibang lugar at pansamantalang naroroon.",
+      "synonyms": "Panauhin, bisita, taga-ibang lugar",
+      "antonyms": "Katutubo, lokal",
+      "example": "Malugod na tinanggap ng mga residente ang mga dayo."
+    },
+    {
+      "word": "Dayukdok",
+      "pronunciation": "da-yuk-dok",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Matinding gutom o labis na pangangailangan sa pagkain.",
+      "synonyms": "Gutom na gutom, nagugutom",
+      "antonyms": "Busog, nasaid ang gutom",
+      "example": "Dayukdok na siya matapos ang maghapong paggawa."
+    },
+    {
+      "word": "Dibdib",
+      "pronunciation": "dib-dib",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Bahagi ng katawan na nasa pagitan ng leeg at tiyan.",
+      "synonyms": "Dibdibang bahagi, dibdib ng katawan",
+      "antonyms": "Walang tuwirang kasalungat",
+      "example": "Inilagay niya ang kamay sa kaniyang dibdib."
+    },
+    {
+      "word": "Dilag",
+      "pronunciation": "di-lag",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Taong kinikilala dahil sa kagandahan o kaakit-akit na anyo.",
+      "synonyms": "Mutya, marikit, binibini",
+      "antonyms": "Walang tuwirang kasalungat",
+      "example": "Ang dilag ng kanilang bayan ay hinangaan ng marami."
+    },
+    {
+      "word": "Dilim",
+      "pronunciation": "di-lim",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kalagayang walang sapat na liwanag.",
+      "synonyms": "Kadiliman, karimlan",
+      "antonyms": "Liwanag, kaliwanagan",
+      "example": "Binalot ng dilim ang buong paligid."
+    },
+    {
+      "word": "Dila",
+      "pronunciation": "di-la",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Bahagi ng bibig na ginagamit sa panlasa at pagsasalita.",
+      "synonyms": "Walang tuwirang kasingkahulugan",
+      "antonyms": "Walang tuwirang kasalungat",
+      "example": "Ginagamit ang dila upang malasahan ang pagkain."
+    },
+    {
+      "word": "Dilig",
+      "pronunciation": "di-lig",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagbibigay ng tubig sa mga halaman o lupa.",
+      "synonyms": "Pagdidilig, patubig",
+      "antonyms": "Pagpapatuyo",
+      "example": "Kailangan ng halaman ang regular na dilig."
+    },
+    {
+      "word": "Dusta",
+      "pronunciation": "dus-ta",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pang-iinsulto o paghamak sa dangal ng isang tao.",
+      "synonyms": "Lait, insulto, paghamak",
+      "antonyms": "Papuri, paggalang",
+      "example": "Hindi nararapat ang dusta sa kapwa."
+    },
+    {
+      "word": "Dusa",
+      "pronunciation": "du-sa",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Matinding hirap o paghihirap na nararanasan ng isang tao.",
+      "synonyms": "Paghihirap, pagdurusa, pasakit",
+      "antonyms": "Ginhawa, kaginhawahan",
+      "example": "Naging matatag siya sa kabila ng kaniyang dusa."
+    },
+    {
+      "word": "Duyan",
+      "pronunciation": "du-yan",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Higaan na nakasabit at karaniwang ginagamit sa pagpapatulog ng sanggol.",
+      "synonyms": "Lundayan, duyang pangsanggol",
+      "antonyms": "Walang tuwirang kasalungat",
+      "example": "Mahimbing na natutulog ang sanggol sa duyan."
+    },
+    {
+      "word": "Dungaw",
+      "pronunciation": "du-ngaw",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Pagsilip o pagtingin mula sa bintana o bukana.",
+      "synonyms": "Silip, tanaw, sumilip",
+      "antonyms": "Pag-iwas ng tingin",
+      "example": "Dumungaw siya sa bintana upang tingnan ang ulan."
+    },
+    {
+      "word": "Dunong",
+      "pronunciation": "du-nong",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Malawak na kaalaman at kakayahang umunawa o magpasya nang wasto.",
+      "synonyms": "Karunungan, talino, kaalaman",
+      "antonyms": "Kamangmangan, kahangalan",
+      "example": "Ang dunong ay higit na mahalaga kapag ginagamit sa kabutihan."
+    },
+    {
+      "word": "Dahilan",
+      "pronunciation": "da-hi-lan",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Sanhi o paliwanag kung bakit nangyari ang isang bagay.",
+      "synonyms": "Sanhi, rason, ugat",
+      "antonyms": "Bunga, kinalabasan",
+      "example": "Hindi niya ipinaliwanag ang dahilan ng kaniyang pag-alis."
+    },
+    {
+      "word": "Dahilig",
+      "pronunciation": "da-hi-lig",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagkiling o pagkahilig sa isang bagay.",
+      "synonyms": "Pagkiling, hilig, pagkagusto",
+      "antonyms": "Pag-ayaw, kawalan ng interes",
+      "example": "Kapansin-pansin ang kaniyang dahilig sa panitikan."
+    },
+    {
+      "word": "Dakila",
+      "pronunciation": "da-ki-la",
+      "part_of_speech": "Pang-uri",
+      "meaning": "May mataas na dangal, kabutihan, o kahalagahan.",
+      "synonyms": "Marangal, bantog, tanyag",
+      "antonyms": "Hamâ, kahiya-hiya",
+      "example": "Dakila ang taong naglilingkod nang tapat."
+    },
+    {
+      "word": "Dalisdis",
+      "pronunciation": "da-lis-dis",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pahilis o nakahilig na bahagi ng lupa o bundok.",
+      "synonyms": "Libis, gilid ng burol",
+      "antonyms": "Patag na lupa",
+      "example": "Maingat silang bumaba sa dalisdis ng bundok."
+    },
+    {
+      "word": "Dambuhala",
+      "pronunciation": "dam-bu-ha-la",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Nilalang o bagay na napakalaki.",
+      "synonyms": "Higante, halimaw",
+      "antonyms": "Duwende, maliit na nilalang",
+      "example": "Isang dambuhalang puno ang nakita namin."
+    },
+    {
+      "word": "Dambuhalà",
+      "pronunciation": "dam-bu-ha-la",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Napakalaki o di-pangkaraniwan ang laki.",
+      "synonyms": "Napakalaki, higante",
+      "antonyms": "Munti, maliit",
+      "example": "Dambuhalà ang batong nasa gitna ng kagubatan."
+    },
+    {
+      "word": "Dapog",
+      "pronunciation": "da-pog",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Apoy o baga na ginagamit sa pagluluto o pagpapainit.",
+      "synonyms": "Baga, nagbabagang uling",
+      "antonyms": "Walang tuwirang kasalungat",
+      "example": "Mainit pa ang dapog sa ilalim ng palayok."
+    },
+    {
+      "word": "Darang",
+      "pronunciation": "da-rang",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagkakalantad sa init o sikat ng araw.",
+      "synonyms": "Pagbibilad, pag-iinit",
+      "antonyms": "Pagpapalamig",
+      "example": "Nagbilad siya sa darang ng araw."
+    },
+    {
+      "word": "Dalisay",
+      "pronunciation": "da-li-say",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Wagas, malinis, at walang bahid ng kasamaan.",
+      "synonyms": "Busilak, wagas, marangal",
+      "antonyms": "Marumi, huwad",
+      "example": "Dalisay ang kaniyang hangarin para sa bayan."
+    },
+    {
+      "word": "Daplis",
+      "pronunciation": "dap-lis",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Bahagyang pagtama o pagkiskis sa isang bagay.",
+      "synonyms": "Gasgas, bahagyang tama",
+      "antonyms": "Malalim na tama",
+      "example": "Daplis lamang ang natamo ng kaniyang sasakyan."
+    },
+    {
+      "word": "Daras",
+      "pronunciation": "da-ras",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Bilis o tulin ng pagkilos.",
+      "synonyms": "Bilis, tulin, liksi",
+      "antonyms": "Bagal, kabagalan",
+      "example": "Kapansin-pansin ang daras ng kaniyang pagtakbo."
+    },
+    {
+      "word": "Daramdam",
+      "pronunciation": "da-ram-dam",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Sakit, lungkot, o sama ng loob na nararamdaman.",
+      "synonyms": "Hinagpis, pighati, sama ng loob",
+      "antonyms": "Tuwa, galak",
+      "example": "Hindi niya ipinakita ang kaniyang daramdam."
+    },
+    {
+      "word": "Dapuan",
+      "pronunciation": "da-pu-an",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Pumunta o lumapag sa isang bagay o lugar.",
+      "synonyms": "Lumapag, dumapo",
+      "antonyms": "Lumipad palayo, umalis",
+      "example": "Dumapuan ng paru-paro ang bulaklak."
+    },
+    {
+      "word": "Dumatal",
+      "pronunciation": "du-ma-tal",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Dumating o sumapit sa isang lugar o panahon.",
+      "synonyms": "Sumapit, dumating, lumunsad",
+      "antonyms": "Umalis, lumisan",
+      "example": "Dumatal ang inaasahang panauhin."
+    },
+    {
+      "word": "Dumulog",
+      "pronunciation": "du-mu-log",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Lumapit sa isang tao o tanggapan upang humingi ng tulong.",
+      "synonyms": "Lumapit, sumangguni, humingi ng tulong",
+      "antonyms": "Lumayo, umiwas",
+      "example": "Dumulog siya sa guro upang humingi ng payo."
+    },
+    {
+      "word": "Dumagundong",
+      "pronunciation": "du-ma-gun-dong",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Gumawa ng malakas at umaalingawngaw na tunog.",
+      "synonyms": "Umalingawngaw, umugong",
+      "antonyms": "Tumahimik, humupa",
+      "example": "Dumagundong ang kulog sa kalangitan."
+    },
+    {
+      "word": "Dumatalis",
+      "pronunciation": "du-ma-ta-lis",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Maging matalas o higit na luminaw ang isang bagay.",
+      "synonyms": "Tumalas, luminaw",
+      "antonyms": "Pumupurol, lumabo",
+      "example": "Dumatalis ang kaniyang pag-iisip dahil sa pagsasanay."
+    },
+    {
+      "word": "Dapithapon",
+      "pronunciation": "da-pit-ha-pon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Panahon ng papalubog na araw bago dumating ang gabi.",
+      "synonyms": "Takipsilim, paglubog ng araw",
+      "antonyms": "Bukang-liwayway",
+      "example": "Naglakad sila sa dalampasigan pagsapit ng dapithapon."
+    },
+    {
+      "word": "Dapuan",
+      "pronunciation": "da-pu-an",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Maging pinamamahayan o puntahan ng isang bagay.",
+      "synonyms": "Dalawin, lapagan",
+      "antonyms": "Iwasan, lisanin",
+      "example": "Dumapuan ng sakit ang kaniyang katawan."
+    },
+    {
+      "word": "Dumagsa",
+      "pronunciation": "du-mag-sa",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Maramihang pagdating ng mga tao o bagay sa isang lugar.",
+      "synonyms": "Nagdatingan, nagsidatingan, nagtipon",
+      "antonyms": "Nag-alisan, nagsiuwian",
+      "example": "Dumagsa ang mga mamimili sa pamilihan."
+    },
+    {
+      "word": "Dunong",
+      "pronunciation": "du-nong",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Malalim na kaalaman at karunungan.",
+      "synonyms": "Karunungan, talino, kaalaman",
+      "antonyms": "Kamangmangan, kahangalan",
+      "example": "Ginamit niya ang kaniyang dunong sa paglilingkod."
+    },
+    {
+      "word": "Dukha",
+      "pronunciation": "duk-ha",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Taong salat sa yaman at pangunahing pangangailangan.",
+      "synonyms": "Maralita, mahirap, hikahos",
+      "antonyms": "Mayaman, nakaririwasa",
+      "example": "Tumulong ang samahan sa mga dukha."
+    },
+    {
+      "word": "Duklay",
+      "pronunciation": "duk-lay",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kagamitang ginagamit sa pagsusuklay ng buhok.",
+      "synonyms": "Suklay",
+      "antonyms": "Walang tuwirang kasalungat",
+      "example": "Naiwan niya ang kaniyang duklay sa mesa."
+    },
+    {
+      "word": "Dulo",
+      "pronunciation": "du-lo",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pinakahuling bahagi o hangganan ng isang bagay.",
+      "synonyms": "Wakas, hangganan, sukdulan",
+      "antonyms": "Simula, umpisa",
+      "example": "Nasa dulo ng daan ang kanilang bahay."
+    }
+
+  ]
+}
+

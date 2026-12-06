@@ -1,0 +1,341 @@
+
+{
+  "letter": "J",
+  "words": [
+    {
+      "word": "Jab",
+      "pronunciation": "jab",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Mabilis at tuwirang suntok na karaniwang ginagamit sa boksing.",
+      "synonyms": ["Mabilis na suntok", "Tuwirang suntok"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Mabilis na naiwasan ng boksingero ang jab ng kaniyang kalaban."
+    },
+    {
+      "word": "Jaket",
+      "pronunciation": "ja-ket",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kasuotang panlabas na isinusuot upang magbigay-init o proteksiyon sa katawan.",
+      "synonyms": ["Dyaket", "Panlabas na kasuotan"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Nagsuot siya ng jaket dahil malamig ang panahon."
+    },
+    {
+      "word": "Jambori",
+      "pronunciation": "jam-bo-ri",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Malaking pagtitipon o pagpupulong ng mga kasapi ng isang samahan, lalo na ng mga scout.",
+      "synonyms": ["Pagtitipon", "Pagpupulong", "Palatuntunan"],
+      "antonyms": ["Pagkakahiwa-hiwalay"],
+      "example": "Dumalo ang mga scout sa pambansang jambori."
+    },
+    {
+      "word": "Jambol",
+      "pronunciation": "jam-bol",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Isang uri ng prutas na kilala rin bilang duhat.",
+      "synonyms": ["Duhat", "Java plum"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Hinog na ang mga jambol sa puno."
+    },
+    {
+      "word": "Jargon",
+      "pronunciation": "jar-gon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Mga salitang ginagamit ng isang partikular na pangkat o propesyon na maaaring hindi madaling maunawaan ng iba.",
+      "synonyms": ["Bokabularyong teknikal", "Espesyal na pananalita"],
+      "antonyms": ["Karaniwang pananalita"],
+      "example": "Maraming jargon ang ginagamit ng mga eksperto sa teknolohiya."
+    },
+    {
+      "word": "Jasmin",
+      "pronunciation": "jas-min",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Isang uri ng halamang namumulaklak na kilala sa mabango nitong bulaklak.",
+      "synonyms": ["Sampaguita", "Jasmine"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Mabango ang mga bulaklak ng jasmin sa hardin."
+    },
+    {
+      "word": "Jaspe",
+      "pronunciation": "jas-pe",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Isang uri ng makulay at matigas na batong ginagamit bilang palamuti.",
+      "synonyms": ["Jasper", "Batong palamuti"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "May pulang jaspe ang palamuting kaniyang suot."
+    },
+    {
+      "word": "Jatrofa",
+      "pronunciation": "ja-tro-fa",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Isang uri ng halamang namumulaklak na kinabibilangan ng mga halamang ginagamit sa pananaliksik at paggawa ng langis.",
+      "synonyms": ["Jatropha"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Pinag-aaralan ang jatrofa dahil sa langis na maaaring makuha rito."
+    },
+    {
+      "word": "Jeb",
+      "pronunciation": "jeb",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Isang impormal na katawagan na maaaring gamitin bilang palayaw; hindi ito pangkalahatang salitang Filipino.",
+      "synonyms": ["Palayaw"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Jeb ang tawag sa kaniya ng kaniyang mga kaibigan."
+    },
+    {
+      "word": "Jeep",
+      "pronunciation": "jip",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Isang uri ng sasakyang de-motor na karaniwang ginagamit sa paglalakbay sa iba't ibang lugar.",
+      "synonyms": ["Sasakyang pangtransportasyon", "Dyip"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Sumakay sila sa jeep papunta sa palengke."
+    },
+    {
+      "word": "Jeepney",
+      "pronunciation": "jip-ni",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pampublikong sasakyang panlupa sa Pilipinas na karaniwang ginagamit sa mga takdang ruta.",
+      "synonyms": ["Dyip", "Pampasaherong dyip"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Maraming pasahero ang sumakay sa jeepney."
+    },
+    {
+      "word": "Jelatin",
+      "pronunciation": "je-la-tin",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Isang sangkap na ginagamit upang patigasin o palaputin ang ilang pagkain at panghimagas.",
+      "synonyms": ["Gelatin", "Pampatigas ng pagkain"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Gumamit siya ng jelatin upang mabuo ang panghimagas."
+    },
+    {
+      "word": "Jem",
+      "pronunciation": "jem",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagkakamali sa baybay ng salitang Ingles na 'gem'; hindi ito pamantayang salitang Filipino.",
+      "synonyms": ["Walang kasingkahulugan"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Gamitin ang wastong baybay na 'gem' sa halip na 'jem'."
+    },
+    {
+      "word": "Jenerasyon",
+      "pronunciation": "je-ne-ra-syon",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pangkat ng mga taong isinilang at nabuhay sa magkalapit na panahon.",
+      "synonyms": ["Salinlahi", "Henerasyon", "Lahing kapanahon"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Malaki ang pagbabago sa bawat jenerasyon."
+    },
+    {
+      "word": "Jeneral",
+      "pronunciation": "je-ne-ral",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Mataas na opisyal o pinuno sa sandatahang lakas.",
+      "synonyms": ["Heneral", "Pinunong militar"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Nagbigay ng utos ang jeneral sa kaniyang mga tauhan."
+    },
+    {
+      "word": "Jeneriko",
+      "pronunciation": "je-ne-ri-ko",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Hindi nakabatay sa isang partikular na tatak o pangalan ng produkto.",
+      "synonyms": ["Pangkalahatan", "Walang tatak"],
+      "antonyms": ["May tatak", "Espesipiko"],
+      "example": "Mas pinili niya ang jenerikong produkto."
+    },
+    {
+      "word": "Jeni",
+      "pronunciation": "je-ni",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Isang posibleng baybay ng palayaw o pangalan ng tao; hindi ito pangkalahatang salitang Filipino.",
+      "synonyms": ["Palayaw"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Jeni ang palayaw ng kaniyang kaklase."
+    },
+    {
+      "word": "Jentil",
+      "pronunciation": "jen-til",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Magalang, mahinahon, o may mabuting asal; isang salitang hiniram mula sa ibang wika.",
+      "synonyms": ["Maginoo", "Magalang", "Maayos ang asal"],
+      "antonyms": ["Bastos", "Magaspang ang asal"],
+      "example": "Jentil ang kaniyang pakikitungo sa mga bisita."
+    },
+    {
+      "word": "Jersey",
+      "pronunciation": "jer-si",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kasuotang karaniwang isinusuot ng mga atleta habang naglalaro.",
+      "synonyms": ["Unipormeng pampalakasan", "Diyers"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Suot ng koponan ang kanilang bagong jersey."
+    },
+    {
+      "word": "Jest",
+      "pronunciation": "jest",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pabiro o nakatatawang pahayag na nilalayong magpasaya.",
+      "synonyms": ["Biro", "Patawa", "Pagbibiro"],
+      "antonyms": ["Seryosong pahayag"],
+      "example": "Natawa ang lahat sa kaniyang jest."
+    },
+    {
+      "word": "Jeta",
+      "pronunciation": "je-ta",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Isang uri ng halamang ginagamit sa ilang tradisyonal na pamayanan; kailangang tukuyin ang rehiyonal na pangalan at gamit nito.",
+      "synonyms": ["Walang tiyak na kasingkahulugan"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Kailangang alamin muna ang wastong pagkakakilanlan ng jeta."
+    },
+    {
+      "word": "Jibarito",
+      "pronunciation": "hi-ba-ri-to",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Isang pagkaing nagmula sa Puerto Rico na gumagamit ng piniritong saging na saba bilang pamalit sa tinapay.",
+      "synonyms": ["Puerto Rican sandwich"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Natikman nila ang jibarito sa isang restawran."
+    },
+    {
+      "word": "Jihad",
+      "pronunciation": "ji-had",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Sa Islam, tumutukoy sa pagsisikap o pakikibaka para sa pananampalataya at moral na pamumuhay; nag-iiba ang kahulugan ayon sa konteksto.",
+      "synonyms": ["Pagsisikap", "Pakikibaka"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Tinalakay sa klase ang iba't ibang kahulugan ng jihad."
+    },
+    {
+      "word": "Jingel",
+      "pronunciation": "jing-gel",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Maikli at madaling tandaan na himig o awit na ginagamit sa patalastas o programa.",
+      "synonyms": ["Maikling awit", "Himig-patalastas"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Madaling matandaan ang jingel ng patalastas."
+    },
+    {
+      "word": "Judo",
+      "pronunciation": "ju-do",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Isang sining pandigma at larong pampalakasan na nagmula sa Japan at nakatuon sa paghagis at pagkontrol sa kalaban.",
+      "synonyms": ["Sining pandigma ng Japan"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Nag-aaral siya ng judo bilang isang isport."
+    },
+    {
+      "word": "Judoista",
+      "pronunciation": "ju-do-is-ta",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Taong nagsasanay o nakikipagpaligsahan sa judo.",
+      "synonyms": ["Manlalaro ng judo", "Atletang judo"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Mahusay na judoista ang kinatawan ng paaralan."
+    },
+    {
+      "word": "Jugo",
+      "pronunciation": "hu-go",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Salitang Espanyol na nangangahulugang katas o inuming mula sa prutas; hindi karaniwang pamantayang salitang Filipino.",
+      "synonyms": ["Katas", "Sariwang katas"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Uminom siya ng jugo na gawa sa dalandan."
+    },
+    {
+      "word": "Jurnal",
+      "pronunciation": "jur-nal",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Talaan ng mga pangyayari, karanasan, obserbasyon, o pag-aaral.",
+      "synonyms": ["Talaarawan", "Diyornal", "Talaan"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Isinulat niya sa jurnal ang kaniyang mga natutuhan."
+    },
+    {
+      "word": "Jurnalismo",
+      "pronunciation": "jur-na-lis-mo",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Larangan ng pangangalap, pagsusuri, at pagpapalaganap ng balita at impormasyon.",
+      "synonyms": ["Pamamahayag", "Pagbabalita"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Mahalaga ang katapatan sa larangan ng jurnalismo."
+    },
+    {
+      "word": "Jurnalista",
+      "pronunciation": "jur-na-lis-ta",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Taong nangangalap, sumusulat, o nag-uulat ng balita at impormasyon.",
+      "synonyms": ["Mamamahayag", "Tagapagbalita"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Nagsagawa ng panayam ang jurnalista sa mga saksi."
+    },
+    {
+      "word": "Jus",
+      "pronunciation": "jus",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Salitang Latin na nangangahulugang batas o karapatan at ginagamit sa ilang terminong legal.",
+      "synonyms": ["Batas", "Karapatan"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Ginagamit ang salitang jus sa ilang terminong pangbatas."
+    },
+    {
+      "word": "Justisya",
+      "pronunciation": "jus-tis-ya",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagbibigay ng nararapat na karapatan at makatarungang pagtrato sa bawat isa.",
+      "synonyms": ["Katarungan", "Katarungan sa batas"],
+      "antonyms": ["Kawalang-katarungan", "Pang-aapi"],
+      "example": "Ipinaglaban nila ang justisya para sa mga naapektuhan."
+    },
+    {
+      "word": "Juwel",
+      "pronunciation": "ju-wel",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Mahalagang hiyas o batong ginagamit bilang palamuti.",
+      "synonyms": ["Hiyas", "Alahas", "Mutya"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Kumikinang ang juwel sa kuwintas."
+    },
+    {
+      "word": "Juweler",
+      "pronunciation": "ju-we-ler",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Taong gumagawa, nag-aayos, o nagtitinda ng mga alahas at hiyas.",
+      "synonyms": ["Alahero", "Tagagawa ng alahas"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Dinala niya sa juweler ang sirang singsing."
+    },
+    {
+      "word": "Juweteng",
+      "pronunciation": "ju-we-teng",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Isang uri ng ilegal na larong pagsusugal na nakabatay sa pagtaya ng mga numero.",
+      "synonyms": ["Ilegal na larong numero"],
+      "antonyms": ["Walang tuwirang kasalungat"],
+      "example": "Tinalakay ng balita ang suliraning dulot ng juweteng."
+    },
+    {
+      "word": "Jutay",
+      "pronunciation": "ju-tay",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Maliit o kakaunti; ginagamit sa ilang wikang Pilipino at rehiyonal na pananalita.",
+      "synonyms": ["Munti", "Kaunti", "Maliit"],
+      "antonyms": ["Malaki", "Marami"],
+      "example": "Jutay lamang ang natirang pagkain."
+    },
+    {
+      "word": "Juwis",
+      "pronunciation": "ju-wis",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Isang pinaikling anyo o impormal na baybay na maaaring tumukoy sa salitang 'Jewish' sa ilang gamit; hindi pamantayang salitang Filipino.",
+      "synonyms": ["Walang tiyak na kasingkahulugan"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Mas mainam gamitin ang tiyak na salitang tinutukoy sa halip na ang malabong anyong juwis."
+    }
+  ]
+}
+
+

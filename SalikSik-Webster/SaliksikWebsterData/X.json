@@ -1,0 +1,140 @@
+{
+  "letter": "X",
+  "words": [
+  {
+    "word": "X-ray",
+    "pronunciation": "EKS-rey",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Isang uri ng sinag na ginagamit upang makita ang loob ng katawan o isang bagay.",
+    "synonyms": ["Radyograpiya"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Nagpa-X-ray siya upang masuri ang kaniyang buto."
+  },
+  {
+    "word": "Xerox",
+    "pronunciation": "ZE-roks",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Karaniwang tawag sa sipi o kopyang ginawa gamit ang makinang pangkopya.",
+    "synonyms": ["Fotokopya", "Kopya"],
+    "antonyms": ["Orihinal"],
+    "example": "Kailangan kong magdala ng xerox ng aking dokumento."
+  },
+  {
+    "word": "Xeroxin",
+    "pronunciation": "ze-ROK-sin",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Gumawa ng kopya ng isang dokumento gamit ang makinang pangkopya.",
+    "synonyms": ["P photocopy", "Kopyahin"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Paki-xeroxin ang mga pahina ng aking proyekto."
+  },
+  {
+    "word": "Xenon",
+    "pronunciation": "ZE-non",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Isang elementong kemikal na kabilang sa mga marangal na gas.",
+    "synonyms": ["Walang kasingkahulugan"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Ginagamit ang xenon sa ilang uri ng ilaw."
+  },
+  {
+    "word": "Xenophobia",
+    "pronunciation": "ze-no-FO-bya",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Takot, pagkamuhi, o pagtatangi laban sa mga dayuhan o mga taong itinuturing na iba ang pinagmulan.",
+    "synonyms": ["Pagtatangi sa dayuhan", "Pagkamuhi sa dayuhan"],
+    "antonyms": ["Paggalang sa dayuhan", "Pagiging bukas sa kultura"],
+    "example": "Dapat labanan ang xenophobia at igalang ang pagkakaiba-iba ng mga tao."
+  },
+  {
+    "word": "Xenophobic",
+    "pronunciation": "ze-no-FO-bik",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Nagpapakita ng takot, pagkamuhi, o pagtatangi laban sa mga dayuhan.",
+    "synonyms": ["Mapagtangi sa dayuhan"],
+    "antonyms": ["Mapagparaya", "Bukas ang isip"],
+    "example": "Hindi dapat maging xenophobic ang isang lipunan."
+  },
+  {
+    "word": "Xerophyte",
+    "pronunciation": "ZE-ro-fayt",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Halagang kayang mabuhay sa tuyong kapaligiran at kakaunting tubig.",
+    "synonyms": ["Halagang panlaban sa tagtuyot"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Ang cactus ay isang halimbawa ng xerophyte."
+  },
+  {
+    "word": "Xylem",
+    "pronunciation": "ZAY-lem",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Bahagi ng halaman na nagdadala ng tubig at mga mineral mula sa ugat patungo sa ibang bahagi nito.",
+    "synonyms": ["Halamang-daluyan ng tubig"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Dinadala ng xylem ang tubig mula sa ugat ng halaman."
+  },
+  {
+    "word": "Xylophone",
+    "pronunciation": "ZAY-lo-fon",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Isang instrumentong pangmusika na binubuo ng mga patpat na kahoy na pinupukpok upang makalikha ng tunog.",
+    "synonyms": ["Instrumentong kahoy"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Tumugtog siya ng xylophone sa pagtatanghal."
+  },
+  {
+    "word": "Xenogenesis",
+    "pronunciation": "ze-no-JE-ne-sis",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Paglitaw ng supling na naiiba sa magulang nito sa paraang inilalarawan sa ilang lumang konseptong biyolohikal.",
+    "synonyms": ["Walang kasingkahulugan"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Tinalakay sa klase ang konsepto ng xenogenesis."
+  },
+  {
+    "word": "Xenolith",
+    "pronunciation": "ZE-no-lith",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Piraso ng batong naiiba ang pinagmulan na napaloob sa isang mas malaking batong igneous.",
+    "synonyms": ["Walang kasingkahulugan"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Nakakita ang mga heologo ng xenolith sa batong bulkaniko."
+  },
+  {
+    "word": "Xenon lamp",
+    "pronunciation": "ZE-non lamp",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Ilaw na gumagamit ng xenon gas upang makalikha ng matinding liwanag.",
+    "synonyms": ["Ilaw na xenon"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Maliwanag ang xenon lamp na ginamit sa proyekto."
+  },
+  {
+    "word": "X-axis",
+    "pronunciation": "EKS-ak-sis",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Pahalang na guhit sa isang sistemang koordinado na ginagamit sa pagtukoy ng posisyon.",
+    "synonyms": ["Pahalang na aksis"],
+    "antonyms": ["Y-axis"],
+    "example": "Ilagay ang halaga sa X-axis ng grap."
+  },
+  {
+    "word": "Xenial",
+    "pronunciation": "ZE-ni-al",
+    "part_of_speech": "Pang-uri",
+    "meaning": "May kaugnayan sa pagiging magiliw at mapagpatuloy sa mga panauhin o bisita.",
+    "synonyms": ["Mapagpatuloy", "Magiliw sa panauhin"],
+    "antonyms": ["Di-mapagpatuloy", "Di-magiliw"],
+    "example": "Kilala ang kanilang pamilya sa xenial na pagtanggap sa mga bisita."
+  },
+  {
+    "word": "Xerography",
+    "pronunciation": "ze-ROG-ra-fi",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Proseso ng pagkopya o paglilimbag ng mga larawan at dokumento gamit ang elektrisidad na walang likidong tinta.",
+    "synonyms": ["Elektrostatikong pagkopya"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Ginagamit ang xerography sa maraming makinang pangkopya."
+  }
+]
+}

@@ -1,0 +1,221 @@
+{
+  "letter": "W",
+  "words": [
+  {
+    "word": "Wagas",
+    "pronunciation": "WA-gas",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Dalisay, tapat, at walang halong pagkukunwari.",
+    "synonyms": ["Dalisay", "Taos-puso", "Tapat"],
+    "antonyms": ["Huwad", "Peke"],
+    "example": "Wagas ang pagmamahal niya sa kaniyang pamilya."
+  },
+  {
+    "word": "Walang-malay",
+    "pronunciation": "WA-lang MA-lay",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Hindi nakaaalam o walang kamalayan sa isang pangyayari.",
+    "synonyms": ["Walang kaalam-alam", "Walang kamalayan"],
+    "antonyms": ["Mulát", "May alam"],
+    "example": "Walang-malay ang bata sa nangyayaring pagtatalo."
+  },
+  {
+    "word": "Walang-bahala",
+    "pronunciation": "WA-lang ba-HA-la",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Hindi nagbibigay-pansin o hindi nag-aalala sa isang bagay.",
+    "synonyms": ["Pabaya", "Walang pakialam"],
+    "antonyms": ["Maasikaso", "Mapagmalasakit"],
+    "example": "Hindi dapat maging walang-bahala sa kapaligiran."
+  },
+  {
+    "word": "Walang-hiya",
+    "pronunciation": "WA-lang HI-ya",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Taong hindi marunong mahiya o walang pakundangan sa asal.",
+    "synonyms": ["Walang modo", "Bastos"],
+    "antonyms": ["Mahinhin", "Magalang"],
+    "example": "Walang-hiya ang taong nanlalamang sa kapwa."
+  },
+  {
+    "word": "Walang-takot",
+    "pronunciation": "WA-lang TA-kot",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Hindi natatakot humarap sa panganib o pagsubok.",
+    "synonyms": ["Matapang", "Palaban"],
+    "antonyms": ["Duwag", "Matatakutin"],
+    "example": "Walang-takot niyang ipinagtanggol ang kaniyang paniniwala."
+  },
+  {
+    "word": "Walang-kibo",
+    "pronunciation": "WA-lang KI-bo",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Tahimik at hindi nagsasalita o kumikibo.",
+    "synonyms": ["Tahimik", "Imik"],
+    "antonyms": ["Madaldal", "Palasalita"],
+    "example": "Walang-kibo siyang nakinig sa kanilang usapan."
+  },
+  {
+    "word": "Walang-saysay",
+    "pronunciation": "WA-lang SAY-say",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Walang kabuluhan, halaga, o mahalagang layunin.",
+    "synonyms": ["Walang kabuluhan", "Walang halaga"],
+    "antonyms": ["Makabuluhan", "Mahalaga"],
+    "example": "Naging walang-saysay ang kanilang pagsisikap."
+  },
+  {
+    "word": "Walang-imik",
+    "pronunciation": "WA-lang I-mik",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Hindi nagsasalita o hindi nagbibigay ng anumang tugon.",
+    "synonyms": ["Tahimik", "Di-kumikibo"],
+    "antonyms": ["Palasalita", "Maingay"],
+    "example": "Walang-imik siyang umalis sa silid."
+  },
+  {
+    "word": "Walang-pakundangan",
+    "pronunciation": "WA-lang pa-kun-DAN-gan",
+    "part_of_speech": "Pang-abay",
+    "meaning": "Ginagawa nang walang paggalang, pag-iingat, o pagsasaalang-alang sa iba.",
+    "synonyms": ["Walang-galang", "Pabaya"],
+    "antonyms": ["Maingat", "Magalang"],
+    "example": "Walang-pakundangan niyang pinutol ang pagsasalita ng guro."
+  },
+  {
+    "word": "Walang-kupas",
+    "pronunciation": "WA-lang KU-pas",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Hindi nawawala ang ganda, halaga, o katanyagan sa paglipas ng panahon.",
+    "synonyms": ["Di-kumukupas", "Pangmatagalan"],
+    "antonyms": ["Kupas", "Panandalian"],
+    "example": "Walang-kupas ang mga awiting minahal ng maraming salinlahi."
+  },
+  {
+    "word": "Walang-hanggan",
+    "pronunciation": "WA-lang HANG-gan",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Walang katapusan o hangganan.",
+    "synonyms": ["Walang katapusan", "Walang wakas"],
+    "antonyms": ["May hangganan", "May katapusan"],
+    "example": "Inilarawan niya ang kanilang pagkakaibigan bilang walang-hanggan."
+  },
+  {
+    "word": "Walang-lunas",
+    "pronunciation": "WA-lang LU-nas",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Walang natutukoy o mabisang paraan upang magamot o malutas ang isang suliranin.",
+    "synonyms": ["Di-magagamot", "Di-malulunasan"],
+    "antonyms": ["Nagagamot", "Nalulunasan"],
+    "example": "Akala niya ay walang-lunas ang kaniyang problema."
+  },
+  {
+    "word": "Wari",
+    "pronunciation": "WA-ri",
+    "part_of_speech": "Pang-abay",
+    "meaning": "Tila o para bang; nagpapahayag ng palagay o impresyon.",
+    "synonyms": ["Tila", "Animo", "Parang"],
+    "antonyms": ["Tiyak", "Tunay"],
+    "example": "Wari ko ay may nais siyang sabihin."
+  },
+  {
+    "word": "Wari-wari",
+    "pronunciation": "WA-ri WA-ri",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Mag-isip o magpalagay batay sa sariling hinuha.",
+    "synonyms": ["Gunigunihin", "Ipagpalagay"],
+    "antonyms": ["Tiyakin", "Patunayan"],
+    "example": "Huwag mong wari-wariin ang kaniyang iniisip."
+  },
+  {
+    "word": "Wika",
+    "pronunciation": "WI-ka",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Sistema ng mga salitang ginagamit ng mga tao upang makipag-ugnayan at magpahayag ng kaisipan.",
+    "synonyms": ["Lengguwahe", "Salita"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Mahalagang bahagi ng kultura ang sariling wika."
+  },
+  {
+    "word": "Wikain",
+    "pronunciation": "wi-KA-in",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Isang kasabihan o pahayag na naglalaman ng aral o karaniwang paniniwala.",
+    "synonyms": ["Kasabihan", "Salawikain"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "May wikain ang aming lolo tungkol sa pagsisikap."
+  },
+  {
+    "word": "Wikainin",
+    "pronunciation": "wi-ka-I-nin",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Bigkasin o sabihin ang isang pahayag o kasabihan.",
+    "synonyms": ["Bigkasin", "Sambitin"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Wikainin mo ang kasabihang itinuro sa iyo."
+  },
+  {
+    "word": "Walis",
+    "pronunciation": "WA-lis",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Kagamitang ginagamit sa pag-aalis ng alikabok at dumi sa sahig.",
+    "synonyms": ["Panglinis"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Gumamit siya ng walis upang linisin ang bakuran."
+  },
+  {
+    "word": "Walisin",
+    "pronunciation": "wa-LI-sin",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Linisin ang isang lugar sa pamamagitan ng paggamit ng walis.",
+    "synonyms": ["Linisin", "Alisin ang kalat"],
+    "antonyms": ["Dumihan", "Kalat-kalatin"],
+    "example": "Walisin mo ang mga tuyong dahon sa daanan."
+  },
+  {
+    "word": "Wasto",
+    "pronunciation": "WAS-to",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Tama, angkop, at naaayon sa tuntunin o katotohanan.",
+    "synonyms": ["Tama", "Angkop", "Tumpak"],
+    "antonyms": ["Mali", "Di-wasto"],
+    "example": "Wasto ang kaniyang sagot sa pagsusulit."
+  },
+  {
+    "word": "Watas",
+    "pronunciation": "WA-tas",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Walang tiyak na kahulugang mapagtitibay sa karaniwang gamit ng Filipino.",
+    "synonyms": ["Walang kasingkahulugan"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Walang halimbawa dahil hindi tiyak ang kahulugan ng salita."
+  },
+  {
+    "word": "Watawat",
+    "pronunciation": "wa-TA-wat",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Telang may kulay at sagisag na kumakatawan sa isang bansa, pangkat, o samahan.",
+    "synonyms": ["Bandila", "Sagisag"],
+    "antonyms": ["Walang kasalungat"],
+    "example": "Iwinagayway nila ang watawat ng Pilipinas."
+  },
+  {
+    "word": "Wawasakin",
+    "pronunciation": "wa-wa-SA-kin",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Ganap na sisirain o dudurugin ang isang bagay.",
+    "synonyms": ["Dudurugin", "Sisiraan"],
+    "antonyms": ["Bubuuin", "Aayusin"],
+    "example": "Wawasakin ng bagyo ang mga lumang kubo."
+  },
+  {
+    "word": "Wasak",
+    "pronunciation": "WA-sak",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Sirang-sira o hindi na buo ang dating anyo.",
+    "synonyms": ["Durog", "Sira", "Giba"],
+    "antonyms": ["Buo", "Maayos"],
+    "example": "Wasak ang lumang upuan matapos itong mabagsak."
+  }
+]
+}

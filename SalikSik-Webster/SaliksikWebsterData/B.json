@@ -1,0 +1,410 @@
+{
+  "letter": "B",
+  "words": [
+  {
+    "word": "Babad",
+    "pronunciation": "BA-bad",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Paglulubog o pagpapanatili ng isang bagay sa tubig o likido sa loob ng panahon.",
+    "synonyms": ["Ilubog", "Ibabad"],
+    "antonyms": ["Alisin", "Hanguin"],
+    "example": "Binabad niya sa tubig ang maruming damit."
+  },
+  {
+    "word": "Bakas",
+    "pronunciation": "BA-kas",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Palatandaan o markang naiwan ng isang bagay o pangyayari.",
+    "synonyms": ["Tanda", "Pahiwatig", "Marka"],
+    "antonyms": ["Walang bakas", "Pagkawala ng tanda"],
+    "example": "May bakas ng paa sa basang lupa."
+  },
+  {
+    "word": "Balak",
+    "pronunciation": "BA-lak",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Bagay na binabalak o nilalayong gawin.",
+    "synonyms": ["Plano", "Layon", "Hangarin"],
+    "antonyms": ["Pagkansela", "Pag-urong"],
+    "example": "May balak siyang magtayo ng sariling negosyo."
+  },
+  {
+    "word": "Balintataw",
+    "pronunciation": "ba-lin-TA-taw",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Maitim na bilog sa gitna ng mata na dinaraanan ng liwanag.",
+    "synonyms": ["Pupil ng mata"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Makikita ang liwanag na sumasalamin sa kaniyang balintataw."
+  },
+  {
+    "word": "Balisa",
+    "pronunciation": "ba-LI-sa",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Hindi mapalagay dahil sa pag-aalala o pangamba.",
+    "synonyms": ["Hindi mapakali", "Aligaga", "Balisa"],
+    "antonyms": ["Panatag", "Payapa"],
+    "example": "Balisa siya habang hinihintay ang resulta."
+  },
+  {
+    "word": "Balintuna",
+    "pronunciation": "ba-lin-TU-na",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Salungat o kabaligtaran sa inaasahan o karaniwang pangyayari.",
+    "synonyms": ["Salungat", "Kabalintunaan"],
+    "antonyms": ["Karaniwan", "Tugma"],
+    "example": "Balintuna na ang taong nagtuturo ng katapatan ay siya pang nagsisinungaling."
+  },
+  {
+    "word": "Balintiyak",
+    "pronunciation": "ba-lin-ti-YAK",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Hindi tuwiran o hindi lantad ang pagpapahayag.",
+    "synonyms": ["Di-tuwiran", "Di-lantad"],
+    "antonyms": ["Tuwiran", "Lantad"],
+    "example": "Balintiyak ang kaniyang pahayag kaya mahirap itong unawain."
+  },
+  {
+    "word": "Balakid",
+    "pronunciation": "ba-LA-kid",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Bagay o pangyayaring humahadlang sa pagkamit ng layunin.",
+    "synonyms": ["Hadlang", "Sagabal", "Harang"],
+    "antonyms": ["Tulong", "Daan"],
+    "example": "Hindi naging balakid ang kahirapan sa kaniyang pangarap."
+  },
+  {
+    "word": "Balangkas",
+    "pronunciation": "ba-LANG-kas",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Pangunahing ayos o pagkakabuo ng isang bagay, plano, o sulatin.",
+    "synonyms": ["Estruktura", "Balangkas ng plano", "Ayos"],
+    "antonyms": ["Kaguluhan", "Kawalan ng ayos"],
+    "example": "Gumawa muna kami ng balangkas bago sumulat."
+  },
+  {
+    "word": "Balumbon",
+    "pronunciation": "ba-lum-BON",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Bagay na nakarolyo o nakatiklop na pahabang materyal, gaya ng papel.",
+    "synonyms": ["Rolyong papel", "Balumbong sulat"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Binuksan niya ang lumang balumbon ng kasulatan."
+  },
+  {
+    "word": "Banaag",
+    "pronunciation": "ba-NA-ag",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Mahinang liwanag o bahagyang palatandaan ng isang bagay.",
+    "synonyms": ["Sinag", "Aninag", "Pahiwatig"],
+    "antonyms": ["Dilim", "Kawalan ng liwanag"],
+    "example": "May banaag ng pag-asa sa kaniyang mga mata."
+  },
+  {
+    "word": "Banayad",
+    "pronunciation": "ba-NA-yad",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Mahinahon, marahan, o hindi matindi.",
+    "synonyms": ["Marahan", "Mahinahon", "Magaan"],
+    "antonyms": ["Marahas", "Matindi"],
+    "example": "Banayad ang ihip ng hangin sa umaga."
+  },
+  {
+    "word": "Bangketa",
+    "pronunciation": "bang-KE-ta",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Bahaging daanan ng mga naglalakad sa tabi ng kalsada.",
+    "synonyms": ["Daanan ng tao", "Sidewalk"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Sa bangketa naglalakad ang mga tao."
+  },
+  {
+    "word": "Bangkay",
+    "pronunciation": "BANG-kay",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Katawan ng taong namatay.",
+    "synonyms": ["Labi", "Katawang patay"],
+    "antonyms": ["Buhay na tao"],
+    "example": "Natagpuan ang bangkay sa kagubatan."
+  },
+  {
+    "word": "Banyuhay",
+    "pronunciation": "ban-YU-hay",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Ganap na pagbabago ng anyo, kalagayan, o pagkatao.",
+    "synonyms": ["Pagbabagong-anyo", "Pagbabago"],
+    "antonyms": ["Pananatili", "Kawalan ng pagbabago"],
+    "example": "Naging daan ang karanasan sa kaniyang banyuhay."
+  },
+  {
+    "word": "Banyaga",
+    "pronunciation": "ban-YA-ga",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Nagmula sa ibang bansa o hindi kabilang sa isang lugar.",
+    "synonyms": ["Dayuhan", "Estranghero"],
+    "antonyms": ["Katutubo", "Lokal"],
+    "example": "Maraming banyagang turista ang bumisita sa bansa."
+  },
+  {
+    "word": "Barumbado",
+    "pronunciation": "ba-rum-BA-do",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Walang asal, magaspang kumilos, o hindi marunong gumalang.",
+    "synonyms": ["Magaspang", "Walang-galang", "Palaaway"],
+    "antonyms": ["Magalang", "Maayos ang asal"],
+    "example": "Hindi nagustuhan ng guro ang barumbadong asal ng bata."
+  },
+  {
+    "word": "Batingaw",
+    "pronunciation": "ba-ting-AW",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Malaking kampanang ginagamit upang magbigay ng hudyat.",
+    "synonyms": ["Kampana", "Kampanilya"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Umalingawngaw ang batingaw sa buong bayan."
+  },
+  {
+    "word": "Batid",
+    "pronunciation": "BA-tid",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Alam o nauunawaan ang isang bagay.",
+    "synonyms": ["Alam", "Nalalaman", "Batid"],
+    "antonyms": ["Walang-alam", "Hindi batid"],
+    "example": "Batid niyang kailangan niyang magsikap."
+  },
+  {
+    "word": "Bighani",
+    "pronunciation": "big-HA-ni",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Matinding pang-akit o paghanga na dulot ng isang tao o bagay.",
+    "synonyms": ["Halina", "Pang-akit", "Alindog"],
+    "antonyms": ["Pag-ayaw", "Pagkataboy"],
+    "example": "Taglay ng tanawin ang bighaning hindi malilimutan."
+  },
+  {
+    "word": "Bihag",
+    "pronunciation": "BI-hag",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Taong nahuli at pinagkaitan ng kalayaan.",
+    "synonyms": ["Bilanggo", "Bihag na tao", "Kulong"],
+    "antonyms": ["Malaya"],
+    "example": "Pinalaya ang mga bihag matapos ang kasunduan."
+  },
+  {
+    "word": "Bihira",
+    "pronunciation": "bi-HI-ra",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Hindi madalas makita, mangyari, o matagpuan.",
+    "synonyms": ["Di-karaniwan", "Bukod-tangi"],
+    "antonyms": ["Karaniwan", "Madalas"],
+    "example": "Bihira siyang mahuli sa klase."
+  },
+  {
+    "word": "Binalatong",
+    "pronunciation": "bi-na-la-TONG",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Isang uri ng lamang-dagat na kilala rin bilang sea cucumber.",
+    "synonyms": ["Trepang", "Sea cucumber"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Nakita nila ang binalatong sa mababaw na bahagi ng dagat."
+  },
+  {
+    "word": "Biyaya",
+    "pronunciation": "bi-YA-ya",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Mabuting bagay o pagpapalang natatanggap.",
+    "synonyms": ["Pagpapala", "Kaloob", "Bendisyon"],
+    "antonyms": ["Sumpa", "Kapahamakan"],
+    "example": "Itinuturing niyang biyaya ang kaniyang pamilya."
+  },
+  {
+    "word": "Bula",
+    "pronunciation": "BU-la",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Maliliit na supot ng hangin na nabubuo sa ibabaw ng likido.",
+    "synonyms": ["Bula ng sabon", "Bula ng tubig"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Maraming bula ang nabuo nang lagyan niya ng sabon ang tubig."
+  },
+  {
+    "word": "Bulalas",
+    "pronunciation": "bu-LA-las",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Biglaan at kusang pagbigkas ng salita dahil sa matinding damdamin.",
+    "synonyms": ["Sambit", "Pahayag", "Pagpahayag"],
+    "antonyms": ["Pananahimik"],
+    "example": "Isang bulalas ng tuwa ang narinig mula sa mga bata."
+  },
+  {
+    "word": "Bulas",
+    "pronunciation": "BU-las",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Pagputok o paglabas ng laman ng isang bagay; maaari ring tumukoy sa pamamaga.",
+    "synonyms": ["Pamamaga", "Bukol"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Napansin niya ang bulas sa balat matapos makagat ng insekto."
+  },
+  {
+    "word": "Bulaklak",
+    "pronunciation": "bu-lak-LAK",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Bahagi ng halaman na karaniwang may makukulay na talulot.",
+    "synonyms": ["Bulak", "Bulaklakang halaman"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Namumulaklak ang mga halaman sa aming hardin."
+  },
+  {
+    "word": "Bulalas",
+    "pronunciation": "bu-LA-las",
+    "part_of_speech": "Pandiwa",
+    "meaning": "Biglaang pagsambit ng isang salita o pahayag.",
+    "synonyms": ["Sambitin", "Isigaw", "Ihayag"],
+    "antonyms": ["Manahimik"],
+    "example": "Napabulalas siya nang marinig ang magandang balita."
+  },
+  {
+    "word": "Buhawi",
+    "pronunciation": "bu-HA-wi",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Malakas na hanging umiikot at maaaring magdulot ng pinsala.",
+    "synonyms": ["Ipo-ipo", "Tornado"],
+    "antonyms": ["Kalmadong hangin"],
+    "example": "Nagbabala ang mga awtoridad tungkol sa buhawi."
+  },
+  {
+    "word": "Buhol",
+    "pronunciation": "BU-hol",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Pagkakabigkis o pagkakabuhol ng lubid, sinulid, o iba pang bagay.",
+    "synonyms": ["Buhol-buhol", "Pilipit"],
+    "antonyms": ["Luwag", "Pagkalas"],
+    "example": "Nahihirapan siyang tanggalin ang buhol sa tali."
+  },
+  {
+    "word": "Bukal",
+    "pronunciation": "BU-kal",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Likas na pinagmumulan ng tubig mula sa ilalim ng lupa.",
+    "synonyms": ["Batis", "Bukal ng tubig"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Uminom sila ng malamig na tubig mula sa bukal."
+  },
+  {
+    "word": "Bukang-liwayway",
+    "pronunciation": "BU-kang-li-WAY-way",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Panahon ng pagsisimula ng liwanag bago tuluyang sumikat ang araw.",
+    "synonyms": ["Madaling-araw", "Liwayway", "Dapit-umaga"],
+    "antonyms": ["Takipsilim", "Dapithapon"],
+    "example": "Naglakad sila sa dalampasigan pagsapit ng bukang-liwayway."
+  },
+  {
+    "word": "Bungad",
+    "pronunciation": "BUNG-ad",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Unang bahagi o harapang bahagi ng isang lugar.",
+    "synonyms": ["Pasukan", "Harapan", "Pintuan"],
+    "antonyms": ["Likuran"],
+    "example": "May malaking halaman sa bungad ng bahay."
+  },
+  {
+    "word": "Bungang-isip",
+    "pronunciation": "BUNG-ang-I-sip",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Bagay na likha lamang ng imahinasyon o pag-iisip.",
+    "synonyms": ["Guniguni", "Kathang-isip", "Pantasya"],
+    "antonyms": ["Katotohanan", "Reyalidad"],
+    "example": "Ang kaniyang nakita ay bungang-isip lamang."
+  },
+  {
+    "word": "Busilak",
+    "pronunciation": "bu-si-LAK",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Malinis, dalisay, at walang bahid ng kasamaan.",
+    "synonyms": ["Dalisay", "Malinis", "Busilak ang kalooban"],
+    "antonyms": ["Marumi", "Masama", "Dukha ang asal"],
+    "example": "Busilak ang kaniyang hangarin na makatulong sa kapwa."
+  },
+  {
+    "word": "Busabos",
+    "pronunciation": "bu-SA-bos",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Taong aba, api, o nasa kalagayang walang kapangyarihan.",
+    "synonyms": ["Api", "Alipin", "Miserable"],
+    "antonyms": ["Makapangyarihan", "Malaya"],
+    "example": "Ipinaglaban niya ang karapatan ng mga busabos."
+  },
+  {
+    "word": "Buwal",
+    "pronunciation": "BU-wal",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Nakatumba o nakahandusay matapos mawalan ng balanse.",
+    "synonyms": ["Nakatumba", "Nabuwal", "Nakahandusay"],
+    "antonyms": ["Nakatayo", "Nakatindig"],
+    "example": "Buwal ang puno matapos ang malakas na bagyo."
+  },
+  {
+    "word": "Bulaslas",
+    "pronunciation": "bu-las-LAS",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Malakas at mabilis na agos o bugso ng tubig.",
+    "synonyms": ["Daluyong", "Bugso", "Agos"],
+    "antonyms": ["Katiwasayan ng tubig"],
+    "example": "Malakas ang bulaslas ng tubig mula sa talon."
+  },
+  {
+    "word": "Buntong-hininga",
+    "pronunciation": "BUN-tong-hi-NGA",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Malalim na paghinga na karaniwang nagpapahayag ng lungkot, pagod, o ginhawa.",
+    "synonyms": ["Malalim na hinga", "Hingal"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Nagpakawala siya ng buntong-hininga matapos ang mahabang araw."
+  },
+  {
+    "word": "Bulas",
+    "pronunciation": "BU-las",
+    "part_of_speech": "Pang-uri",
+    "meaning": "Tumutukoy sa pagiging namamaga o umbok ng isang bahagi.",
+    "synonyms": ["Namamaga", "Umbok"],
+    "antonyms": ["Patag", "Walang pamamaga"],
+    "example": "Bulas ang bahagi ng kaniyang braso dahil sa kagat ng lamok."
+  },
+  {
+    "word": "Bantayog",
+    "pronunciation": "ban-TA-yog",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Matayog na monumento na itinayo bilang paggunita o parangal.",
+    "synonyms": ["Monumento", "Palatandaan", "Pang-alaala"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Itinayo ang bantayog bilang parangal sa mga bayani."
+  },
+  {
+    "word": "Balisong",
+    "pronunciation": "ba-li-SONG",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Uri ng natitiklop na kutsilyong kilala rin bilang butterfly knife.",
+    "synonyms": ["Kutsilyong natitiklop"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Kilala ang balisong bilang isang tradisyonal na likha ng Batangas."
+  },
+  {
+    "word": "Bansag",
+    "pronunciation": "BAN-sag",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Pangalang ibinibigay sa isang tao o bagay dahil sa isang katangian.",
+    "synonyms": ["Palayaw", "Tawag", "Taguri"],
+    "antonyms": ["Walang tuwirang kasalungat"],
+    "example": "Ang bansag sa kaniya ay nagmula sa kaniyang angking talino."
+  },
+  {
+    "word": "Bulas",
+    "pronunciation": "BU-las",
+    "part_of_speech": "Pangngalan",
+    "meaning": "Pagiging umbok o nakausli ng isang bahagi.",
+    "synonyms": ["Umbok", "Umalsa"],
+    "antonyms": ["Lubog", "Patag"],
+    "example": "May bulas ang lupa sa bahaging tinamnan."
+  }
+]
+}

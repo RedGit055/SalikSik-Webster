@@ -1,0 +1,437 @@
+{
+  "letter": "S",
+  "words": [
+    {
+      "word": "Sabik",
+      "pronunciation": "sa-bik",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Matinding pananabik o paghahangad sa isang bagay.",
+      "synonyms": ["Atat", "Nasasabik"],
+      "antonyms": ["Walang gana", "Walang interes"],
+      "example": "Sabik siyang makita muli ang kaniyang pamilya."
+    },
+    {
+      "word": "Sabikín",
+      "pronunciation": "sa-bi-kin",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Pananabikan o hangarin nang labis ang isang bagay.",
+      "synonyms": ["Asamin", "Hangarin"],
+      "antonyms": ["Tanggihan", "Iwasan"],
+      "example": "Sabikin mo ang magandang kinabukasan."
+    },
+    {
+      "word": "Sagana",
+      "pronunciation": "sa-ga-na",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Marami at sapat ang dami ng isang bagay.",
+      "synonyms": ["Masagana", "Maalwan", "Sagana sa yaman"],
+      "antonyms": ["Salat", "Kulang"],
+      "example": "Sagana sa bunga ang kanilang taniman."
+    },
+    {
+      "word": "Sagabal",
+      "pronunciation": "sa-ga-bal",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Bagay o pangyayaring humahadlang sa isang gawain.",
+      "synonyms": ["Hadlang", "Balakid"],
+      "antonyms": ["Tulong", "Suporta"],
+      "example": "Naging sagabal sa pag-aaral niya ang ingay."
+    },
+    {
+      "word": "Sagad",
+      "pronunciation": "sa-gad",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Umaabot sa pinakahangganan o sukdulan.",
+      "synonyms": ["Sukdulan", "Lubos"],
+      "antonyms": ["Bahagya", "Kulang"],
+      "example": "Sagad na ang kaniyang pasensiya."
+    },
+    {
+      "word": "Sakdal",
+      "pronunciation": "sak-dal",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Ganap, lubos, o walang pagkukulang.",
+      "synonyms": ["Ganap", "Lubos", "Sukdulan"],
+      "antonyms": ["Di-ganap", "Kulang"],
+      "example": "Sakdal ang kaniyang pagmamahal sa pamilya."
+    },
+    {
+      "word": "Saklolo",
+      "pronunciation": "sak-lo-lo",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Tulong na ibinibigay sa taong nangangailangan o nasa panganib.",
+      "synonyms": ["Tulong", "Saklolo"],
+      "antonyms": ["Pagpapabaya"],
+      "example": "Humingi siya ng saklolo sa mga tanod."
+    },
+    {
+      "word": "Saklaw",
+      "pronunciation": "sak-law",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Hangganan o lawak ng isang bagay o usapin.",
+      "synonyms": ["Nasasakupan", "Hangganan"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Malawak ang saklaw ng kaniyang pananaliksik."
+    },
+    {
+      "word": "Saksi",
+      "pronunciation": "sak-si",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Taong nakakita o nakasaksi sa isang pangyayari.",
+      "synonyms": ["Nakakita", "Testigo"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Naging saksi siya sa naganap na aksidente."
+    },
+    {
+      "word": "Salo",
+      "pronunciation": "sa-lo",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Tumanggap o sumalo ng isang bagay na inihagis o ipinasa.",
+      "synonyms": ["Huli", "Tanggap"],
+      "antonyms": ["Bitaw", "Bitiw"],
+      "example": "Saluhin mo ang bolang ihahagis ko."
+    },
+    {
+      "word": "Saloobin",
+      "pronunciation": "sa-lo-o-bin",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Nakatagong damdamin, kaisipan, o pananaw ng isang tao.",
+      "synonyms": ["Damdamin", "Niloloob", "Pananaw"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Malaya niyang ipinahayag ang kaniyang saloobin."
+    },
+    {
+      "word": "Salat",
+      "pronunciation": "sa-lat",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Kulang o kapos sa isang bagay.",
+      "synonyms": ["Kapos", "Kulang", "Salat sa yaman"],
+      "antonyms": ["Sagana", "Sapat"],
+      "example": "Salat sila sa pagkain noong taggutom."
+    },
+    {
+      "word": "Salaysay",
+      "pronunciation": "sa-lay-say",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Paglalahad ng mga pangyayari o karanasan.",
+      "synonyms": ["Kuwento", "Paglalahad", "Pagsasalaysay"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Makulay ang salaysay niya tungkol sa kanilang paglalakbay."
+    },
+    {
+      "word": "Salimbay",
+      "pronunciation": "sa-lim-bay",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Pumailanlang o pumailanglang sa himpapawid.",
+      "synonyms": ["Pumailanlang", "Lumipad"],
+      "antonyms": ["Bumagsak", "Bumaba"],
+      "example": "Salimbay ang ibon sa malawak na himpapawid."
+    },
+    {
+      "word": "Salimuot",
+      "pronunciation": "sa-li-mu-ot",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagiging masalimuot, magulo, o mahirap unawain ng isang bagay.",
+      "synonyms": ["Kasalimuotan", "Kaguluhan", "Komplikasyon"],
+      "antonyms": ["Kalinawan", "Kasimplehan"],
+      "example": "Unti-unti niyang naunawaan ang salimuot ng buhay."
+    },
+    {
+      "word": "Salin",
+      "pronunciation": "sa-lin",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Paglilipat ng isang teksto o pahayag mula sa isang wika tungo sa iba.",
+      "synonyms": ["Pagsasalin", "Paglilipat-wika"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Maingat ang salin niya ng tula sa Filipino."
+    },
+    {
+      "word": "Salinlahi",
+      "pronunciation": "sa-lin-la-hi",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pangkat ng mga taong nabibilang sa iisang panahon o henerasyon.",
+      "synonyms": ["Henerasyon", "Lahi"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Dapat pangalagaan ng bawat salinlahi ang kalikasan."
+    },
+    {
+      "word": "Saliw",
+      "pronunciation": "sa-liw",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Tunog o himig na kasabay ng isa pang tunog o awit.",
+      "synonyms": ["Sabay", "Kasabay na himig"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "May saliw na gitara ang kaniyang pag-awit."
+    },
+    {
+      "word": "Salubong",
+      "pronunciation": "sa-lu-bong",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagtanggap o pagharap sa taong dumarating.",
+      "synonyms": ["Pagsalubong", "Pagtanggap"],
+      "antonyms": ["Pamamaalam"],
+      "example": "Masaya ang salubong nila sa kanilang bisita."
+    },
+    {
+      "word": "Salungat",
+      "pronunciation": "sa-lu-ngat",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Kabaligtaran o hindi naaayon sa isang bagay.",
+      "synonyms": ["Kabaligtaran", "Taliwas", "Lihis"],
+      "antonyms": ["Alinsunod", "Kaayon"],
+      "example": "Salungat sa katotohanan ang kaniyang pahayag."
+    },
+    {
+      "word": "Salungatan",
+      "pronunciation": "sa-lu-nga-tan",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Hindi pagkakasundo o pagkakaiba ng mga pananaw.",
+      "synonyms": ["Di-pagkakasundo", "Pagtatalo"],
+      "antonyms": ["Pagkakasundo", "Pagkakaisa"],
+      "example": "Nagkaroon ng salungatan sa kanilang mga opinyon."
+    },
+    {
+      "word": "Salumpuwit",
+      "pronunciation": "sa-lum-pu-wit",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Upuang ginagamit upang sandalan o upuan ng isang tao.",
+      "synonyms": ["Upuan", "Luklukan"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Inayos niya ang salumpuwit sa tabi ng mesa."
+    },
+    {
+      "word": "Sambit",
+      "pronunciation": "sam-bit",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Salita o pahayag na binigkas.",
+      "synonyms": ["Bigkas", "Pahayag", "Wika"],
+      "antonyms": ["Katahimikan"],
+      "example": "Hindi niya malimutan ang sambit ng kaniyang ina."
+    },
+    {
+      "word": "Sambitin",
+      "pronunciation": "sam-bi-tin",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Bigkasin o sabihin ang isang salita o pahayag.",
+      "synonyms": ["Bigkasin", "Banggitin"],
+      "antonyms": ["Ipaglihim", "Kimkimin"],
+      "example": "Sambitin mo ang iyong tunay na saloobin."
+    },
+    {
+      "word": "Sambahayan",
+      "pronunciation": "sam-ba-ha-yan",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pangkat ng mga taong naninirahan sa iisang tahanan.",
+      "synonyms": ["Pamilya", "Mag-anak", "Pamilyang sambahayan"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Nagkaisa ang buong sambahayan sa paglilinis."
+    },
+    {
+      "word": "Sambayanan",
+      "pronunciation": "sam-ba-ya-nan",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kabuuan ng mga taong kabilang sa isang bansa o pamayanan.",
+      "synonyms": ["Mamamayan", "Bayan"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Nararapat na magkaisa ang sambayanan."
+    },
+    {
+      "word": "Sampalataya",
+      "pronunciation": "sam-pa-la-ta-ya",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Matibay na paniniwala o pagtitiwala sa isang bagay o nilalang.",
+      "synonyms": ["Pananampalataya", "Pananalig", "Paniniwala"],
+      "antonyms": ["Pag-aalinlangan", "Pagdududa"],
+      "example": "Matatag ang kaniyang sampalataya sa kabila ng pagsubok."
+    },
+    {
+      "word": "Sanga",
+      "pronunciation": "sa-nga",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Bahagi ng puno na tumutubo mula sa katawan o pangunahing sanga nito.",
+      "synonyms": ["Sangay", "Sanga ng puno"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Nabali ang sanga dahil sa malakas na hangin."
+    },
+    {
+      "word": "Sangkot",
+      "pronunciation": "sang-kot",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Kasali o may kaugnayan sa isang pangyayari o usapin.",
+      "synonyms": ["Kasali", "Kabilang", "Kaugnay"],
+      "antonyms": ["Walang kinalaman", "Hindi kasali"],
+      "example": "Hindi siya sangkot sa nangyaring alitan."
+    },
+    {
+      "word": "Sangkatauhan",
+      "pronunciation": "sang-ka-ta-u-han",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kabuuan ng lahat ng tao sa daigdig.",
+      "synonyms": ["Sangkatauhan", "Lahat ng tao", "Humanidad"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Mahalaga ang kapayapaan para sa sangkatauhan."
+    },
+    {
+      "word": "Sangkay",
+      "pronunciation": "sang-kay",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Kaibigan o kasama; ginagamit sa ilang rehiyonal na pananalita.",
+      "synonyms": ["Kaibigan", "Kasama"],
+      "antonyms": ["Kaaway"],
+      "example": "Tinulungan siya ng kaniyang sangkay."
+    },
+    {
+      "word": "Sapid",
+      "pronunciation": "sa-pid",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Isang uri ng hibla o ugat na nag-uugnay sa mga bahagi ng halaman.",
+      "synonyms": ["Hibla"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Makikita ang sapid sa ilalim ng halaman."
+    },
+    {
+      "word": "Sapantaha",
+      "pronunciation": "sa-pan-ta-ha",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Palagay o hinuha na hindi pa napapatunayan.",
+      "synonyms": ["Hinuha", "Palagay", "Haka-haka"],
+      "antonyms": ["Katotohanan", "Katiyakan"],
+      "example": "Sapantaha lamang niya ang dahilan ng kanilang pag-alis."
+    },
+    {
+      "word": "Sapat",
+      "pronunciation": "sa-pat",
+      "part_of_speech": "Pang-uri",
+      "meaning": "Tama o nasa wastong dami upang matugunan ang pangangailangan.",
+      "synonyms": ["Kasya", "Tama", "Nararapat"],
+      "antonyms": ["Kulang", "Salat"],
+      "example": "Sapat ang pagkain para sa lahat."
+    },
+    {
+      "word": "Sapin",
+      "pronunciation": "sa-pin",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Bagay na inilalagay sa ibabaw o ilalim ng isang bagay bilang panakip o patong.",
+      "synonyms": ["Patong", "Panakip"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Naglatag siya ng sapin sa sahig."
+    },
+    {
+      "word": "Sikdo",
+      "pronunciation": "sik-do",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Tibok o pintig ng puso.",
+      "synonyms": ["Pintig", "Tibok"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Mabilis ang sikdo ng kaniyang puso."
+    },
+    {
+      "word": "Siklab",
+      "pronunciation": "sik-lab",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Biglaan at matinding pagliyab o pagsiklab ng damdamin.",
+      "synonyms": ["Liyab", "Alab", "Silakbo"],
+      "antonyms": ["Paghupa", "Paglamig"],
+      "example": "Siklab ng galit ang naramdaman niya."
+    },
+    {
+      "word": "Silakbo",
+      "pronunciation": "si-lak-bo",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Biglaan at matinding bugso ng damdamin.",
+      "synonyms": ["Bugso", "Siklab", "Alab"],
+      "antonyms": ["Paghinahon", "Kalmado"],
+      "example": "Sa silakbo ng tuwa, napasigaw siya."
+    },
+    {
+      "word": "Silong",
+      "pronunciation": "si-long",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Bahaging nasa ilalim ng isang bagay na nagbibigay ng proteksiyon o lilim.",
+      "synonyms": ["Lilim", "Kanlungan"],
+      "antonyms": ["Bukas na lugar"],
+      "example": "Sumilong kami sa ilalim ng puno."
+    },
+    {
+      "word": "Sinag",
+      "pronunciation": "si-nag",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Sinag ng liwanag na nagmumula sa isang pinagmumulan.",
+      "synonyms": ["Luningning", "Silahis", "Liwanag"],
+      "antonyms": ["Dilim", "Kadiliman"],
+      "example": "Pumasok ang sinag ng araw sa bintana."
+    },
+    {
+      "word": "Sinta",
+      "pronunciation": "sin-ta",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Minamahal na tao o taong pinag-uukulan ng pag-ibig.",
+      "synonyms": ["Mahal", "Giliw", "Iniibig"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Inialay niya ang tula sa kaniyang sinta."
+    },
+    {
+      "word": "Siphayo",
+      "pronunciation": "si-pha-yo",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Matinding kabiguan o pagkadismaya.",
+      "synonyms": ["Panghihinayang", "Kabiguan", "Pagkabigo"],
+      "antonyms": ["Tagumpay", "Katuparan"],
+      "example": "Nagdulot ng siphayo ang hindi pagkamit sa kaniyang pangarap."
+    },
+    {
+      "word": "Sigwa",
+      "pronunciation": "sig-wa",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Malakas na unos o bagyo; maaari ring tumukoy sa matinding kaguluhan.",
+      "synonyms": ["Bagyo", "Unos", "Daluyong"],
+      "antonyms": ["Payapa", "Kalmado"],
+      "example": "Hinarap nila ang sigwa ng magdamag."
+    },
+    {
+      "word": "Simula",
+      "pronunciation": "si-mu-la",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Unang bahagi o umpisa ng isang bagay.",
+      "synonyms": ["Umpisa", "Pasimula"],
+      "antonyms": ["Wakas", "Katapusan"],
+      "example": "Ang bawat tagumpay ay may simula."
+    },
+    {
+      "word": "Simulain",
+      "pronunciation": "si-mu-la-in",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pangunahing paniniwala o tuntuning nagsisilbing gabay sa pagkilos.",
+      "synonyms": ["Prinsipyo", "Paninindigan", "Batayang tuntunin"],
+      "antonyms": ["Walang kasalungat"],
+      "example": "Katapatan ang isa sa kaniyang mga simulain."
+    },
+    {
+      "word": "Sulyap",
+      "pronunciation": "sul-yap",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Mabilis o panandaliang pagtingin.",
+      "synonyms": ["Tingin", "Silip"],
+      "antonyms": ["Matagal na pagmamasid"],
+      "example": "Isang sulyap lamang ang ibinigay niya sa larawan."
+    },
+    {
+      "word": "Sulyapan",
+      "pronunciation": "sul-ya-pan",
+      "part_of_speech": "Pandiwa",
+      "meaning": "Tingnan nang mabilis o panandalian.",
+      "synonyms": ["Silipin", "Tingnan"],
+      "antonyms": ["Iwasang tingnan"],
+      "example": "Sulyapan mo ang talaan bago umalis."
+    },
+    {
+      "word": "Suyuan",
+      "pronunciation": "su-yu-an",
+      "part_of_speech": "Pangngalan",
+      "meaning": "Pagpapalitan ng lambing o pagpapahayag ng pag-ibig.",
+      "synonyms": ["Lambingan", "Ligawan"],
+      "antonyms": ["Pag-aaway", "Pagtatalo"],
+      "example": "Nagsimula ang kanilang suyuan sa paaralan."
+    }
+  ]
+}
